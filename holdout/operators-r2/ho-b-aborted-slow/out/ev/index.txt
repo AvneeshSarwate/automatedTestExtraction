@@ -1,0 +1,18 @@
+e1: quote and book shipment {row}|POST /session/account#0|form.accountId
+e2: quote and book shipment {row}|GET /bff/v2/locations#0|query.kind
+e3: quote and book shipment {row}|POST /bff/v2/quote-requests#0|body$.cargo.chargeableWeightKg
+e4: quote and book shipment {row}|POST /bff/v2/quote-requests#0|body$.dangerousGoods.unNumber
+e5: quote and book shipment {row}|GET /portal/bookings/new#0|query.hold
+e6: quote and book shipment {row}|POST /portal/bookings#0|form.cardLast4
+e7: quote and book shipment {row}|POST /portal/bookings#0|form.paymentToken
+e8: quote and book shipment {row}|<outcome>|grandTotal
+e9: quote and book shipment {row}|<outcome>|offerTotal
+e10: quote and book shipment {row}|<outcome>|insurancePremium
+e11: track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents#0|body$.sha256
+e12: track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents#0|body$.sizeBytes
+e13: track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents/{}/finalize#0|body$.etag
+e14: track shipment and upload document {row}|GET /bff/v2/documents/{}#0|<poll>
+e15: track shipment and upload document {row}|<outcome>|lastMilestone
+e16: track shipment and upload document {row}|<outcome>|documentMessage
+e17: quote and book shipment {row}|POST /portal/bookings#0|<shape>
+e18: quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape>

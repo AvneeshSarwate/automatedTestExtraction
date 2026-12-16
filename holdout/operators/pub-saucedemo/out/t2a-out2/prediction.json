@@ -1,0 +1,50 @@
+[
+ {
+  "flowId": "login: {row}",
+  "rows": 5,
+  "heldOutRuns": 10,
+  "fields": {
+   "correct": 10,
+   "wrong": 0,
+   "unpredicted": 12,
+   "missing": 0
+  },
+  "steps": {
+   "correct": 10,
+   "wrong": 0,
+   "unknown": 20,
+   "unmodeled": 0
+  },
+  "novelRuns": 0,
+  "outcomes": {
+   "correct": 10,
+   "wrong": 0,
+   "unpredicted": 4
+  },
+  "wrong": []
+ },
+ {
+  "flowId": "purchase: {row}",
+  "rows": 8,
+  "heldOutRuns": 16,
+  "fields": {
+   "correct": 16,
+   "wrong": 0,
+   "unpredicted": 0,
+   "missing": 0
+  },
+  "steps": {
+   "correct": 16,
+   "wrong": 0,
+   "unknown": 0,
+   "unmodeled": 0
+  },
+  "novelRuns": 0,
+  "outcomes": {
+   "correct": 0,
+   "wrong": 0,
+   "unpredicted": 116
+  },
+  "wrong": []
+ }
+]

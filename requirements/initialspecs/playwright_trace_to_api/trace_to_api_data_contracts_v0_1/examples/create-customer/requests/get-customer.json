@@ -1,0 +1,7 @@
+{
+  "method": "GET",
+  "path": "/api/customers/${customerId}",
+  "headers": {
+    "Accept": "application/json"
+  }
+}

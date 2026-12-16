@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "rules": [
+    {
+      "id": "extractCustomerId",
+      "variable": "customerId",
+      "source": {
+        "requestId": "createCustomer",
+        "location": "response.body",
+        "extractor": {
+          "type": "jsonpath",
+          "expression": "$.customer.id"
+        }
+      },
+      "scope": "iteration",
+      "required": true,
+      "persist": false,
+      "status": "approved",
+      "discoveredBy": "deterministic",
+      "confidence": 0.98,
+      "consumers": [
+        {
+          "requestId": "getCustomer",
+          "target": "path"
+        }
+      ],
+      "evidence": [
+        {
+          "traceRef": "trace.zip",
+          "producerRequestId": "createCustomer",
+          "consumerRequestId": "getCustomer",
+          "matchType": "exact"
+        }
+      ]
+    }
+  ]
+}

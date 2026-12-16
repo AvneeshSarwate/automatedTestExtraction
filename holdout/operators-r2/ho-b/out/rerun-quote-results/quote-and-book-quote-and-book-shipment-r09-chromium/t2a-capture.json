@@ -1,0 +1,821 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r09",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r09",
+  "project": "chromium",
+  "repeatEachIndex": 0,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r09",
+   "inputs": {
+    "id": {
+     "value": "r09"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "chicago"
+    },
+    "originLocode": {
+     "value": "USORD"
+    },
+    "destQuery": {
+     "value": "hong"
+    },
+    "destLocode": {
+     "value": "HKHKG"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "260"
+    },
+    "volumeCbm": {
+     "value": "0.9"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "INI-7781"
+    },
+    "consigneeName": {
+     "value": "Kowloon Semiconductor Ltd"
+    },
+    "goodsDescription": {
+     "value": "PCB assemblies"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "9500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "9bbef19476623ca56c17da75fd57734dbf82530686043a6e491c6d71befe8f6e",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "11/27"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "55c8079ac96c6a4f6a94e3460c79e4006d62374cce6e9fc8b281938a3abc7627",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540073908
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540073908,
+   "rowId": "r09",
+   "inputs": {
+    "id": {
+     "value": "r09"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "chicago"
+    },
+    "originLocode": {
+     "value": "USORD"
+    },
+    "destQuery": {
+     "value": "hong"
+    },
+    "destLocode": {
+     "value": "HKHKG"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "260"
+    },
+    "volumeCbm": {
+     "value": "0.9"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "INI-7781"
+    },
+    "consigneeName": {
+     "value": "Kowloon Semiconductor Ltd"
+    },
+    "goodsDescription": {
+     "value": "PCB assemblies"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "9500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "9bbef19476623ca56c17da75fd57734dbf82530686043a6e491c6d71befe8f6e",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "11/27"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "55c8079ac96c6a4f6a94e3460c79e4006d62374cce6e9fc8b281938a3abc7627",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540073908,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540073937,
+   "name": "username",
+   "value": "broker.lee"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540073941,
+   "name": "password",
+   "secret": true,
+   "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+   "length": 10
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540074050,
+   "name": "accountCode",
+   "value": "INI"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "e0e95985-2119-465e-ab84-acf756ddcb4b",
+   "t": 1795540074103
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "e0e95985-2119-465e-ab84-acf756ddcb4b",
+   "t": 1795540074104
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540074117,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540074118,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "e0e95985-2119-465e-ab84-acf756ddcb4b"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540074124,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540074125,
+   "name": "mode",
+   "value": "AIR"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540074129,
+   "name": "originQuery",
+   "value": "chicago"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540074133,
+   "name": "originLocode",
+   "value": "USORD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "e8c0f05ddc137978",
+   "b64": "6MDwXdwTeXg=",
+   "t": 1795540074384
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=chicago&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540074385
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540074454,
+   "name": "destQuery",
+   "value": "hong"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540074459,
+   "name": "destLocode",
+   "value": "HKHKG"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "1757f97b5c700678",
+   "b64": "F1f5e1xwBng=",
+   "t": 1795540074711
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=hong&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540074712
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540074789,
+   "name": "weightKg",
+   "value": "260"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540074798,
+   "name": "volumeCbm",
+   "value": "0.9"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540074804,
+   "name": "incoterm",
+   "value": "EXW"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "d63a4080-90c1-4c4e-afb5-bb6e283e4c9a",
+   "t": 1795540074849
+  },
+  {
+   "kind": "gen.random",
+   "hex": "cabd57ab1a241bc2",
+   "b64": "yr1XqxokG8I=",
+   "t": 1795540074849
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540074849
+  },
+  {
+   "kind": "gen.random",
+   "hex": "bfbc0d64ad687b9f",
+   "b64": "v7wNZK1oe58=",
+   "t": 1795540075365
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_afa3f96290e9396b",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540075365
+  },
+  {
+   "kind": "gen.random",
+   "hex": "7a87594708d40e33",
+   "b64": "eodZRwjUDjM=",
+   "t": 1795540075871
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_afa3f96290e9396b",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540075871
+  },
+  {
+   "kind": "gen.random",
+   "hex": "c8b1339d0e003d42",
+   "b64": "yLEznQ4APUI=",
+   "t": 1795540076378
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_afa3f96290e9396b",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540076378
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540076678,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540076682,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "e0e95985-2119-465e-ab84-acf756ddcb4b"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540076682,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540076688,
+   "name": "offerTotal",
+   "actual": "$1,478.49",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540076692,
+   "name": "offerCarrier",
+   "actual": "Orion Air Cargo",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540076692,
+   "name": "service",
+   "value": "STANDARD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "5b127b5338892cbd",
+   "b64": "WxJ7UziJLL0=",
+   "t": 1795540076716
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_6a26888d5ed93970/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540076716
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_afa3f96290e9396b\",\"offerId\":\"ofr_6a26888d5ed93970\",\"service\":\"STANDARD\",\"holdId\":\"hld_d586a0a0403784d1\"}",
+   "t": 1795540076729
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "06e2c175-d4eb-4ea9-a70f-5bb1411e6abd",
+   "t": 1795540076747
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "06e2c175-d4eb-4ea9-a70f-5bb1411e6abd",
+   "t": 1795540076747
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "fafb6114-50bc-40f3-98ea-c0752509d365",
+   "t": 1795540076747
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540076748
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540076766,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540076768,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "e0e95985-2119-465e-ab84-acf756ddcb4b"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_afa3f96290e9396b\",\"offerId\":\"ofr_6a26888d5ed93970\",\"service\":\"STANDARD\",\"holdId\":\"hld_d586a0a0403784d1\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_d586a0a0403784d1"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540076768,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540076768,
+   "name": "poNumber",
+   "value": "INI-7781"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540076772,
+   "name": "consigneeName",
+   "value": "Kowloon Semiconductor Ltd"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540076776,
+   "name": "goodsDescription",
+   "value": "PCB assemblies"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540076779,
+   "name": "insurance",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540076806,
+   "name": "cargoValue",
+   "value": "9500"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "9b3db21957d67e7c",
+   "b64": "mz2yGVfWfnw=",
+   "t": 1795540077165
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/insurance/quote?holdId=hld_d586a0a0403784d1&insuredValue=9500",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/booking.js?v=2026.11.3:20:22\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540077165
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540077607,
+   "name": "insurancePremium",
+   "actual": "$45.00",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540077610,
+   "name": "grandTotal",
+   "actual": "$1,523.49",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540077623,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540077625,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "e0e95985-2119-465e-ab84-acf756ddcb4b"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_afa3f96290e9396b\",\"offerId\":\"ofr_6a26888d5ed93970\",\"service\":\"STANDARD\",\"holdId\":\"hld_d586a0a0403784d1\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_d586a0a0403784d1"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540077625,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540077625,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "9bbef19476623ca56c17da75fd57734dbf82530686043a6e491c6d71befe8f6e",
+   "length": 16
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540077645,
+   "name": "cardExpiry",
+   "value": "11/27"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540077650,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "55c8079ac96c6a4f6a94e3460c79e4006d62374cce6e9fc8b281938a3abc7627",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.10961246784799172,
+   "t": 1795540077687
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540077689,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540077691,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "e0e95985-2119-465e-ab84-acf756ddcb4b"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_afa3f96290e9396b\",\"offerId\":\"ofr_6a26888d5ed93970\",\"service\":\"STANDARD\",\"holdId\":\"hld_d586a0a0403784d1\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_d586a0a0403784d1"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540077691,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_3y22urte\"}",
+   "t": 1795540077702
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540077702
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:token\",\"requestId\":\"req_3y22urte\",\"token\":{\"id\":\"tok_0714e913e55fe275346ac5e5\",\"card\":{\"brand\":\"visa\",\"last4\":\"1111\",\"exp_month\":11,\"exp_year\":2027}}}",
+   "t": 1795540077704
+  },
+  {
+   "kind": "gen.random",
+   "hex": "e562a4cf404bfdf1",
+   "b64": "5WKkz0BL/fE=",
+   "t": 1795540077712
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-QDMNF",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540077712
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540077731,
+   "name": "bookingRef",
+   "actual": "FBK-261124-QDMNF",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "604cc3eb8975abd3",
+   "b64": "YEzD64l1q9M=",
+   "t": 1795540078316
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-QDMNF",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540078316
+  },
+  {
+   "kind": "gen.random",
+   "hex": "65ee3ea919e54068",
+   "b64": "Ze4+qRnlQGg=",
+   "t": 1795540078919
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-QDMNF",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540078919
+  },
+  {
+   "kind": "gen.random",
+   "hex": "ddf550c41c9f7cbc",
+   "b64": "3fVQxByffLw=",
+   "t": 1795540079523
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-QDMNF",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540079523
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540080040,
+   "name": "bookingStatus",
+   "actual": "Confirmed",
+   "expected": "Confirmed"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540080042,
+   "name": "bookingTotal",
+   "actual": "$1,523.49",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540080046,
+   "name": "bookingPo",
+   "actual": "INI-7781",
+   "expected": "INI-7781"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540080051,
+   "name": "carrierRef",
+   "actual": "ORI29363539",
+   "expected": {
+    "regex": "^[A-Z]{3}\\d{8}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540080051,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540080053,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "e0e95985-2119-465e-ab84-acf756ddcb4b"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_afa3f96290e9396b\",\"offerId\":\"ofr_6a26888d5ed93970\",\"service\":\"STANDARD\",\"holdId\":\"hld_d586a0a0403784d1\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-QDMNF"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540080053
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540080054,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "e0e95985-2119-465e-ab84-acf756ddcb4b"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_afa3f96290e9396b\",\"offerId\":\"ofr_6a26888d5ed93970\",\"service\":\"STANDARD\",\"holdId\":\"hld_d586a0a0403784d1\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-QDMNF"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540080055,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "0466a44eb5fc9937f5cb4ad0028f8138452c56afc86e37d26b9038799e2710ec"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2505 @@
+{
+ "item": "new patient registration and booking > register and book — {row}|GET /api/v1/appointments/{}#0|<poll>",
+ "flowId": "new patient registration and booking > register and book — {row}",
+ "stepId": "GET /api/v1/appointments/{}#0",
+ "field": "<poll>",
+ "runs": [
+  {
+   "runId": "new-patient-booking-new-pa-27aea-selfpay-specialist-followup",
+   "rowId": "r12-selfpay-specialist-followup",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r12-selfpay-specialist-followup"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Jamal"
+    },
+    "lastName": {
+     "value": "Carter"
+    },
+    "dob": {
+     "value": "04/03/1987"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "(630) 555-0177"
+    },
+    "email": {
+     "value": "jamal.carter@example.com"
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 10
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Skin tag check"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$95.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": "$25.00"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_OhICS570Pl4O\",\"confirmationCode\":\"HC-HAEF69\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_CNZom1FOO0\",\"mrn\":\"HC1048018\",\"name\":\"Jamal Carter\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-08T13:00:00.000Z\",\"endsAt\":\"2026-12-08T13:15:00.000Z\",\"reason\":\"Skin t"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-27aea-selfpay-specialist-followup-repeat1",
+   "rowId": "r12-selfpay-specialist-followup",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r12-selfpay-specialist-followup"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Jamal"
+    },
+    "lastName": {
+     "value": "Carter"
+    },
+    "dob": {
+     "value": "04/03/1987"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "(630) 555-0177"
+    },
+    "email": {
+     "value": "jamal.carter@example.com"
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 10
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Skin tag check"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$95.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": "$25.00"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_t3wuLJPiIYY3\",\"confirmationCode\":\"HC-7UE6Z5\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_1ustyERLav\",\"mrn\":\"HC1048030\",\"name\":\"Jamal Carter\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-08T13:15:00.000Z\",\"endsAt\":\"2026-12-08T13:30:00.000Z\",\"reason\":\"Skin t"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-34e0f-r11-medicare-newpt-internal",
+   "rowId": "r11-medicare-newpt-internal",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r11-medicare-newpt-internal"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Amelia"
+    },
+    "lastName": {
+     "value": "Novak"
+    },
+    "dob": {
+     "value": "09/15/1952"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "1-847-555-0122"
+    },
+    "email": {
+     "value": "amelia.novak@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Medicare Part B"
+    },
+    "memberId": {
+     "value": "7719042238517"
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 9
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Medication review"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 10
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Scheduling error"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$0.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_vIVTnjkn9l0c\",\"confirmationCode\":\"HC-F9P33U\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_8BErkyp7g1\",\"mrn\":\"HC1048017\",\"name\":\"Amelia Novak\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-07T18:00:00.000Z\",\"endsAt\":\"2026-12-07T18:30:00.0"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_vIVTnjkn9l0c\",\"confirmationCode\":\"HC-F9P33U\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_8BErkyp7g1\",\"mrn\":\"HC1048017\",\"name\":\"Amelia Novak\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-07T18:00:00.000Z\",\"endsAt\":\"2026-12-07T18:30:00.0"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_vIVTnjkn9l0c\",\"confirmationCode\":\"HC-F9P33U\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_8BErkyp7g1\",\"mrn\":\"HC1048017\",\"name\":\"Amelia Novak\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-07T18:00:00.000Z\",\"endsAt\":\"2026-12-07T18:30:00.0"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_vIVTnjkn9l0c\",\"confirmationCode\":\"HC-F9P33U\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_8BErkyp7g1\",\"mrn\":\"HC1048017\",\"name\":\"Amelia Novak\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-07T18:00:00.000Z\",\"endsAt\":\"2026-12-07T18:30:00.000Z\",\"reas"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-34e0f-r11-medicare-newpt-internal-repeat1",
+   "rowId": "r11-medicare-newpt-internal",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r11-medicare-newpt-internal"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Amelia"
+    },
+    "lastName": {
+     "value": "Novak"
+    },
+    "dob": {
+     "value": "09/15/1952"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "1-847-555-0122"
+    },
+    "email": {
+     "value": "amelia.novak@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Medicare Part B"
+    },
+    "memberId": {
+     "value": "7719042238517"
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 9
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Medication review"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 10
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Scheduling error"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$0.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_G3jIwKwCupzH\",\"confirmationCode\":\"HC-YEJY6T\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_WWPzmoXbNn\",\"mrn\":\"HC1048029\",\"name\":\"Amelia Novak\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-07T18:30:00.000Z\",\"endsAt\":\"2026-12-07T19:00:00.0"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_G3jIwKwCupzH\",\"confirmationCode\":\"HC-YEJY6T\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_WWPzmoXbNn\",\"mrn\":\"HC1048029\",\"name\":\"Amelia Novak\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-07T18:30:00.000Z\",\"endsAt\":\"2026-12-07T19:00:00.0"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_G3jIwKwCupzH\",\"confirmationCode\":\"HC-YEJY6T\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_WWPzmoXbNn\",\"mrn\":\"HC1048029\",\"name\":\"Amelia Novak\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-07T18:30:00.000Z\",\"endsAt\":\"2026-12-07T19:00:00.0"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_G3jIwKwCupzH\",\"confirmationCode\":\"HC-YEJY6T\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_WWPzmoXbNn\",\"mrn\":\"HC1048029\",\"name\":\"Amelia Novak\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-07T18:30:00.000Z\",\"endsAt\":\"2026-12-07T19:00:00.000Z\",\"reas"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-41cb7-d-book-—-r03-selfpay-annual",
+   "rowId": "r03-selfpay-annual",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r03-selfpay-annual"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Isabella"
+    },
+    "lastName": {
+     "value": "Moreau"
+    },
+    "dob": {
+     "value": "07/23/1994"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "+1 773 555 0199"
+    },
+    "email": {
+     "value": "isabella.moreau@example.com"
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "Annual physical"
+    },
+    "dayIndex": {
+     "value": 2
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Annual wellness exam"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 5
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Practitioner unavailable"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$220.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_a2MT5kqoaIaF\",\"confirmationCode\":\"HC-2WY9CN\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_2VcO6mvXEF\",\"mrn\":\"HC1048009\",\"name\":\"Isabella Moreau\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-26T18:00:00.000Z\",\"endsAt\":\"2026-11-26T18:30:00.000Z\",\"reas"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-41cb7-d-book-—-r03-selfpay-annual-repeat1",
+   "rowId": "r03-selfpay-annual",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r03-selfpay-annual"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Isabella"
+    },
+    "lastName": {
+     "value": "Moreau"
+    },
+    "dob": {
+     "value": "07/23/1994"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "+1 773 555 0199"
+    },
+    "email": {
+     "value": "isabella.moreau@example.com"
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "Annual physical"
+    },
+    "dayIndex": {
+     "value": 2
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Annual wellness exam"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 5
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Practitioner unavailable"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$220.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_P2dhT6pH0H9J\",\"confirmationCode\":\"HC-99VKCV\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_LXpW5BBtyt\",\"mrn\":\"HC1048021\",\"name\":\"Isabella Moreau\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-26T18:30:00.000Z\",\"endsAt\":\"2026-11-26T19:00:00.000Z\",\"reas"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-51c65-preventive-lowercase-member",
+   "rowId": "r06-bcx-preventive-lowercase-member",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r06-bcx-preventive-lowercase-member"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Wei"
+    },
+    "lastName": {
+     "value": "Zhang"
+    },
+    "dob": {
+     "value": "05/30/1990"
+    },
+    "sex": {
+     "value": "Prefer not to say"
+    },
+    "phone": {
+     "value": "312-555-0176"
+    },
+    "email": {
+     "value": "wei.zhang@example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "bcx-3014472659836"
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "Annual physical"
+    },
+    "dayIndex": {
+     "value": 4
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Routine physical"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "04/12/2001"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 7
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$0.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_rzeB4ct38xbR\",\"confirmationCode\":\"HC-GKR3UZ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_VqYZWOfMB0\",\"mrn\":\"HC1048012\",\"name\":\"Wei Zhang\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-30T13:00:00.000Z\",\"endsAt\":\"2026-11-30T13:30:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_rzeB4ct38xbR\",\"confirmationCode\":\"HC-GKR3UZ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_VqYZWOfMB0\",\"mrn\":\"HC1048012\",\"name\":\"Wei Zhang\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-30T13:00:00.000Z\",\"endsAt\":\"2026-11-30T13:30:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_rzeB4ct38xbR\",\"confirmationCode\":\"HC-GKR3UZ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_VqYZWOfMB0\",\"mrn\":\"HC1048012\",\"name\":\"Wei Zhang\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-30T13:00:00.000Z\",\"endsAt\":\"2026-11-30T13:30:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_rzeB4ct38xbR\",\"confirmationCode\":\"HC-GKR3UZ\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_VqYZWOfMB0\",\"mrn\":\"HC1048012\",\"name\":\"Wei Zhang\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-30T13:00:00.000Z\",\"endsAt\":\"2026-11-30T13:30:00.000Z\",\"reason\":\"R"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-51c65-preventive-lowercase-member-repeat1",
+   "rowId": "r06-bcx-preventive-lowercase-member",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r06-bcx-preventive-lowercase-member"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Wei"
+    },
+    "lastName": {
+     "value": "Zhang"
+    },
+    "dob": {
+     "value": "05/30/1990"
+    },
+    "sex": {
+     "value": "Prefer not to say"
+    },
+    "phone": {
+     "value": "312-555-0176"
+    },
+    "email": {
+     "value": "wei.zhang@example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "bcx-3014472659836"
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "Annual physical"
+    },
+    "dayIndex": {
+     "value": 4
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Routine physical"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "04/12/2001"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 7
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$0.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_pVFWMGQz0qJ5\",\"confirmationCode\":\"HC-5QSGXF\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_19sHeQqx2V\",\"mrn\":\"HC1048024\",\"name\":\"Wei Zhang\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-30T13:30:00.000Z\",\"endsAt\":\"2026-11-30T14:00:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_pVFWMGQz0qJ5\",\"confirmationCode\":\"HC-5QSGXF\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_19sHeQqx2V\",\"mrn\":\"HC1048024\",\"name\":\"Wei Zhang\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-30T13:30:00.000Z\",\"endsAt\":\"2026-11-30T14:00:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_pVFWMGQz0qJ5\",\"confirmationCode\":\"HC-5QSGXF\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_19sHeQqx2V\",\"mrn\":\"HC1048024\",\"name\":\"Wei Zhang\"},\"practitioner\":{\"id\":\"prc_8bW1xQ7c\",\"name\":\"Dr. Daniel Reyes\",\"specialty\":\"Internal Medicine\"},\"visitType\":{\"id\":\"vt_ann30\",\"name\":\"Annual physical\",\"durationMin\":30},\"startsAt\":\"2026-11-30T13:30:00.000Z\",\"endsAt\":\"2026-11-30T14:00:00.000Z\",\"reason\":\"R"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-58ea9-ok-—-r05-medicare-procedure",
+   "rowId": "r05-medicare-procedure",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r05-medicare-procedure"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Grace"
+    },
+    "lastName": {
+     "value": "O'Connor"
+    },
+    "dob": {
+     "value": "12/01/1948"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(847) 555-0164"
+    },
+    "email": {
+     "value": ""
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Medicare Part B"
+    },
+    "memberId": {
+     "value": "9003112755488"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Minor procedure"
+    },
+    "dayIndex": {
+     "value": 4
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Cyst removal"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "nguyen"
+    },
+    "searchDob": {
+     "value": "11/19/1962"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 6
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Scheduling error"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$20.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_LIof6oPKucQB\",\"confirmationCode\":\"HC-JRA39Y\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_Er7z89KqVj\",\"mrn\":\"HC1048011\",\"name\":\"Grace O'Connor\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_proc45\",\"name\":\"Minor procedure\",\"durationMin\":45},\"startsAt\":\"2026-11-30T18:00:00.000Z\",\"endsAt\":\"2026-11-30T18:45:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_LIof6oPKucQB\",\"confirmationCode\":\"HC-JRA39Y\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_Er7z89KqVj\",\"mrn\":\"HC1048011\",\"name\":\"Grace O'Connor\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_proc45\",\"name\":\"Minor procedure\",\"durationMin\":45},\"startsAt\":\"2026-11-30T18:00:00.000Z\",\"endsAt\":\"2026-11-30T18:45:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_LIof6oPKucQB\",\"confirmationCode\":\"HC-JRA39Y\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_Er7z89KqVj\",\"mrn\":\"HC1048011\",\"name\":\"Grace O'Connor\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_proc45\",\"name\":\"Minor procedure\",\"durationMin\":45},\"startsAt\":\"2026-11-30T18:00:00.000Z\",\"endsAt\":\"2026-11-30T18:45:00.000Z\",\"reason\":\"Cy"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-58ea9-ok-—-r05-medicare-procedure-repeat1",
+   "rowId": "r05-medicare-procedure",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r05-medicare-procedure"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Grace"
+    },
+    "lastName": {
+     "value": "O'Connor"
+    },
+    "dob": {
+     "value": "12/01/1948"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(847) 555-0164"
+    },
+    "email": {
+     "value": ""
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Medicare Part B"
+    },
+    "memberId": {
+     "value": "9003112755488"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Minor procedure"
+    },
+    "dayIndex": {
+     "value": 4
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Cyst removal"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "nguyen"
+    },
+    "searchDob": {
+     "value": "11/19/1962"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 6
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Scheduling error"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$20.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_QnaNuwq5z84H\",\"confirmationCode\":\"HC-VXU5NG\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_ijZ4bWYycm\",\"mrn\":\"HC1048023\",\"name\":\"Grace O'Connor\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_proc45\",\"name\":\"Minor procedure\",\"durationMin\":45},\"startsAt\":\"2026-11-30T18:45:00.000Z\",\"endsAt\":\"2026-11-30T19:30:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_QnaNuwq5z84H\",\"confirmationCode\":\"HC-VXU5NG\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_ijZ4bWYycm\",\"mrn\":\"HC1048023\",\"name\":\"Grace O'Connor\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_proc45\",\"name\":\"Minor procedure\",\"durationMin\":45},\"startsAt\":\"2026-11-30T18:45:00.000Z\",\"endsAt\":\"2026-11-30T19:30:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_QnaNuwq5z84H\",\"confirmationCode\":\"HC-VXU5NG\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_ijZ4bWYycm\",\"mrn\":\"HC1048023\",\"name\":\"Grace O'Connor\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_proc45\",\"name\":\"Minor procedure\",\"durationMin\":45},\"startsAt\":\"2026-11-30T18:45:00.000Z\",\"endsAt\":\"2026-11-30T19:30:00.000Z\",\"reason\":\"Cy"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-60a93-r10-bcx-specialist-followup",
+   "rowId": "r10-bcx-specialist-followup",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r10-bcx-specialist-followup"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Ethan"
+    },
+    "lastName": {
+     "value": "Brooks"
+    },
+    "dob": {
+     "value": "06/21/1999"
+    },
+    "sex": {
+     "value": "Other"
+    },
+    "phone": {
+     "value": "312 555 0193"
+    },
+    "email": {
+     "value": "ethan.brooks@example.net"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "BCX1002938475618"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 8
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Eczema treatment review"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Nguyen"
+    },
+    "searchDob": {
+     "value": "11/19/1962"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Clinic initiated"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$50.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": "Waived"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_VUba3g51NCAH\",\"confirmationCode\":\"HC-UA4WW6\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_4hrrc7LFDH\",\"mrn\":\"HC1048016\",\"name\":\"Ethan Brooks\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-04T13:00:00.000Z\",\"endsAt\":\"2026-12-04T13:15:00.000Z\",\"reaso"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_VUba3g51NCAH\",\"confirmationCode\":\"HC-UA4WW6\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_4hrrc7LFDH\",\"mrn\":\"HC1048016\",\"name\":\"Ethan Brooks\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-04T13:00:00.000Z\",\"endsAt\":\"2026-12-04T13:15:00.000Z\",\"reaso"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_VUba3g51NCAH\",\"confirmationCode\":\"HC-UA4WW6\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_4hrrc7LFDH\",\"mrn\":\"HC1048016\",\"name\":\"Ethan Brooks\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-04T13:00:00.000Z\",\"endsAt\":\"2026-12-04T13:15:00.000Z\",\"reaso"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_VUba3g51NCAH\",\"confirmationCode\":\"HC-UA4WW6\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_4hrrc7LFDH\",\"mrn\":\"HC1048016\",\"name\":\"Ethan Brooks\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-04T13:00:00.000Z\",\"endsAt\":\"2026-12-04T13:15:00.000Z\",\"reason\":\"Eczema"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-60a93-r10-bcx-specialist-followup-repeat1",
+   "rowId": "r10-bcx-specialist-followup",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r10-bcx-specialist-followup"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Ethan"
+    },
+    "lastName": {
+     "value": "Brooks"
+    },
+    "dob": {
+     "value": "06/21/1999"
+    },
+    "sex": {
+     "value": "Other"
+    },
+    "phone": {
+     "value": "312 555 0193"
+    },
+    "email": {
+     "value": "ethan.brooks@example.net"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "BCX1002938475618"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 8
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Eczema treatment review"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Nguyen"
+    },
+    "searchDob": {
+     "value": "11/19/1962"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Clinic initiated"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$50.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": "Waived"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_Gis6U0ZFxw5D\",\"confirmationCode\":\"HC-TDQZUR\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_WPQCYRcvnG\",\"mrn\":\"HC1048028\",\"name\":\"Ethan Brooks\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-04T13:15:00.000Z\",\"endsAt\":\"2026-12-04T13:30:00.000Z\",\"reaso"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_Gis6U0ZFxw5D\",\"confirmationCode\":\"HC-TDQZUR\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_WPQCYRcvnG\",\"mrn\":\"HC1048028\",\"name\":\"Ethan Brooks\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-04T13:15:00.000Z\",\"endsAt\":\"2026-12-04T13:30:00.000Z\",\"reaso"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_Gis6U0ZFxw5D\",\"confirmationCode\":\"HC-TDQZUR\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_WPQCYRcvnG\",\"mrn\":\"HC1048028\",\"name\":\"Ethan Brooks\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-04T13:15:00.000Z\",\"endsAt\":\"2026-12-04T13:30:00.000Z\",\"reaso"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_Gis6U0ZFxw5D\",\"confirmationCode\":\"HC-TDQZUR\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_WPQCYRcvnG\",\"mrn\":\"HC1048028\",\"name\":\"Ethan Brooks\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-04T13:15:00.000Z\",\"endsAt\":\"2026-12-04T13:30:00.000Z\",\"reason\":\"Eczema"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-6801a--—-r09-uhc-primary-followup",
+   "rowId": "r09-uhc-primary-followup",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r09-uhc-primary-followup"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Sofia"
+    },
+    "lastName": {
+     "value": "Rossi"
+    },
+    "dob": {
+     "value": "10/04/1975"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(224) 555-0109"
+    },
+    "email": {
+     "value": "sofia.rossi@example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "UnitedHealthcare Choice"
+    },
+    "memberId": {
+     "value": "UHC5629183341073"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 7
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Blood pressure follow-up"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 9
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Practitioner unavailable"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$30.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_A8SFZxl3lYLZ\",\"confirmationCode\":\"HC-PACREJ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_7jdTZm1DRd\",\"mrn\":\"HC1048015\",\"name\":\"Sofia Rossi\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-03T18:00:00.000Z\",\"endsAt\":\"2026-12-03T18:15:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_A8SFZxl3lYLZ\",\"confirmationCode\":\"HC-PACREJ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_7jdTZm1DRd\",\"mrn\":\"HC1048015\",\"name\":\"Sofia Rossi\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-03T18:00:00.000Z\",\"endsAt\":\"2026-12-03T18:15:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_A8SFZxl3lYLZ\",\"confirmationCode\":\"HC-PACREJ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_7jdTZm1DRd\",\"mrn\":\"HC1048015\",\"name\":\"Sofia Rossi\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-03T18:00:00.000Z\",\"endsAt\":\"2026-12-03T18:15:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_A8SFZxl3lYLZ\",\"confirmationCode\":\"HC-PACREJ\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_7jdTZm1DRd\",\"mrn\":\"HC1048015\",\"name\":\"Sofia Rossi\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-03T18:00:00.000Z\",\"endsAt\":\"2026-12-03T18:15:00.000Z\",\"reason\":\"Bl"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-6801a--—-r09-uhc-primary-followup-repeat1",
+   "rowId": "r09-uhc-primary-followup",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r09-uhc-primary-followup"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Sofia"
+    },
+    "lastName": {
+     "value": "Rossi"
+    },
+    "dob": {
+     "value": "10/04/1975"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(224) 555-0109"
+    },
+    "email": {
+     "value": "sofia.rossi@example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "UnitedHealthcare Choice"
+    },
+    "memberId": {
+     "value": "UHC5629183341073"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 7
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Blood pressure follow-up"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 9
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Practitioner unavailable"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$30.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_Q0FaSCJ7Bohd\",\"confirmationCode\":\"HC-PYFJFJ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_GIH2qB6xAb\",\"mrn\":\"HC1048027\",\"name\":\"Sofia Rossi\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-03T18:15:00.000Z\",\"endsAt\":\"2026-12-03T18:30:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_Q0FaSCJ7Bohd\",\"confirmationCode\":\"HC-PYFJFJ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_GIH2qB6xAb\",\"mrn\":\"HC1048027\",\"name\":\"Sofia Rossi\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-03T18:15:00.000Z\",\"endsAt\":\"2026-12-03T18:30:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_Q0FaSCJ7Bohd\",\"confirmationCode\":\"HC-PYFJFJ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_GIH2qB6xAb\",\"mrn\":\"HC1048027\",\"name\":\"Sofia Rossi\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-03T18:15:00.000Z\",\"endsAt\":\"2026-12-03T18:30:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_Q0FaSCJ7Bohd\",\"confirmationCode\":\"HC-PYFJFJ\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_GIH2qB6xAb\",\"mrn\":\"HC1048027\",\"name\":\"Sofia Rossi\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-03T18:15:00.000Z\",\"endsAt\":\"2026-12-03T18:30:00.000Z\",\"reason\":\"Bl"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-6d156--aetna-invalid-member-newpt",
+   "rowId": "r08-aetna-invalid-member-newpt",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r08-aetna-invalid-member-newpt"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Liam"
+    },
+    "lastName": {
+     "value": "Kowalski"
+    },
+    "dob": {
+     "value": "02/28/1983"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "773.555.0158"
+    },
+    "email": {
+     "value": "liam.k@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Aetna HMO"
+    },
+    "memberId": {
+     "value": "AET-8803125574209"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 6
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Establish care, recent move"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "09/05/1978"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 8
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Insurance review"
+    },
+    "expectedAmountDue": {
+     "value": "To be determined"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_ug16hMenFMxt\",\"confirmationCode\":\"HC-CDSMXH\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_5ZxllMFdJa\",\"mrn\":\"HC1048014\",\"name\":\"Liam Kowalski\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-02T13:00:00.000Z\",\"endsAt\":\"2026-12-02T13:30:00.00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_ug16hMenFMxt\",\"confirmationCode\":\"HC-CDSMXH\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_5ZxllMFdJa\",\"mrn\":\"HC1048014\",\"name\":\"Liam Kowalski\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-02T13:00:00.000Z\",\"endsAt\":\"2026-12-02T13:30:00.00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_ug16hMenFMxt\",\"confirmationCode\":\"HC-CDSMXH\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_5ZxllMFdJa\",\"mrn\":\"HC1048014\",\"name\":\"Liam Kowalski\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-02T13:00:00.000Z\",\"endsAt\":\"2026-12-02T13:30:00.00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_ug16hMenFMxt\",\"confirmationCode\":\"HC-CDSMXH\",\"status\":\"insurance_review\",\"patient\":{\"id\":\"pat_5ZxllMFdJa\",\"mrn\":\"HC1048014\",\"name\":\"Liam Kowalski\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-02T13:00:00.000Z\",\"endsAt\":\"2026-12-02T13:30:00.000Z\""
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-6d156--aetna-invalid-member-newpt-repeat1",
+   "rowId": "r08-aetna-invalid-member-newpt",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r08-aetna-invalid-member-newpt"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Liam"
+    },
+    "lastName": {
+     "value": "Kowalski"
+    },
+    "dob": {
+     "value": "02/28/1983"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "773.555.0158"
+    },
+    "email": {
+     "value": "liam.k@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Aetna HMO"
+    },
+    "memberId": {
+     "value": "AET-8803125574209"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 6
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Establish care, recent move"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "09/05/1978"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 8
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Insurance review"
+    },
+    "expectedAmountDue": {
+     "value": "To be determined"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_j0Tlx5zaC57i\",\"confirmationCode\":\"HC-DBG53W\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_Qs3HIPxdeW\",\"mrn\":\"HC1048026\",\"name\":\"Liam Kowalski\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-02T13:30:00.000Z\",\"endsAt\":\"2026-12-02T14:00:00.00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_j0Tlx5zaC57i\",\"confirmationCode\":\"HC-DBG53W\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_Qs3HIPxdeW\",\"mrn\":\"HC1048026\",\"name\":\"Liam Kowalski\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-02T13:30:00.000Z\",\"endsAt\":\"2026-12-02T14:00:00.00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_j0Tlx5zaC57i\",\"confirmationCode\":\"HC-DBG53W\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_Qs3HIPxdeW\",\"mrn\":\"HC1048026\",\"name\":\"Liam Kowalski\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-02T13:30:00.000Z\",\"endsAt\":\"2026-12-02T14:00:00.00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_j0Tlx5zaC57i\",\"confirmationCode\":\"HC-DBG53W\",\"status\":\"insurance_review\",\"patient\":{\"id\":\"pat_Qs3HIPxdeW\",\"mrn\":\"HC1048026\",\"name\":\"Liam Kowalski\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-12-02T13:30:00.000Z\",\"endsAt\":\"2026-12-02T14:00:00.000Z\""
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-6e25d--r02-aetna-specialist-newpt",
+   "rowId": "r02-aetna-specialist-newpt",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r02-aetna-specialist-newpt"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Noah"
+    },
+    "lastName": {
+     "value": "Fischer"
+    },
+    "dob": {
+     "value": "11/02/1979"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "312.555.0187"
+    },
+    "email": {
+     "value": "noah.fischer@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Aetna HMO"
+    },
+    "memberId": {
+     "value": "AET-6491207388153"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 2
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Mole check on left shoulder"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "09/05/1978"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$40.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": "$50.00"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_TMBi9LRzJ1HW\",\"confirmationCode\":\"HC-AR64CZ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_G20UGcl9yS\",\"mrn\":\"HC1048008\",\"name\":\"Noah Fischer\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-26T13:00:00.000Z\",\"endsAt\":\"2026-11-26T13:30:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_TMBi9LRzJ1HW\",\"confirmationCode\":\"HC-AR64CZ\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_G20UGcl9yS\",\"mrn\":\"HC1048008\",\"name\":\"Noah Fischer\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-26T13:00:00.000Z\",\"endsAt\":\"2026-11-26T13:30:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_TMBi9LRzJ1HW\",\"confirmationCode\":\"HC-AR64CZ\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_G20UGcl9yS\",\"mrn\":\"HC1048008\",\"name\":\"Noah Fischer\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-26T13:00:00.000Z\",\"endsAt\":\"2026-11-26T13:30:00.000Z\",\"reason\":\"Mo"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-6e25d--r02-aetna-specialist-newpt-repeat1",
+   "rowId": "r02-aetna-specialist-newpt",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r02-aetna-specialist-newpt"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Noah"
+    },
+    "lastName": {
+     "value": "Fischer"
+    },
+    "dob": {
+     "value": "11/02/1979"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "312.555.0187"
+    },
+    "email": {
+     "value": "noah.fischer@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Aetna HMO"
+    },
+    "memberId": {
+     "value": "AET-6491207388153"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 2
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Mole check on left shoulder"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "09/05/1978"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$40.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": "$50.00"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_fo5FnIu5Y7Am\",\"confirmationCode\":\"HC-EDXRDE\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_1v4Lf0tQsJ\",\"mrn\":\"HC1048020\",\"name\":\"Noah Fischer\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-26T13:30:00.000Z\",\"endsAt\":\"2026-11-26T14:00:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_fo5FnIu5Y7Am\",\"confirmationCode\":\"HC-EDXRDE\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_1v4Lf0tQsJ\",\"mrn\":\"HC1048020\",\"name\":\"Noah Fischer\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-26T13:30:00.000Z\",\"endsAt\":\"2026-11-26T14:00:00.000Z\",\"r"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_fo5FnIu5Y7Am\",\"confirmationCode\":\"HC-EDXRDE\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_1v4Lf0tQsJ\",\"mrn\":\"HC1048020\",\"name\":\"Noah Fischer\"},\"practitioner\":{\"id\":\"prc_2nH6vL3d\",\"name\":\"Dr. Priya Raman\",\"specialty\":\"Dermatology\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-26T13:30:00.000Z\",\"endsAt\":\"2026-11-26T14:00:00.000Z\",\"reason\":\"Mo"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-7f9b0--—-r01-bcx-primary-followup",
+   "rowId": "r01-bcx-primary-followup",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r01-bcx-primary-followup"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Ava"
+    },
+    "lastName": {
+     "value": "Thompson"
+    },
+    "dob": {
+     "value": "03/14/1988"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(312) 555-0142"
+    },
+    "email": {
+     "value": "Ava.Thompson@Example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "BCX4532015112830"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 1
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Persistent cough for two weeks"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Nguyen"
+    },
+    "searchDob": {
+     "value": "06/02/1985"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 3
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$25.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_jn5JPisn7Cb0\",\"confirmationCode\":\"HC-ZPHKE4\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_1Eoj7Mhb4c\",\"mrn\":\"HC1048007\",\"name\":\"Ava Thompson\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-11-25T13:00:00.000Z\",\"endsAt\":\"2026-11-25T13:15:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_jn5JPisn7Cb0\",\"confirmationCode\":\"HC-ZPHKE4\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_1Eoj7Mhb4c\",\"mrn\":\"HC1048007\",\"name\":\"Ava Thompson\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-11-25T13:00:00.000Z\",\"endsAt\":\"2026-11-25T13:15:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_jn5JPisn7Cb0\",\"confirmationCode\":\"HC-ZPHKE4\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_1Eoj7Mhb4c\",\"mrn\":\"HC1048007\",\"name\":\"Ava Thompson\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-11-25T13:00:00.000Z\",\"endsAt\":\"2026-11-25T13:15:00.000Z\",\"reason\":\"P"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-7f9b0--—-r01-bcx-primary-followup-repeat1",
+   "rowId": "r01-bcx-primary-followup",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r01-bcx-primary-followup"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Ava"
+    },
+    "lastName": {
+     "value": "Thompson"
+    },
+    "dob": {
+     "value": "03/14/1988"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(312) 555-0142"
+    },
+    "email": {
+     "value": "Ava.Thompson@Example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "BCX4532015112830"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 1
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Persistent cough for two weeks"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Nguyen"
+    },
+    "searchDob": {
+     "value": "06/02/1985"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 3
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$25.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_UH5agh3HFx5U\",\"confirmationCode\":\"HC-CU79TE\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_V8e3XLqT77\",\"mrn\":\"HC1048019\",\"name\":\"Ava Thompson\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-11-25T13:15:00.000Z\",\"endsAt\":\"2026-11-25T13:30:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_UH5agh3HFx5U\",\"confirmationCode\":\"HC-CU79TE\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_V8e3XLqT77\",\"mrn\":\"HC1048019\",\"name\":\"Ava Thompson\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-11-25T13:15:00.000Z\",\"endsAt\":\"2026-11-25T13:30:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_UH5agh3HFx5U\",\"confirmationCode\":\"HC-CU79TE\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_V8e3XLqT77\",\"mrn\":\"HC1048019\",\"name\":\"Ava Thompson\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-11-25T13:15:00.000Z\",\"endsAt\":\"2026-11-25T13:30:00.000Z\",\""
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_UH5agh3HFx5U\",\"confirmationCode\":\"HC-CU79TE\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_V8e3XLqT77\",\"mrn\":\"HC1048019\",\"name\":\"Ava Thompson\"},\"practitioner\":{\"id\":\"prc_4kT9mZ2a\",\"name\":\"Dr. Amara Okafor\",\"specialty\":\"Family Medicine\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-11-25T13:15:00.000Z\",\"endsAt\":\"2026-11-25T13:30:00.000Z\",\"reason\":\"P"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-83778-—-r04-uhc-invalid-member-pt",
+   "rowId": "r04-uhc-invalid-member-pt",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r04-uhc-invalid-member-pt"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Mateo"
+    },
+    "lastName": {
+     "value": "Alvarez"
+    },
+    "dob": {
+     "value": "01/09/1966"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "6305550123"
+    },
+    "email": {
+     "value": "mateo.alvarez@example.net"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "UnitedHealthcare Choice"
+    },
+    "memberId": {
+     "value": "UHC2188456029341"
+    },
+    "practitioner": {
+     "value": "Sam Whitfield, DPT"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 3
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Lower back pain after lifting"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient illness"
+    },
+    "expectedStatus": {
+     "value": "Insurance review"
+    },
+    "expectedAmountDue": {
+     "value": "To be determined"
+    },
+    "expectedChangeFee": {
+     "value": "Waived"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_1aT3GqO1D3vG\",\"confirmationCode\":\"HC-GZFT4W\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_vMiC4Fhw7X\",\"mrn\":\"HC1048010\",\"name\":\"Mateo Alvarez\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-27T13:00:00.000Z\",\"endsAt\":\"2026-11-27T13:30:00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_1aT3GqO1D3vG\",\"confirmationCode\":\"HC-GZFT4W\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_vMiC4Fhw7X\",\"mrn\":\"HC1048010\",\"name\":\"Mateo Alvarez\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-27T13:00:00.000Z\",\"endsAt\":\"2026-11-27T13:30:00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_1aT3GqO1D3vG\",\"confirmationCode\":\"HC-GZFT4W\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_vMiC4Fhw7X\",\"mrn\":\"HC1048010\",\"name\":\"Mateo Alvarez\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-27T13:00:00.000Z\",\"endsAt\":\"2026-11-27T13:30:00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_1aT3GqO1D3vG\",\"confirmationCode\":\"HC-GZFT4W\",\"status\":\"insurance_review\",\"patient\":{\"id\":\"pat_vMiC4Fhw7X\",\"mrn\":\"HC1048010\",\"name\":\"Mateo Alvarez\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-27T13:00:00.000Z\",\"endsAt\":\"2026-11-27T13:30:00.00"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-83778-—-r04-uhc-invalid-member-pt-repeat1",
+   "rowId": "r04-uhc-invalid-member-pt",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r04-uhc-invalid-member-pt"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Mateo"
+    },
+    "lastName": {
+     "value": "Alvarez"
+    },
+    "dob": {
+     "value": "01/09/1966"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "6305550123"
+    },
+    "email": {
+     "value": "mateo.alvarez@example.net"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "UnitedHealthcare Choice"
+    },
+    "memberId": {
+     "value": "UHC2188456029341"
+    },
+    "practitioner": {
+     "value": "Sam Whitfield, DPT"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 3
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Lower back pain after lifting"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient illness"
+    },
+    "expectedStatus": {
+     "value": "Insurance review"
+    },
+    "expectedAmountDue": {
+     "value": "To be determined"
+    },
+    "expectedChangeFee": {
+     "value": "Waived"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_yZYvTwhD203H\",\"confirmationCode\":\"HC-T9GHEY\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_OjuH6LE0uT\",\"mrn\":\"HC1048022\",\"name\":\"Mateo Alvarez\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-27T13:30:00.000Z\",\"endsAt\":\"2026-11-27T14:00:00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_yZYvTwhD203H\",\"confirmationCode\":\"HC-T9GHEY\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_OjuH6LE0uT\",\"mrn\":\"HC1048022\",\"name\":\"Mateo Alvarez\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-27T13:30:00.000Z\",\"endsAt\":\"2026-11-27T14:00:00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_yZYvTwhD203H\",\"confirmationCode\":\"HC-T9GHEY\",\"status\":\"pending_eligibility\",\"patient\":{\"id\":\"pat_OjuH6LE0uT\",\"mrn\":\"HC1048022\",\"name\":\"Mateo Alvarez\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-27T13:30:00.000Z\",\"endsAt\":\"2026-11-27T14:00:00"
+    },
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_yZYvTwhD203H\",\"confirmationCode\":\"HC-T9GHEY\",\"status\":\"insurance_review\",\"patient\":{\"id\":\"pat_OjuH6LE0uT\",\"mrn\":\"HC1048022\",\"name\":\"Mateo Alvarez\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_np30\",\"name\":\"New patient consult\",\"durationMin\":30},\"startsAt\":\"2026-11-27T13:30:00.000Z\",\"endsAt\":\"2026-11-27T14:00:00.00"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-b6531-k-—-r07-selfpay-pt-no-email",
+   "rowId": "r07-selfpay-pt-no-email",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r07-selfpay-pt-no-email"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Fatima"
+    },
+    "lastName": {
+     "value": "Haddad"
+    },
+    "dob": {
+     "value": "08/17/2002"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(708) 555-0131"
+    },
+    "email": {
+     "value": ""
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Sam Whitfield, DPT"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 5
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Knee rehab progress check"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "No longer needed"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$95.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": "$25.00"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_omqOgV8W3sU6\",\"confirmationCode\":\"HC-D8273K\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_1wxGzbvR5n\",\"mrn\":\"HC1048013\",\"name\":\"Fatima Haddad\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-01T18:00:00.000Z\",\"endsAt\":\"2026-12-01T18:15:00.000Z\",\"reason"
+    }
+   ]
+  },
+  {
+   "runId": "new-patient-booking-new-pa-b6531-k-—-r07-selfpay-pt-no-email-repeat1",
+   "rowId": "r07-selfpay-pt-no-email",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r07-selfpay-pt-no-email"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Fatima"
+    },
+    "lastName": {
+     "value": "Haddad"
+    },
+    "dob": {
+     "value": "08/17/2002"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(708) 555-0131"
+    },
+    "email": {
+     "value": ""
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Sam Whitfield, DPT"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 5
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Knee rehab progress check"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "No longer needed"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$95.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": "$25.00"
+    }
+   },
+   "attempts": [
+    {
+     "status": 200,
+     "body": "{\"id\":\"apt_1piLlrzRaOZx\",\"confirmationCode\":\"HC-2VSDW6\",\"status\":\"confirmed\",\"patient\":{\"id\":\"pat_iB4v63aVs7\",\"mrn\":\"HC1048025\",\"name\":\"Fatima Haddad\"},\"practitioner\":{\"id\":\"prc_9cJ5rT8e\",\"name\":\"Sam Whitfield, DPT\",\"specialty\":\"Physical Therapy\"},\"visitType\":{\"id\":\"vt_fu15\",\"name\":\"Follow-up visit\",\"durationMin\":15},\"startsAt\":\"2026-12-01T18:15:00.000Z\",\"endsAt\":\"2026-12-01T18:30:00.000Z\",\"reason"
+    }
+   ]
+  }
+ ],
+ "reason": "repeated 1–4 times; no response field marks the final attempt"
+}

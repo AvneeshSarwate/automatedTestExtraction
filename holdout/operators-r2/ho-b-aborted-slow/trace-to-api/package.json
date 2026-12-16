@@ -1,0 +1,24 @@
+{
+  "name": "trace-to-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "t2a": "./bin/t2a.mjs"
+  },
+  "scripts": {
+    "t2a": "tsx engine/cli.ts",
+    "test": "tsx engine/selftest.ts",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@playwright/test": "1.65.1",
+    "adm-zip": "^0.5.16",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^22",
+    "@types/adm-zip": "^0.5"
+  }
+}

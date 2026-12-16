@@ -1,0 +1,177 @@
+[
+ {
+  "id": "login: {row}|GET /inventory.html#0|path[0]",
+  "kind": "field",
+  "flowId": "login: {row}",
+  "stepId": "GET /inventory.html#0",
+  "field": "path[0]",
+  "reason": "constant \"inventory.html\" was only observed with one value of secret input \"password\" — it may be derived from that secret (e.g. a one-time code); supply it via a value hook or add rows with other password values",
+  "runs": 4,
+  "samples": [
+   "inventory.html"
+  ]
+ },
+ {
+  "id": "login: {row}|GET /inventory.html#0|<branch>",
+  "kind": "branch",
+  "flowId": "login: {row}",
+  "stepId": "GET /inventory.html#0",
+  "reason": "no single feature explains when this step happens",
+  "runs": 4
+ },
+ {
+  "id": "login: {row}|GET /#1|path[0]",
+  "kind": "field",
+  "flowId": "login: {row}",
+  "stepId": "GET /#1",
+  "field": "path[0]",
+  "reason": "constant \"\" was only observed with one value of secret input \"password\" — it may be derived from that secret (e.g. a one-time code); supply it via a value hook or add rows with other password values",
+  "runs": 4,
+  "samples": [
+   ""
+  ]
+ },
+ {
+  "id": "login: {row}|GET /#1|query./inventory.html",
+  "kind": "field",
+  "flowId": "login: {row}",
+  "stepId": "GET /#1",
+  "field": "query./inventory.html",
+  "reason": "constant \"\" was only observed with one value of secret input \"password\" — it may be derived from that secret (e.g. a one-time code); supply it via a value hook or add rows with other password values",
+  "runs": 4,
+  "samples": [
+   ""
+  ]
+ },
+ {
+  "id": "login: {row}|GET /#1|<branch>",
+  "kind": "branch",
+  "flowId": "login: {row}",
+  "stepId": "GET /#1",
+  "reason": "no single feature explains when this step happens",
+  "runs": 4
+ },
+ {
+  "id": "purchase: {row}|<outcome>|cartBadge",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.cartBadge",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 16,
+  "samples": [
+   "2",
+   "1",
+   "3"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|cartItemCount",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.cartItemCount",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 16,
+  "samples": [
+   "2",
+   "1",
+   "3"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|checkoutError",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.checkoutError",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")",
+  "runs": 2,
+  "samples": [
+   "Error: Postal Code is required"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|completeHeader",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.completeHeader",
+  "reason": "constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)",
+  "runs": 12,
+  "samples": [
+   "Thank you for your order!"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|itemTotal",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.itemTotal",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 14,
+  "samples": [
+   "Item total: $37.98",
+   "Item total: $49.99",
+   "Item total: $23.98",
+   "Item total: $9.99"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|orderTotal",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.orderTotal",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 14,
+  "samples": [
+   "Total: $41.02",
+   "Total: $53.99",
+   "Total: $25.90",
+   "Total: $10.79"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|pageTitle",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.pageTitle",
+  "reason": "constant UI text \"Products\" — not traced to any response (assert it via a response field override)",
+  "runs": 16,
+  "samples": [
+   "Products"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|paymentInfo",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.paymentInfo",
+  "reason": "constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)",
+  "runs": 14,
+  "samples": [
+   "SauceCard #31337"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|stillOnOverview",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.stillOnOverview",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")",
+  "runs": 2,
+  "samples": [
+   "Checkout: Overview"
+  ]
+ },
+ {
+  "id": "purchase: {row}|<outcome>|tax",
+  "kind": "outcome",
+  "flowId": "purchase: {row}",
+  "field": "outcome.tax",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 14,
+  "samples": [
+   "Tax: $3.04",
+   "Tax: $4.00",
+   "Tax: $1.92",
+   "Tax: $0.80"
+  ]
+ }
+]

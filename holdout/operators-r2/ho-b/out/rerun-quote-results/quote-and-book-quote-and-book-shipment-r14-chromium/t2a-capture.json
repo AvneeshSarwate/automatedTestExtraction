@@ -1,0 +1,700 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r14",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r14",
+  "project": "chromium",
+  "repeatEachIndex": 0,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r14",
+   "inputs": {
+    "id": {
+     "value": "r14"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "75"
+    },
+    "volumeCbm": {
+     "value": "0.6"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5580"
+    },
+    "consigneeName": {
+     "value": "Lakeside Optics Inc."
+    },
+    "goodsDescription": {
+     "value": "Camera lenses"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "7,300.25"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "09/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5580.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540096446
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540096446,
+   "rowId": "r14",
+   "inputs": {
+    "id": {
+     "value": "r14"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "75"
+    },
+    "volumeCbm": {
+     "value": "0.6"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5580"
+    },
+    "consigneeName": {
+     "value": "Lakeside Optics Inc."
+    },
+    "goodsDescription": {
+     "value": "Camera lenses"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "7,300.25"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "09/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5580.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540096446,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540096474,
+   "name": "username",
+   "value": "northwind.ship"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540096478,
+   "name": "password",
+   "secret": true,
+   "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "8768ec10-2338-4c60-81a2-65816d5ff4d7",
+   "t": 1795540096585
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "8768ec10-2338-4c60-81a2-65816d5ff4d7",
+   "t": 1795540096585
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540096595,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540096597,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "8768ec10-2338-4c60-81a2-65816d5ff4d7"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540096602,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540096602,
+   "name": "mode",
+   "value": "AIR"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540096606,
+   "name": "originQuery",
+   "value": "hong"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540096610,
+   "name": "originLocode",
+   "value": "HKHKG"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "14022a813537f6a9",
+   "b64": "FAIqgTU39qk=",
+   "t": 1795540096862
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=hong&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540096862
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540096934,
+   "name": "destQuery",
+   "value": "chicago"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540096940,
+   "name": "destLocode",
+   "value": "USORD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "8530cc3d07cd89c5",
+   "b64": "hTDMPQfNicU=",
+   "t": 1795540097191
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=chicago&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540097192
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540097267,
+   "name": "weightKg",
+   "value": "75"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540097275,
+   "name": "volumeCbm",
+   "value": "0.6"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540097282,
+   "name": "incoterm",
+   "value": "DAP"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "f3813508-b955-4d53-a58a-9be7be0e89f3",
+   "t": 1795540097311
+  },
+  {
+   "kind": "gen.random",
+   "hex": "ff873b4eb7767170",
+   "b64": "/4c7Trd2cXA=",
+   "t": 1795540097311
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540097311
+  },
+  {
+   "kind": "gen.random",
+   "hex": "feb48cd30d431d1a",
+   "b64": "/rSM0w1DHRo=",
+   "t": 1795540097829
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_5c1b5b22251989e0",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540097830
+  },
+  {
+   "kind": "gen.random",
+   "hex": "1ece0849ecdd9cfe",
+   "b64": "Hs4ISezdnP4=",
+   "t": 1795540098336
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_5c1b5b22251989e0",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540098337
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540098628,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540098632,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "8768ec10-2338-4c60-81a2-65816d5ff4d7"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540098632,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540098637,
+   "name": "offerTotal",
+   "actual": "$869.53",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540098641,
+   "name": "offerCarrier",
+   "actual": "Skybridge Express",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540098641,
+   "name": "service",
+   "value": "EXPRESS"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "8f564934e37d0f6d",
+   "b64": "j1ZJNON9D20=",
+   "t": 1795540098661
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_c806fdc2990d042f/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540098661
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_5c1b5b22251989e0\",\"offerId\":\"ofr_c806fdc2990d042f\",\"service\":\"EXPRESS\",\"holdId\":\"hld_87521a8d036d1c9f\"}",
+   "t": 1795540098675
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "94465617-125f-4f73-911c-0040c21aceb1",
+   "t": 1795540098692
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "94465617-125f-4f73-911c-0040c21aceb1",
+   "t": 1795540098692
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "d4b3b748-132c-4b63-9eeb-b5c2b2532a18",
+   "t": 1795540098692
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540098693
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540098711,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540098713,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "8768ec10-2338-4c60-81a2-65816d5ff4d7"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_5c1b5b22251989e0\",\"offerId\":\"ofr_c806fdc2990d042f\",\"service\":\"EXPRESS\",\"holdId\":\"hld_87521a8d036d1c9f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_87521a8d036d1c9f"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540098713,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540098713,
+   "name": "poNumber",
+   "value": "NW-5580"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540098718,
+   "name": "consigneeName",
+   "value": "Lakeside Optics Inc."
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540098721,
+   "name": "goodsDescription",
+   "value": "Camera lenses"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540098724,
+   "name": "insurance",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540098751,
+   "name": "cargoValue",
+   "value": "7,300.25"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "869f5c421da95a17",
+   "b64": "hp9cQh2pWhc=",
+   "t": 1795540099105
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/insurance/quote?holdId=hld_87521a8d036d1c9f&insuredValue=7300.25",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/booking.js?v=2026.11.3:20:22\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540099106
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540099545,
+   "name": "insurancePremium",
+   "actual": "$45.00",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540099548,
+   "name": "grandTotal",
+   "actual": "$914.53",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540099569,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540099571,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "8768ec10-2338-4c60-81a2-65816d5ff4d7"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_5c1b5b22251989e0\",\"offerId\":\"ofr_c806fdc2990d042f\",\"service\":\"EXPRESS\",\"holdId\":\"hld_87521a8d036d1c9f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_87521a8d036d1c9f"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540099571,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540099571,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+   "length": 16
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540099585,
+   "name": "cardExpiry",
+   "value": "09/29"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540099589,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.8354675460309692,
+   "t": 1795540099618
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540099620,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540099622,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "8768ec10-2338-4c60-81a2-65816d5ff4d7"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_5c1b5b22251989e0\",\"offerId\":\"ofr_c806fdc2990d042f\",\"service\":\"EXPRESS\",\"holdId\":\"hld_87521a8d036d1c9f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_87521a8d036d1c9f"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_u2rknoi1\"}",
+   "t": 1795540099631
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540099631
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:token\",\"requestId\":\"req_u2rknoi1\",\"token\":{\"id\":\"tok_e91f9d67918cda093f3e4951\",\"card\":{\"brand\":\"visa\",\"last4\":\"0002\",\"exp_month\":9,\"exp_year\":2029}}}",
+   "t": 1795540099633
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "078d39f5-dcc3-4bcd-bb35-6553bc9cebf2",
+   "t": 1795540099646
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540099646
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540099663,
+   "name": "bookingError",
+   "actual": "Payment failed: Your card was declined.",
+   "expected": "Payment failed: Your card was declined."
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540099663
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540099665,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "8768ec10-2338-4c60-81a2-65816d5ff4d7"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_5c1b5b22251989e0\",\"offerId\":\"ofr_c806fdc2990d042f\",\"service\":\"EXPRESS\",\"holdId\":\"hld_87521a8d036d1c9f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540099665,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "aff5b818e115e53839013e0a342c52b66fc2c6dfaa141ae13e1c49e2002d66b9"
+    }
+   ]
+  }
+ ]
+}

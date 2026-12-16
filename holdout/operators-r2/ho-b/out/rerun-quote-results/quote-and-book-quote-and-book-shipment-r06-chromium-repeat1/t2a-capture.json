@@ -1,0 +1,681 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r06",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r06",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r06",
+   "inputs": {
+    "id": {
+     "value": "r06"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "felix"
+    },
+    "destLocode": {
+     "value": "GBFXT"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "3200"
+    },
+    "volumeCbm": {
+     "value": "9.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5544"
+    },
+    "consigneeName": {
+     "value": "Felix Imports Ltd"
+    },
+    "goodsDescription": {
+     "value": "Ceramic tiles"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "03/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "91a73fd806ab2c005c13b4dc19130a884e909dea3f72d46e30266fe1a1f588d8",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "invoice-scan.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540150656
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540150656,
+   "rowId": "r06",
+   "inputs": {
+    "id": {
+     "value": "r06"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "felix"
+    },
+    "destLocode": {
+     "value": "GBFXT"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "3200"
+    },
+    "volumeCbm": {
+     "value": "9.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5544"
+    },
+    "consigneeName": {
+     "value": "Felix Imports Ltd"
+    },
+    "goodsDescription": {
+     "value": "Ceramic tiles"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "03/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "91a73fd806ab2c005c13b4dc19130a884e909dea3f72d46e30266fe1a1f588d8",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "invoice-scan.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540150656,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540150684,
+   "name": "username",
+   "value": "northwind.ship"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540150688,
+   "name": "password",
+   "secret": true,
+   "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "f3084970-eeba-41cd-8efe-1a457ddd4e6d",
+   "t": 1795540150801
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "f3084970-eeba-41cd-8efe-1a457ddd4e6d",
+   "t": 1795540150801
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540150811,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540150812,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "f3084970-eeba-41cd-8efe-1a457ddd4e6d"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540150818,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540150818,
+   "name": "mode",
+   "value": "LCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540150822,
+   "name": "originQuery",
+   "value": "shanghai"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540150826,
+   "name": "originLocode",
+   "value": "CNSHA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "47c380e680e3af6d",
+   "b64": "R8OA5oDjr20=",
+   "t": 1795540151082
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=shanghai&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540151082
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540151150,
+   "name": "destQuery",
+   "value": "felix"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540151154,
+   "name": "destLocode",
+   "value": "GBFXT"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "d89ecf6bf6276afb",
+   "b64": "2J7Pa/Ynavs=",
+   "t": 1795540151405
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=felix&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540151405
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540151477,
+   "name": "weightKg",
+   "value": "3200"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540151481,
+   "name": "volumeCbm",
+   "value": "9.5"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540151486,
+   "name": "incoterm",
+   "value": "FOB"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "c2d62e74-4a42-493b-b822-c05e2230fa86",
+   "t": 1795540151526
+  },
+  {
+   "kind": "gen.random",
+   "hex": "ebba44621ad69140",
+   "b64": "67pEYhrWkUA=",
+   "t": 1795540151527
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540151527
+  },
+  {
+   "kind": "gen.random",
+   "hex": "32a2b27adc93496d",
+   "b64": "MqKyetyTSW0=",
+   "t": 1795540152043
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_6de644e92cff3519",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540152044
+  },
+  {
+   "kind": "gen.random",
+   "hex": "05c1f504c830a6d9",
+   "b64": "BcH1BMgwptk=",
+   "t": 1795540152550
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_6de644e92cff3519",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540152550
+  },
+  {
+   "kind": "gen.random",
+   "hex": "cbc8a52bb9aa0664",
+   "b64": "y8ilK7mqBmQ=",
+   "t": 1795540153055
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_6de644e92cff3519",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540153055
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540153358,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540153362,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "f3084970-eeba-41cd-8efe-1a457ddd4e6d"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540153362,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540153367,
+   "name": "offerTotal",
+   "actual": "$1,577.68",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540153371,
+   "name": "offerCarrier",
+   "actual": "Atlas Consolidators Direct",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540153371,
+   "name": "service",
+   "value": "STANDARD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "4e7cb5114ad595c1",
+   "b64": "Tny1EUrVlcE=",
+   "t": 1795540153393
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_146c3293fdcf686e/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540153393
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_6de644e92cff3519\",\"offerId\":\"ofr_146c3293fdcf686e\",\"service\":\"STANDARD\",\"holdId\":\"hld_8bbfba40044c86b3\"}",
+   "t": 1795540153407
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "7304c70c-5631-4d64-ba84-76c52f1aa55c",
+   "t": 1795540153425
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "7304c70c-5631-4d64-ba84-76c52f1aa55c",
+   "t": 1795540153425
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "69d69275-26d2-4aa0-a5d2-d80fab0f51de",
+   "t": 1795540153425
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540153425
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540153443,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540153445,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "f3084970-eeba-41cd-8efe-1a457ddd4e6d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_6de644e92cff3519\",\"offerId\":\"ofr_146c3293fdcf686e\",\"service\":\"STANDARD\",\"holdId\":\"hld_8bbfba40044c86b3\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_8bbfba40044c86b3"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540153445,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540153445,
+   "name": "poNumber",
+   "value": "NW-5544"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540153449,
+   "name": "consigneeName",
+   "value": "Felix Imports Ltd"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540153453,
+   "name": "goodsDescription",
+   "value": "Ceramic tiles"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540153458,
+   "name": "grandTotal",
+   "actual": "$1,577.68",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540153485,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540153487,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "f3084970-eeba-41cd-8efe-1a457ddd4e6d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_6de644e92cff3519\",\"offerId\":\"ofr_146c3293fdcf686e\",\"service\":\"STANDARD\",\"holdId\":\"hld_8bbfba40044c86b3\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_8bbfba40044c86b3"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540153487,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540153487,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+   "length": 19
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540153502,
+   "name": "cardExpiry",
+   "value": "03/30"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540153506,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "91a73fd806ab2c005c13b4dc19130a884e909dea3f72d46e30266fe1a1f588d8",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.7475142907806639,
+   "t": 1795540153534
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540153535,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540153536,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "f3084970-eeba-41cd-8efe-1a457ddd4e6d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_6de644e92cff3519\",\"offerId\":\"ofr_146c3293fdcf686e\",\"service\":\"STANDARD\",\"holdId\":\"hld_8bbfba40044c86b3\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_8bbfba40044c86b3"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_qws0yo2u\"}",
+   "t": 1795540153548
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540153548
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:token\",\"requestId\":\"req_qws0yo2u\",\"token\":{\"id\":\"tok_641e36c73ead701ace58323a\",\"card\":{\"brand\":\"visa\",\"last4\":\"0002\",\"exp_month\":3,\"exp_year\":2030}}}",
+   "t": 1795540153550
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "7ccc53f0-1049-4071-b07b-c7b58c59dcb4",
+   "t": 1795540153561
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540153561
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540153579,
+   "name": "bookingError",
+   "actual": "Payment failed: Your card was declined.",
+   "expected": "Payment failed: Your card was declined."
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540153579
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540153581,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "f3084970-eeba-41cd-8efe-1a457ddd4e6d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_6de644e92cff3519\",\"offerId\":\"ofr_146c3293fdcf686e\",\"service\":\"STANDARD\",\"holdId\":\"hld_8bbfba40044c86b3\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540153581,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "94fe8a18a1d323040feae195cd73b7b380369d50b5f7c9e371633dbe9371c50c"
+    }
+   ]
+  }
+ ]
+}

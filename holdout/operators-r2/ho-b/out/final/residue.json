@@ -1,0 +1,214 @@
+[
+ {
+  "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape>",
+  "kind": "shape",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /bff/v2/quote-requests#0",
+  "reason": "request body structure differs across runs (6 shapes); no condition found for 4 of them: no single feature explains when body shape happens"
+ },
+ {
+  "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|body$.cargo.chargeableWeightKg",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /bff/v2/quote-requests#0",
+  "field": "body$.cargo.chargeableWeightKg",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 10,
+  "samples": [
+   "518",
+   "234",
+   "260",
+   "100.5"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|body$.cargo.revenueTons",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /bff/v2/quote-requests#0",
+  "field": "body$.cargo.revenueTons",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 14,
+  "samples": [
+   "6.2",
+   "9.5",
+   "2.4",
+   "4"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|body$.cargoReadyDate",
+  "kind": "review",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /bff/v2/quote-requests#0",
+  "field": "body$.cargoReadyDate",
+  "reason": "settled as dateRule(clock:ymd; {\"rule\":\"+2d\"}) but review: all runs were recorded on one day — weekday / business-day rules cannot be told apart; rerun on another day",
+  "runs": 38,
+  "samples": [
+   "2026-11-26"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|GET /portal/bookings/new#0|query.hold",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "GET /portal/bookings/new#0",
+  "field": "query.hold",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 38,
+  "samples": [
+   "hld_990e0f808333e6e4",
+   "hld_7c8cc0ddaad947f9",
+   "hld_5a0bb1455aee12cf",
+   "hld_e492b96f1237833f"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|POST /portal/bookings#0|<shape>",
+  "kind": "shape",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /portal/bookings#0",
+  "reason": "request body structure differs across runs (4 shapes); no condition found for 2 of them: no single feature explains when body shape happens"
+ },
+ {
+  "id": "quote and book shipment {row}|POST /portal/bookings#0|form.cardLast4",
+  "kind": "external",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /portal/bookings#0",
+  "field": "form.cardLast4",
+  "reason": "depends on non-replayed request POST http://127.0.0.1:4712/v1/tokens#0",
+  "runs": 16,
+  "samples": [
+   "1111",
+   "4444",
+   "0002"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|POST /portal/bookings#0|form.paymentToken",
+  "kind": "external",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /portal/bookings#0",
+  "field": "form.paymentToken",
+  "reason": "depends on non-replayed request POST http://127.0.0.1:4712/v1/tokens#0",
+  "runs": 16,
+  "samples": [
+   "tok_0bead2ab8f05a9df27f2ce96",
+   "tok_ac26f0867deebed138ef0160",
+   "tok_bd8f6c905c9dcea473edd1b3",
+   "tok_2c4306689c4d14c91a274ce1"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|<outcome>|grandTotal",
+  "kind": "outcome",
+  "flowId": "quote and book shipment {row}",
+  "field": "outcome.grandTotal",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 38,
+  "samples": [
+   "$5,665.23",
+   "$1,383.05",
+   "$2,728.71",
+   "$2,356.23"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|<outcome>|insurancePremium",
+  "kind": "outcome",
+  "flowId": "quote and book shipment {row}",
+  "field": "outcome.insurancePremium",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 14,
+  "samples": [
+   "$147.00",
+   "$64.75",
+   "$45.00",
+   "$875.00"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|<outcome>|offerTotal",
+  "kind": "outcome",
+  "flowId": "quote and book shipment {row}",
+  "field": "outcome.offerTotal",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 38,
+  "samples": [
+   "$5,665.23",
+   "$1,236.05",
+   "$2,728.71",
+   "$2,291.48"
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents#0|body$.sha256",
+  "kind": "field",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /bff/v2/shipments/{}/documents#0",
+  "field": "body$.sha256",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 34,
+  "samples": [
+   "9489f4466836d8173b5454a132106c9f03dcd8bb59213c5c26078ecb99984a66",
+   "3a21dc982b66f7223053d3ac57b92ed6d6f0626feded0b504af49b6887fde514",
+   "6c0106d765e43dd4339f59ebc7950b24345db4f595999122541cc38fbf4dca05",
+   "95636729be09c5a387e3b6b18619232b2077dedcf8183baec9fff4d44b4a32f5"
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents#0|body$.sizeBytes",
+  "kind": "field",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /bff/v2/shipments/{}/documents#0",
+  "field": "body$.sizeBytes",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 34,
+  "samples": [
+   "176",
+   "177",
+   "179",
+   "175"
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents/{}/finalize#0|body$.etag",
+  "kind": "field",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+  "field": "body$.etag",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 34,
+  "samples": [
+   "\"a0a4c97caca18980ea9fe998033c3bc8\"",
+   "\"bd4a954cf4d933182dace240340c4689\"",
+   "\"7ebede0df348e488efc5c646094b587f\"",
+   "\"aee9cf8518f0bba0c5e1108874eab92c\""
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|<outcome>|documentError",
+  "kind": "outcome",
+  "flowId": "track shipment and upload document {row}",
+  "field": "outcome.documentError",
+  "reason": "constant UI text \"Only PDF files are accepted.\" — not traced to any response (a fixed label: assert it in the UI test, or trace it by capturing the response that carries it) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 4,
+  "samples": [
+   "Only PDF files are accepted."
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|<outcome>|lastMilestone",
+  "kind": "outcome",
+  "flowId": "track shipment and upload document {row}",
+  "field": "outcome.lastMilestone",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 38,
+  "samples": [
+   "Vessel departed — Rotterdam",
+   "Delivered to consignee — New York",
+   "Booking confirmed — Shanghai",
+   "Flight departed — Hong Kong"
+  ]
+ }
+]

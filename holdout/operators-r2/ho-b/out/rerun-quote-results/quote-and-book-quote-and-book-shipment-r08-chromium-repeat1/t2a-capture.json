@@ -1,0 +1,751 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r08",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r08",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r08",
+   "inputs": {
+    "id": {
+     "value": "r08"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "mumbai"
+    },
+    "originLocode": {
+     "value": "INNSA"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "900"
+    },
+    "volumeCbm": {
+     "value": "2.4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "GX-2026-0051"
+    },
+    "consigneeName": {
+     "value": "Holland Textiles BV"
+    },
+    "goodsDescription": {
+     "value": "Cotton garments"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "12,750.50"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30560"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-30560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540158998
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540158998,
+   "rowId": "r08",
+   "inputs": {
+    "id": {
+     "value": "r08"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "mumbai"
+    },
+    "originLocode": {
+     "value": "INNSA"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "900"
+    },
+    "volumeCbm": {
+     "value": "2.4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "GX-2026-0051"
+    },
+    "consigneeName": {
+     "value": "Holland Textiles BV"
+    },
+    "goodsDescription": {
+     "value": "Cotton garments"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "12,750.50"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30560"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-30560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540158998,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540159026,
+   "name": "username",
+   "value": "broker.lee"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540159030,
+   "name": "password",
+   "secret": true,
+   "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+   "length": 10
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540159141,
+   "name": "accountCode",
+   "value": "GLX"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "150eb28b-bd9d-43e2-80fb-f3926a11cf65",
+   "t": 1795540159196
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "150eb28b-bd9d-43e2-80fb-f3926a11cf65",
+   "t": 1795540159197
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540159209,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540159211,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "150eb28b-bd9d-43e2-80fb-f3926a11cf65"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540159217,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540159217,
+   "name": "mode",
+   "value": "LCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540159222,
+   "name": "originQuery",
+   "value": "mumbai"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540159226,
+   "name": "originLocode",
+   "value": "INNSA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "61e47705b96f388c",
+   "b64": "YeR3BblvOIw=",
+   "t": 1795540159479
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=mumbai&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540159481
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540159526,
+   "name": "destQuery",
+   "value": "rotterdam"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540159532,
+   "name": "destLocode",
+   "value": "NLRTM"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "8c57d2000f431eb7",
+   "b64": "jFfSAA9DHrc=",
+   "t": 1795540159785
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=rotterdam&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540159785
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540159862,
+   "name": "weightKg",
+   "value": "900"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540159870,
+   "name": "volumeCbm",
+   "value": "2.4"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540159878,
+   "name": "incoterm",
+   "value": "FOB"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "9266abff-332b-4a30-932f-021967dc65d3",
+   "t": 1795540159906
+  },
+  {
+   "kind": "gen.random",
+   "hex": "573d6944ddd949f0",
+   "b64": "Vz1pRN3ZSfA=",
+   "t": 1795540159906
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540159906
+  },
+  {
+   "kind": "gen.random",
+   "hex": "c72e21f08aea95ee",
+   "b64": "xy4h8Irqle4=",
+   "t": 1795540160423
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_0e80f845c70ebc11",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540160424
+  },
+  {
+   "kind": "gen.random",
+   "hex": "562cc0919dba58e1",
+   "b64": "VizAkZ26WOE=",
+   "t": 1795540160932
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_0e80f845c70ebc11",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540160932
+  },
+  {
+   "kind": "gen.random",
+   "hex": "6e8152797b11edc5",
+   "b64": "boFSeXsR7cU=",
+   "t": 1795540161439
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_0e80f845c70ebc11",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540161440
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540161723,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540161727,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "150eb28b-bd9d-43e2-80fb-f3926a11cf65"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540161727,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540161732,
+   "name": "offerTotal",
+   "actual": "$314.58",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540161736,
+   "name": "offerCarrier",
+   "actual": "Atlas Consolidators",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540161736,
+   "name": "service",
+   "value": "ECONOMY"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "27fba6538b01c386",
+   "b64": "J/umU4sBw4Y=",
+   "t": 1795540161756
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_ab9e5ae8cb98a46f/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540161756
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_0e80f845c70ebc11\",\"offerId\":\"ofr_ab9e5ae8cb98a46f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_791d6fecf1c490a5\"}",
+   "t": 1795540161771
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540161802,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540161804,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "150eb28b-bd9d-43e2-80fb-f3926a11cf65"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_0e80f845c70ebc11\",\"offerId\":\"ofr_ab9e5ae8cb98a46f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_791d6fecf1c490a5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_791d6fecf1c490a5"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540161804,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540161805,
+   "name": "poNumber",
+   "value": "GX-2026-0051"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540161808,
+   "name": "consigneeName",
+   "value": "Holland Textiles BV"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540161812,
+   "name": "goodsDescription",
+   "value": "Cotton garments"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540161815,
+   "name": "insurance",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540161848,
+   "name": "cargoValue",
+   "value": "12,750.50"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "6232c3ce43403830",
+   "b64": "YjLDzkNAODA=",
+   "t": 1795540162202
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/insurance/quote?holdId=hld_791d6fecf1c490a5&insuredValue=12750.50",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/booking.js?v=2026.11.3:20:22\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540162202
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540162646,
+   "name": "insurancePremium",
+   "actual": "$45.00",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540162649,
+   "name": "grandTotal",
+   "actual": "$359.58",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540162664,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540162666,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "150eb28b-bd9d-43e2-80fb-f3926a11cf65"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_0e80f845c70ebc11\",\"offerId\":\"ofr_ab9e5ae8cb98a46f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_791d6fecf1c490a5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_791d6fecf1c490a5"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540162666,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540162717,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "429e138be5cb7d00",
+   "b64": "Qp4Ti+XLfQA=",
+   "t": 1795540162719
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-EXEZC",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540162719
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540162723,
+   "label": "confirm booking",
+   "local": {
+    "fp.deviceId": "150eb28b-bd9d-43e2-80fb-f3926a11cf65"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_0e80f845c70ebc11\",\"offerId\":\"ofr_ab9e5ae8cb98a46f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_791d6fecf1c490a5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-EXEZC"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540162723,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540162741,
+   "name": "bookingRef",
+   "actual": "FBK-261124-EXEZC",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "e681a2e5cfeaab8e",
+   "b64": "5oGi5c/qq44=",
+   "t": 1795540163324
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-EXEZC",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540163324
+  },
+  {
+   "kind": "gen.random",
+   "hex": "fa55d915d272f91f",
+   "b64": "+lXZFdJy+R8=",
+   "t": 1795540163929
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-EXEZC",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540163929
+  },
+  {
+   "kind": "gen.random",
+   "hex": "c0f9e40abb6ed7f0",
+   "b64": "wPnkCrtu1/A=",
+   "t": 1795540164534
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-EXEZC",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540164534
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540164546,
+   "name": "bookingStatus",
+   "actual": "Confirmed",
+   "expected": "Confirmed"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540164549,
+   "name": "bookingTotal",
+   "actual": "$359.58",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540164553,
+   "name": "bookingPo",
+   "actual": "GX-2026-0051",
+   "expected": "GX-2026-0051"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540164558,
+   "name": "carrierRef",
+   "actual": "ATL16392800",
+   "expected": {
+    "regex": "^[A-Z]{3}\\d{8}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540164558,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540164559,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "150eb28b-bd9d-43e2-80fb-f3926a11cf65"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_0e80f845c70ebc11\",\"offerId\":\"ofr_ab9e5ae8cb98a46f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_791d6fecf1c490a5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-EXEZC"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540164560
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540164561,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "150eb28b-bd9d-43e2-80fb-f3926a11cf65"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_0e80f845c70ebc11\",\"offerId\":\"ofr_ab9e5ae8cb98a46f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_791d6fecf1c490a5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-EXEZC"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540164562,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "064243a484f49b7d173131c4b27ba3a9c136e78d744110390bf71f072bf12efd"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "learned.explain.labelled-choice",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /session/account#0|form.accountId",
+   "before": "flagged",
+   "after": "settled: pickChoice(resp:GET /select-account#0:raw, input.accountCode; {\"name\":\"accountId\"})"
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "track shipment and upload document {row}|POST /session/account#0|form.accountId",
+   "before": "flagged",
+   "after": "settled: pickChoice(resp:GET /select-account#0:raw, input.accountCode; {\"name\":\"accountId\"})"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ }
+}

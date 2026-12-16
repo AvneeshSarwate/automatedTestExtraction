@@ -1,0 +1,4065 @@
+{
+ "item": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape>",
+ "flowId": "quote and book shipment {row}",
+ "stepId": "POST /bff/v2/quote-requests#0",
+ "field": "<shape>",
+ "runs": [
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r01-chromium",
+   "rowId": "r01",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r01"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Rotter"
+    },
+    "originLocode": {
+     "value": "NLRTM"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "PO-88123"
+    },
+    "consigneeName": {
+     "value": "Shanghai Hengli Trading Co."
+    },
+    "goodsDescription": {
+     "value": "Industrial valves"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "commercial-invoice-88123.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "0ef0090c5baa1b71da485423c0385167c35fccea25e2e374",
+    "header.idempotency-key": "fda4adc0-b14b-4efd-967b-ad55a6c160b0",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "pwXFeZnNMm7nFoeeE8BsRd_6uxi2H4Xs",
+    "header.x-device-id": "9aa6c24e-86fd-40bd-8c9e-04b4d71b0246",
+    "header.x-request-id": "96dc5fad61acd9bf",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_b16391d976",
+    "body$.destinationLocationId": "loc_6f1481844c",
+    "body$.incoterm": "FOB",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "40HC",
+    "body$.equipment[0].quantity": "2",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r01-chromium-repeat1",
+   "rowId": "r01",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r01"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Rotter"
+    },
+    "originLocode": {
+     "value": "NLRTM"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "PO-88123"
+    },
+    "consigneeName": {
+     "value": "Shanghai Hengli Trading Co."
+    },
+    "goodsDescription": {
+     "value": "Industrial valves"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "commercial-invoice-88123.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "f599dd59b6e5888d3eeec479723a122588a58fb4129b3319",
+    "header.idempotency-key": "86158949-f43a-4249-b086-cb5721fc7bba",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "0LNr8w8gLerLkFi1-KbUUBZh6k5xv2L9",
+    "header.x-device-id": "e41c6d11-7dbc-47e4-bc13-0caa157fa519",
+    "header.x-request-id": "c70a52eb2fd22dcd",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_b16391d976",
+    "body$.destinationLocationId": "loc_6f1481844c",
+    "body$.incoterm": "FOB",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "40HC",
+    "body$.equipment[0].quantity": "2",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r02-chromium",
+   "rowId": "r02",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r02"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Hamb"
+    },
+    "originLocode": {
+     "value": "DEHAM"
+    },
+    "destQuery": {
+     "value": "new y"
+    },
+    "destLocode": {
+     "value": "USNYC"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1850"
+    },
+    "volumeCbm": {
+     "value": "6.2"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1263"
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "PO-88140"
+    },
+    "consigneeName": {
+     "value": "Brooklyn Paint Supply LLC"
+    },
+    "goodsDescription": {
+     "value": "Paint, flammable"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "42,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24022"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-24022-signed.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "00ce06a1ec43ecc5affaf3a5941f5397da36e716a6fa71dc",
+    "header.idempotency-key": "04034b51-b954-4115-92b2-16a8cc1fecbc",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "MveN0NXy5lrd1N4STGwkdN4FVGoM7gpC",
+    "header.x-device-id": "81356a1a-0a83-48a8-81a0-e70346034117",
+    "header.x-request-id": "fceb0d3a9ff8e5d8",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_2d6a33f7af",
+    "body$.destinationLocationId": "loc_a8031c8cb0",
+    "body$.incoterm": "EXW",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "1850",
+    "body$.cargo.volumeCbm": "6.2",
+    "body$.cargo.revenueTons": "6.2",
+    "body$.dangerousGoods.unNumber": "UN1263"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods.unNumber"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r02-chromium-repeat1",
+   "rowId": "r02",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r02"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Hamb"
+    },
+    "originLocode": {
+     "value": "DEHAM"
+    },
+    "destQuery": {
+     "value": "new y"
+    },
+    "destLocode": {
+     "value": "USNYC"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1850"
+    },
+    "volumeCbm": {
+     "value": "6.2"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1263"
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "PO-88140"
+    },
+    "consigneeName": {
+     "value": "Brooklyn Paint Supply LLC"
+    },
+    "goodsDescription": {
+     "value": "Paint, flammable"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "42,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24022"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-24022-signed.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "0982d01ec8b3a869271c9b9dc820a323108db66659f1c0e3",
+    "header.idempotency-key": "4f6399b5-06ba-4f32-abeb-f3409e9ce83c",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "dMhJqdOIvU6tGgL92HABaZrcmpW3k5mv",
+    "header.x-device-id": "5bc4e3bd-b5c1-45ed-8954-24ae0efbe1a5",
+    "header.x-request-id": "4678aeb2290fc80d",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_2d6a33f7af",
+    "body$.destinationLocationId": "loc_a8031c8cb0",
+    "body$.incoterm": "EXW",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "1850",
+    "body$.cargo.volumeCbm": "6.2",
+    "body$.cargo.revenueTons": "6.2",
+    "body$.dangerousGoods.unNumber": "UN1263"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods.unNumber"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r03-chromium",
+   "rowId": "r03",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r03"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "frankf"
+    },
+    "originLocode": {
+     "value": "DEFRA"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "420"
+    },
+    "volumeCbm": {
+     "value": "3.1"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88152/A"
+    },
+    "consigneeName": {
+     "value": "Midwest Robotics Inc."
+    },
+    "goodsDescription": {
+     "value": "Servo motors"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24031"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-24031.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "cdf4eedf0de301af793ae500ea2774fabbc498d0a650066f",
+    "header.idempotency-key": "21f39c55-4086-4206-bf7f-80c82423cc8a",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "eUJk2B7bvVoyPSM8YZYWyhHpPY3UJOJ6",
+    "header.x-device-id": "a347ae0f-5e6c-4097-947f-50893788650b",
+    "header.x-request-id": "a679754a24d2493a",
+    "body$.mode": "AIR",
+    "body$.originLocationId": "loc_12f644a30d",
+    "body$.destinationLocationId": "loc_351735fb1a",
+    "body$.incoterm": "DAP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "420",
+    "body$.cargo.volumeCbm": "3.1",
+    "body$.cargo.chargeableWeightKg": "518",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.chargeableWeightKg",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r03-chromium-repeat1",
+   "rowId": "r03",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r03"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "frankf"
+    },
+    "originLocode": {
+     "value": "DEFRA"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "420"
+    },
+    "volumeCbm": {
+     "value": "3.1"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88152/A"
+    },
+    "consigneeName": {
+     "value": "Midwest Robotics Inc."
+    },
+    "goodsDescription": {
+     "value": "Servo motors"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24031"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-24031.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "a4869225f2d9f5efbc1b39c6764596c49743ad87d6afcad7",
+    "header.idempotency-key": "79fa5a4f-d0b8-48d0-980c-f0b6f6eb3ba7",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "pdzo23h0YytXgIUffYICUAygenpBYg6h",
+    "header.x-device-id": "e0bafb95-0172-42a7-a078-1fd8afd1292e",
+    "header.x-request-id": "a3da1f8a59a61b77",
+    "body$.mode": "AIR",
+    "body$.originLocationId": "loc_12f644a30d",
+    "body$.destinationLocationId": "loc_351735fb1a",
+    "body$.incoterm": "DAP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "420",
+    "body$.cargo.volumeCbm": "3.1",
+    "body$.cargo.chargeableWeightKg": "518",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.chargeableWeightKg",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r04-chromium",
+   "rowId": "r04",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r04"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "los"
+    },
+    "destLocode": {
+     "value": "USLAX"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5521"
+    },
+    "consigneeName": {
+     "value": "Pacific Home Goods"
+    },
+    "goodsDescription": {
+     "value": "Rattan furniture"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "18500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6a7e0e79b018d08c9d1bb20be79999a7778399f7ee17258b3a0d36d4b4a7bec5",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "12/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-5521.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "84257231ca97540997b113da3d07024cf79dcec6db5b1c99",
+    "header.idempotency-key": "6f9b07ac-6561-4eca-b139-27a94915887b",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "69Y6zR-5eMDEMrRSKxruUFvoMSbSE1TE",
+    "header.x-device-id": "018a3e8b-cb02-48dd-a8bc-bc0bcc797789",
+    "header.x-request-id": "6b4cece246f7529c",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_70b8772b50",
+    "body$.destinationLocationId": "loc_4c47899373",
+    "body$.incoterm": "CIF",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "20GP",
+    "body$.equipment[0].quantity": "1",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r04-chromium-repeat1",
+   "rowId": "r04",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r04"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "los"
+    },
+    "destLocode": {
+     "value": "USLAX"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5521"
+    },
+    "consigneeName": {
+     "value": "Pacific Home Goods"
+    },
+    "goodsDescription": {
+     "value": "Rattan furniture"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "18500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6a7e0e79b018d08c9d1bb20be79999a7778399f7ee17258b3a0d36d4b4a7bec5",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "12/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-5521.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "7a2e04e73eb10ec61ade2e1ccf645fface51cb1536af711d",
+    "header.idempotency-key": "8999cca2-cdd2-4fb8-af07-5009e3d3be27",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "GNBs3Hsd-zKWjkfF-kvTcI5CQw4UHOgM",
+    "header.x-device-id": "caa3486a-cbf0-4026-82a9-898708b48769",
+    "header.x-request-id": "e9efaf7918b965db",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_70b8772b50",
+    "body$.destinationLocationId": "loc_4c47899373",
+    "body$.incoterm": "CIF",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "20GP",
+    "body$.equipment[0].quantity": "1",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r05-chromium",
+   "rowId": "r05",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r05"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "FRA"
+    },
+    "destLocode": {
+     "value": "DEFRA"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "120"
+    },
+    "volumeCbm": {
+     "value": "1.4"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "UN3481"
+    },
+    "incoterm": {
+     "value": "FCA"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5530"
+    },
+    "consigneeName": {
+     "value": "Rhein Elektronik GmbH"
+    },
+    "goodsDescription": {
+     "value": "Lithium ion batteries packed with equipment"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "2f725bbd1f405a1ed0336abaf85ddfeb6902a9984a76fd877c3b5cc3b5085a82",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "08/28"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "8d23cf6c86e834a7aa6eded54c26ce2bb2e74903538c61bdd5d2197997ab2f72",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "ON_HOLD"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-11012.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "41048ba991480d63ceecc5772be47a7b74f6576460bc7827",
+    "header.idempotency-key": "3749aefb-89f1-4ca2-95c0-3e82cad02a59",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "BTi0z8_9hZ0qNOYVr8ySPj0V937RrIsg",
+    "header.x-device-id": "a5366e4d-f6ac-4108-85c7-b9d7207dc16a",
+    "header.x-request-id": "b74ae8a3c4c9f5b9",
+    "body$.mode": "AIR",
+    "body$.originLocationId": "loc_95aab5f2de",
+    "body$.destinationLocationId": "loc_12f644a30d",
+    "body$.incoterm": "FCA",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "120",
+    "body$.cargo.volumeCbm": "1.4",
+    "body$.cargo.chargeableWeightKg": "234",
+    "body$.dangerousGoods.unNumber": "UN3481"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.chargeableWeightKg",
+    "body$.dangerousGoods.unNumber"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r05-chromium-repeat1",
+   "rowId": "r05",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r05"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "FRA"
+    },
+    "destLocode": {
+     "value": "DEFRA"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "120"
+    },
+    "volumeCbm": {
+     "value": "1.4"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "UN3481"
+    },
+    "incoterm": {
+     "value": "FCA"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5530"
+    },
+    "consigneeName": {
+     "value": "Rhein Elektronik GmbH"
+    },
+    "goodsDescription": {
+     "value": "Lithium ion batteries packed with equipment"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "2f725bbd1f405a1ed0336abaf85ddfeb6902a9984a76fd877c3b5cc3b5085a82",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "08/28"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "8d23cf6c86e834a7aa6eded54c26ce2bb2e74903538c61bdd5d2197997ab2f72",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "ON_HOLD"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-11012.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "1f0c78259028a3f5f09e53ae0c62d2d1935cb6df6b786712",
+    "header.idempotency-key": "b791f07a-8cab-4540-8085-46527c0fa53c",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "-XWUebgRrJLY4mogZWqEIATcHNP7IoKI",
+    "header.x-device-id": "c9ae9f90-db7d-40f2-a9dc-d4c596ba821d",
+    "header.x-request-id": "9cc5640a4c22fcdb",
+    "body$.mode": "AIR",
+    "body$.originLocationId": "loc_95aab5f2de",
+    "body$.destinationLocationId": "loc_12f644a30d",
+    "body$.incoterm": "FCA",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "120",
+    "body$.cargo.volumeCbm": "1.4",
+    "body$.cargo.chargeableWeightKg": "234",
+    "body$.dangerousGoods.unNumber": "UN3481"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.chargeableWeightKg",
+    "body$.dangerousGoods.unNumber"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r06-chromium",
+   "rowId": "r06",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r06"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "felix"
+    },
+    "destLocode": {
+     "value": "GBFXT"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "3200"
+    },
+    "volumeCbm": {
+     "value": "9.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5544"
+    },
+    "consigneeName": {
+     "value": "Felix Imports Ltd"
+    },
+    "goodsDescription": {
+     "value": "Ceramic tiles"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "03/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "91a73fd806ab2c005c13b4dc19130a884e909dea3f72d46e30266fe1a1f588d8",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "invoice-scan.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "46cf0cf6ac721a99a7ab2869c72bc5399a5309d65b2975af",
+    "header.idempotency-key": "b806fd79-0816-46c5-b15e-055bbbb9325a",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "GYU8vN78K07oIR8zvKjTOwGMX8DuGY8L",
+    "header.x-device-id": "34b3cc7d-95e9-4d69-953d-6d619890798a",
+    "header.x-request-id": "8154356240fa9a08",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_6f1481844c",
+    "body$.destinationLocationId": "loc_5b8e895e5d",
+    "body$.incoterm": "FOB",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "3200",
+    "body$.cargo.volumeCbm": "9.5",
+    "body$.cargo.revenueTons": "9.5",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r06-chromium-repeat1",
+   "rowId": "r06",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r06"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "felix"
+    },
+    "destLocode": {
+     "value": "GBFXT"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "3200"
+    },
+    "volumeCbm": {
+     "value": "9.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5544"
+    },
+    "consigneeName": {
+     "value": "Felix Imports Ltd"
+    },
+    "goodsDescription": {
+     "value": "Ceramic tiles"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "03/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "91a73fd806ab2c005c13b4dc19130a884e909dea3f72d46e30266fe1a1f588d8",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "invoice-scan.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "d12a8c3a67b5b838a621a0ef5b00572541c899833db334c3",
+    "header.idempotency-key": "c58eb912-71d2-4b4b-9297-6fc7c6267959",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "eJ2ZakjaymFG9L9KnOuYJCBVQp9TUb5h",
+    "header.x-device-id": "0790be5b-286c-4aa3-9801-d7a8ab79a7ab",
+    "header.x-request-id": "46062589897e3836",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_6f1481844c",
+    "body$.destinationLocationId": "loc_5b8e895e5d",
+    "body$.incoterm": "FOB",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "3200",
+    "body$.cargo.volumeCbm": "9.5",
+    "body$.cargo.revenueTons": "9.5",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r07-chromium",
+   "rowId": "r07",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r07"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "antw"
+    },
+    "originLocode": {
+     "value": "BEANR"
+    },
+    "destQuery": {
+     "value": "santos"
+    },
+    "destLocode": {
+     "value": "BRSSZ"
+    },
+    "containerType": {
+     "value": "40RF"
+    },
+    "containerCount": {
+     "value": "3"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "GX-2026-0042"
+    },
+    "consigneeName": {
+     "value": "Frigorifico Santos SA"
+    },
+    "goodsDescription": {
+     "value": "Frozen poultry"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "PENDING_CREDIT_REVIEW"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30551"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-gx-0042.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "f513b45c38d6f843826892efc8fc9765bb8c3f71de631f9a",
+    "header.idempotency-key": "012cac6c-8fb0-472e-85f4-fa1187017392",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "hNXR5WfRrU6pHl-a5O5k48CMvtP9Y-hI",
+    "header.x-device-id": "2e606fb3-6d31-4121-83fb-242bba8dea36",
+    "header.x-request-id": "6f77ad97bc48e068",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_4875d4b33b",
+    "body$.destinationLocationId": "loc_d8b5646918",
+    "body$.incoterm": "CIF",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "40RF",
+    "body$.equipment[0].quantity": "3",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r07-chromium-repeat1",
+   "rowId": "r07",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r07"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "antw"
+    },
+    "originLocode": {
+     "value": "BEANR"
+    },
+    "destQuery": {
+     "value": "santos"
+    },
+    "destLocode": {
+     "value": "BRSSZ"
+    },
+    "containerType": {
+     "value": "40RF"
+    },
+    "containerCount": {
+     "value": "3"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "GX-2026-0042"
+    },
+    "consigneeName": {
+     "value": "Frigorifico Santos SA"
+    },
+    "goodsDescription": {
+     "value": "Frozen poultry"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "PENDING_CREDIT_REVIEW"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30551"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-gx-0042.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "c84d83b68c7bac1d8cbfbbcf494cb87c03efdb62ee3f65b4",
+    "header.idempotency-key": "c62695c1-1cc2-482c-a0ea-91d0a358b3fc",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "E-Q1vsVwJh8u81m0hH_IEjNd4VTeuhkC",
+    "header.x-device-id": "6030615d-2c23-4aaa-8db8-f74b089e5862",
+    "header.x-request-id": "5f3745f7b46b5c6f",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_4875d4b33b",
+    "body$.destinationLocationId": "loc_d8b5646918",
+    "body$.incoterm": "CIF",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "40RF",
+    "body$.equipment[0].quantity": "3",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r08-chromium",
+   "rowId": "r08",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r08"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "mumbai"
+    },
+    "originLocode": {
+     "value": "INNSA"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "900"
+    },
+    "volumeCbm": {
+     "value": "2.4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "GX-2026-0051"
+    },
+    "consigneeName": {
+     "value": "Holland Textiles BV"
+    },
+    "goodsDescription": {
+     "value": "Cotton garments"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "12,750.50"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30560"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-30560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "06b1990241c2a8b7948c3b3ff8720371ca2d5d1f3401e04c",
+    "header.idempotency-key": "35fb9c9f-802d-4e45-bd29-3030558d34fc",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "T17_JMuKDKiMGDH2n7zdT6NUAF4D160G",
+    "header.x-device-id": "a09a24a5-d33e-4884-ad6b-1bad715d9741",
+    "header.x-request-id": "86ebbd8b4181407c",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_a30f0c937e",
+    "body$.destinationLocationId": "loc_b16391d976",
+    "body$.incoterm": "FOB",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "900",
+    "body$.cargo.volumeCbm": "2.4",
+    "body$.cargo.revenueTons": "2.4",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r08-chromium-repeat1",
+   "rowId": "r08",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r08"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "mumbai"
+    },
+    "originLocode": {
+     "value": "INNSA"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "900"
+    },
+    "volumeCbm": {
+     "value": "2.4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "GX-2026-0051"
+    },
+    "consigneeName": {
+     "value": "Holland Textiles BV"
+    },
+    "goodsDescription": {
+     "value": "Cotton garments"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "12,750.50"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30560"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-30560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "e110ba2773e1f5a2603a4dafbaceb59a3cad993deda35123",
+    "header.idempotency-key": "2c0a6514-c842-463a-8566-8cedd14ef0b4",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "ifjJ1QSOg6r0-6ChIkVIM1xaEkpKQeb8",
+    "header.x-device-id": "06cb9c83-5935-41f7-bf30-62427f4020fa",
+    "header.x-request-id": "2b5674060e897d2c",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_a30f0c937e",
+    "body$.destinationLocationId": "loc_b16391d976",
+    "body$.incoterm": "FOB",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "900",
+    "body$.cargo.volumeCbm": "2.4",
+    "body$.cargo.revenueTons": "2.4",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r09-chromium",
+   "rowId": "r09",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r09"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "chicago"
+    },
+    "originLocode": {
+     "value": "USORD"
+    },
+    "destQuery": {
+     "value": "hong"
+    },
+    "destLocode": {
+     "value": "HKHKG"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "260"
+    },
+    "volumeCbm": {
+     "value": "0.9"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "INI-7781"
+    },
+    "consigneeName": {
+     "value": "Kowloon Semiconductor Ltd"
+    },
+    "goodsDescription": {
+     "value": "PCB assemblies"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "9500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "9bbef19476623ca56c17da75fd57734dbf82530686043a6e491c6d71befe8f6e",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "11/27"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "55c8079ac96c6a4f6a94e3460c79e4006d62374cce6e9fc8b281938a3abc7627",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "269c3287cb2a5a3b29c151e937c6205c050cba260bd16838",
+    "header.idempotency-key": "b572de38-41a4-4537-8cfb-47caa8d8817c",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "y0aeYj3BKADnbeRhJf8ud5eX_59csObX",
+    "header.x-device-id": "2c2ea65d-828b-4214-b68d-065c4af7c2f1",
+    "header.x-request-id": "6dbceebecb33b847",
+    "body$.mode": "AIR",
+    "body$.originLocationId": "loc_351735fb1a",
+    "body$.destinationLocationId": "loc_95aab5f2de",
+    "body$.incoterm": "EXW",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "260",
+    "body$.cargo.volumeCbm": "0.9",
+    "body$.cargo.chargeableWeightKg": "260",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.chargeableWeightKg",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r09-chromium-repeat1",
+   "rowId": "r09",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r09"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "chicago"
+    },
+    "originLocode": {
+     "value": "USORD"
+    },
+    "destQuery": {
+     "value": "hong"
+    },
+    "destLocode": {
+     "value": "HKHKG"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "260"
+    },
+    "volumeCbm": {
+     "value": "0.9"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "INI-7781"
+    },
+    "consigneeName": {
+     "value": "Kowloon Semiconductor Ltd"
+    },
+    "goodsDescription": {
+     "value": "PCB assemblies"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "9500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "9bbef19476623ca56c17da75fd57734dbf82530686043a6e491c6d71befe8f6e",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "11/27"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "55c8079ac96c6a4f6a94e3460c79e4006d62374cce6e9fc8b281938a3abc7627",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "ae37a7a566ce92dc806864b61e385460aa15db84e35409ac",
+    "header.idempotency-key": "1fe0401b-adf6-4afb-93b2-96698d2c6ed2",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "-c9OuTVkP1eOWbdODRTfmN7SlcDMhIee",
+    "header.x-device-id": "43a2bae9-0fcd-4eca-9125-c5d1f7f89732",
+    "header.x-request-id": "7ab672c57afff41b",
+    "body$.mode": "AIR",
+    "body$.originLocationId": "loc_351735fb1a",
+    "body$.destinationLocationId": "loc_95aab5f2de",
+    "body$.incoterm": "EXW",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "260",
+    "body$.cargo.volumeCbm": "0.9",
+    "body$.cargo.chargeableWeightKg": "260",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.chargeableWeightKg",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r10-chromium",
+   "rowId": "r10",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r10"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "dubai"
+    },
+    "originLocode": {
+     "value": "AEJEA"
+    },
+    "destQuery": {
+     "value": "nhava"
+    },
+    "destLocode": {
+     "value": "INNSA"
+    },
+    "containerType": {
+     "value": "40GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1993"
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "INI-7790"
+    },
+    "consigneeName": {
+     "value": "Bharat Coatings Pvt Ltd"
+    },
+    "goodsDescription": {
+     "value": "Flammable liquid, n.o.s."
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "74462c1b7085f889693e117cbed89d5398f3b7051ae881cbc4620df290945294",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "01/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "4a2227881e03ec6a06b4114b5ddd02121a9f4d0393abe26f",
+    "header.idempotency-key": "58de8c3c-f2b8-4e43-b873-75af5a03716d",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "j7aEL6_WckynaWrf7Aqrffixd4GhSIxc",
+    "header.x-device-id": "6f2acb27-6eef-48a0-a38e-5cc887924bc6",
+    "header.x-request-id": "b8d71daf20d6908f",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_5183dda959",
+    "body$.destinationLocationId": "loc_a30f0c937e",
+    "body$.incoterm": "DDP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "40GP",
+    "body$.equipment[0].quantity": "1",
+    "body$.dangerousGoods.unNumber": "UN1993"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods.unNumber"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r10-chromium-repeat1",
+   "rowId": "r10",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r10"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "dubai"
+    },
+    "originLocode": {
+     "value": "AEJEA"
+    },
+    "destQuery": {
+     "value": "nhava"
+    },
+    "destLocode": {
+     "value": "INNSA"
+    },
+    "containerType": {
+     "value": "40GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1993"
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "INI-7790"
+    },
+    "consigneeName": {
+     "value": "Bharat Coatings Pvt Ltd"
+    },
+    "goodsDescription": {
+     "value": "Flammable liquid, n.o.s."
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "74462c1b7085f889693e117cbed89d5398f3b7051ae881cbc4620df290945294",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "01/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "bf81dc068c9d2f2c81734e2507e446601c746782344b5927",
+    "header.idempotency-key": "10512c97-e689-43c3-8bd1-a164609b11ce",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "AQb90QppN3ByxJ8knirgSaH68nJ8HPKe",
+    "header.x-device-id": "e8439ae1-354f-41e6-898a-30ca35806338",
+    "header.x-request-id": "5d18c3fecd9a77f6",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_5183dda959",
+    "body$.destinationLocationId": "loc_a30f0c937e",
+    "body$.incoterm": "DDP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "40GP",
+    "body$.equipment[0].quantity": "1",
+    "body$.dangerousGoods.unNumber": "UN1993"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods.unNumber"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r11-chromium",
+   "rowId": "r11",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r11"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "hamburg"
+    },
+    "destLocode": {
+     "value": "DEHAM"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "4"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88170"
+    },
+    "consigneeName": {
+     "value": "Hanse Maschinenbau AG"
+    },
+    "goodsDescription": {
+     "value": "CNC machine tools"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "250,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-88170.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "52da5327e58a3ac35c72b7adbe36821eb04a5e043e4e7f7a",
+    "header.idempotency-key": "8195eb94-4d32-4dc4-9d36-82e13116bff1",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "T5p_FBOYsBD7dAFB69SY68flv5UuSwDY",
+    "header.x-device-id": "0b322ef8-d282-4055-91d0-d16512d43fa9",
+    "header.x-request-id": "6a683d94fab47d7e",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_6f1481844c",
+    "body$.destinationLocationId": "loc_2d6a33f7af",
+    "body$.incoterm": "DDP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "40HC",
+    "body$.equipment[0].quantity": "4",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r11-chromium-repeat1",
+   "rowId": "r11",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r11"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "hamburg"
+    },
+    "destLocode": {
+     "value": "DEHAM"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "4"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88170"
+    },
+    "consigneeName": {
+     "value": "Hanse Maschinenbau AG"
+    },
+    "goodsDescription": {
+     "value": "CNC machine tools"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "250,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-88170.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "322178025e8697928af084209f94e5df75c57624338cf73d",
+    "header.idempotency-key": "87954718-19cc-4d60-93b7-3fb4b8fe2336",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "brhY04Dhz1WmmOlX2kMmDwCQ4X-K68ga",
+    "header.x-device-id": "7cdf09b7-51f1-49c4-8bc0-203eee93fc28",
+    "header.x-request-id": "8e56a0125374b894",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_6f1481844c",
+    "body$.destinationLocationId": "loc_2d6a33f7af",
+    "body$.incoterm": "DDP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "40HC",
+    "body$.equipment[0].quantity": "4",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r12-chromium",
+   "rowId": "r12",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r12"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "santos"
+    },
+    "originLocode": {
+     "value": "BRSSZ"
+    },
+    "destQuery": {
+     "value": "antwerp"
+    },
+    "destLocode": {
+     "value": "BEANR"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1200"
+    },
+    "volumeCbm": {
+     "value": "4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5560"
+    },
+    "consigneeName": {
+     "value": "Antwerp Coffee Roasters NV"
+    },
+    "goodsDescription": {
+     "value": "Green coffee beans"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6198350527e2bbb5e686764c5b9ce5c79b533e4eab13b4008caa39d9843866f9",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "06/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "d74f602932f0bc02b8b7672a43feb62d249c73603af46d89",
+    "header.idempotency-key": "bd3e2a0f-540e-4056-b95e-470f15169ec4",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "Jq8VFsnqU2rKgTM1SY7Pp7K4SfRd5Dl7",
+    "header.x-device-id": "597b48d3-008c-4abe-b575-0b7a8f444f3d",
+    "header.x-request-id": "253b3305ca64c193",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_d8b5646918",
+    "body$.destinationLocationId": "loc_4875d4b33b",
+    "body$.incoterm": "DAP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "1200",
+    "body$.cargo.volumeCbm": "4",
+    "body$.cargo.revenueTons": "4",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r12-chromium-repeat1",
+   "rowId": "r12",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r12"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "santos"
+    },
+    "originLocode": {
+     "value": "BRSSZ"
+    },
+    "destQuery": {
+     "value": "antwerp"
+    },
+    "destLocode": {
+     "value": "BEANR"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1200"
+    },
+    "volumeCbm": {
+     "value": "4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5560"
+    },
+    "consigneeName": {
+     "value": "Antwerp Coffee Roasters NV"
+    },
+    "goodsDescription": {
+     "value": "Green coffee beans"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6198350527e2bbb5e686764c5b9ce5c79b533e4eab13b4008caa39d9843866f9",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "06/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "dcf41c775005a1fc03e80cced845d231be20093d135e098b",
+    "header.idempotency-key": "a2e60507-ac88-4ec5-b493-54ac7e979b57",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "1rCMPmGP3H5FnpFTNp-XLGWazGTvgyky",
+    "header.x-device-id": "c2d04f4c-1a6e-437a-a705-14ceb5d48104",
+    "header.x-request-id": "9134ef22915c1939",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_d8b5646918",
+    "body$.destinationLocationId": "loc_4875d4b33b",
+    "body$.incoterm": "DAP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "1200",
+    "body$.cargo.volumeCbm": "4",
+    "body$.cargo.revenueTons": "4",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r13-chromium",
+   "rowId": "r13",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r13"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "2500"
+    },
+    "volumeCbm": {
+     "value": "7.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "NW-5571"
+    },
+    "consigneeName": {
+     "value": "Rotterdam Rattan BV"
+    },
+    "goodsDescription": {
+     "value": "Garden furniture"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "67e7df90a31a25cd76cf410f6366ead251ca94e5efcca83fad20e440a1c42978",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "02/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "6b3c238ebcf1f3c07cf0e556faa82c6b8fe96840ff4b6b7e9962a2d855843a0b",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-photo.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "1b97d6e0b926fe710f0c6e93721f1a5735c95da2b865647a",
+    "header.idempotency-key": "17b68589-b862-455f-a8ce-926580b16ac7",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "Acjxn1zzfkiIqfJtQtk8WMIoCEgxyxR9",
+    "header.x-device-id": "fd9d462b-98c1-4706-8184-6509c94737d2",
+    "header.x-request-id": "fd2d8e8e1c3440ed",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_70b8772b50",
+    "body$.destinationLocationId": "loc_b16391d976",
+    "body$.incoterm": "CIF",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "2500",
+    "body$.cargo.volumeCbm": "7.5",
+    "body$.cargo.revenueTons": "7.5",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r13-chromium-repeat1",
+   "rowId": "r13",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r13"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "2500"
+    },
+    "volumeCbm": {
+     "value": "7.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "NW-5571"
+    },
+    "consigneeName": {
+     "value": "Rotterdam Rattan BV"
+    },
+    "goodsDescription": {
+     "value": "Garden furniture"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "67e7df90a31a25cd76cf410f6366ead251ca94e5efcca83fad20e440a1c42978",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "02/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "6b3c238ebcf1f3c07cf0e556faa82c6b8fe96840ff4b6b7e9962a2d855843a0b",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-photo.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "3790ecde26811034d7b4ea82a01bb74eb7fba37bae8b40f0",
+    "header.idempotency-key": "cc77b5e2-1b11-4164-8bf5-8b7a90a7eab1",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "pb4lBCP42-eFYZBqhebGSzjw27NGgb-9",
+    "header.x-device-id": "cdf509c1-ee68-49da-bc1b-b92d19a6f189",
+    "header.x-request-id": "f9d58b661e23e6f3",
+    "body$.mode": "LCL",
+    "body$.originLocationId": "loc_70b8772b50",
+    "body$.destinationLocationId": "loc_b16391d976",
+    "body$.incoterm": "CIF",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "2500",
+    "body$.cargo.volumeCbm": "7.5",
+    "body$.cargo.revenueTons": "7.5",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.revenueTons",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r14-chromium",
+   "rowId": "r14",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r14"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "75"
+    },
+    "volumeCbm": {
+     "value": "0.6"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5580"
+    },
+    "consigneeName": {
+     "value": "Lakeside Optics Inc."
+    },
+    "goodsDescription": {
+     "value": "Camera lenses"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "7,300.25"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "09/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5580.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "51d39ad3b6e330f57f0e1f617baf22b6b222dd28d8486002",
+    "header.idempotency-key": "ecdd070d-5a68-421d-9b2f-b736996f9090",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "8fYHtZbwZcXhumaEMtMUhG2JcbIF1zwG",
+    "header.x-device-id": "b37e83ed-184c-458c-946b-dc986f82c0f4",
+    "header.x-request-id": "a17816dba27af271",
+    "body$.mode": "AIR",
+    "body$.originLocationId": "loc_95aab5f2de",
+    "body$.destinationLocationId": "loc_351735fb1a",
+    "body$.incoterm": "DAP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "75",
+    "body$.cargo.volumeCbm": "0.6",
+    "body$.cargo.chargeableWeightKg": "100.5",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.chargeableWeightKg",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r14-chromium-repeat1",
+   "rowId": "r14",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r14"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "75"
+    },
+    "volumeCbm": {
+     "value": "0.6"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5580"
+    },
+    "consigneeName": {
+     "value": "Lakeside Optics Inc."
+    },
+    "goodsDescription": {
+     "value": "Camera lenses"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "7,300.25"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "09/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5580.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "efd644b94fbbb9c0a52babc37c0b13c9d6346ef84d55671c",
+    "header.idempotency-key": "359caa37-3f47-41d9-aa1d-908469e2c3d1",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "wgld-SeumdTTqexk-rMzPUuGB2OK66jC",
+    "header.x-device-id": "398abc75-ae63-4f59-9edf-17fe754e0ece",
+    "header.x-request-id": "10089c3ec5152bfb",
+    "body$.mode": "AIR",
+    "body$.originLocationId": "loc_95aab5f2de",
+    "body$.destinationLocationId": "loc_351735fb1a",
+    "body$.incoterm": "DAP",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.cargo.grossWeightKg": "75",
+    "body$.cargo.volumeCbm": "0.6",
+    "body$.cargo.chargeableWeightKg": "100.5",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.cargo.grossWeightKg",
+    "body$.cargo.volumeCbm",
+    "body$.cargo.chargeableWeightKg",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r15-chromium",
+   "rowId": "r15",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r15"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "antw"
+    },
+    "originLocode": {
+     "value": "BEANR"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "PO-88201"
+    },
+    "consigneeName": {
+     "value": "Ningbo Chem Imports"
+    },
+    "goodsDescription": {
+     "value": "Laboratory glassware"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24022"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-24022-b.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "d6ff1b1b31742fad4d1a815ed245e06a1e646b243aa01d6e",
+    "header.idempotency-key": "b924ff2f-e9be-4e16-9fcd-376416b5b491",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "eBftWSD8Lf5IDd_cg45jhbNeh_ukoxw_",
+    "header.x-device-id": "1deee125-4c13-46fa-83ff-a4e20cf01254",
+    "header.x-request-id": "6174b430d018df82",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_4875d4b33b",
+    "body$.destinationLocationId": "loc_6f1481844c",
+    "body$.incoterm": "EXW",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "20GP",
+    "body$.equipment[0].quantity": "2",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r15-chromium-repeat1",
+   "rowId": "r15",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r15"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "antw"
+    },
+    "originLocode": {
+     "value": "BEANR"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "PO-88201"
+    },
+    "consigneeName": {
+     "value": "Ningbo Chem Imports"
+    },
+    "goodsDescription": {
+     "value": "Laboratory glassware"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24022"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-24022-b.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/bff/v2/quote-requests",
+   "siblings": {
+    "path[0]": "bff",
+    "path[1]": "v2",
+    "path[2]": "quote-requests",
+    "header.content-type": "application/json",
+    "cookie.fp_sess": "4df433e28252ed7d4e50d48bd05558caa5b0af6c08185f59",
+    "header.idempotency-key": "b14aeb58-a1b0-4b36-b40e-cc194392641e",
+    "header.origin": "http://localhost:4711",
+    "header.x-csrf-token": "QLM088HCpbuZOmuJyPAIX2Iqb8KSAabG",
+    "header.x-device-id": "1f1fc641-40c9-40aa-9123-30c945d58818",
+    "header.x-request-id": "0e904578f06a53b6",
+    "body$.mode": "FCL",
+    "body$.originLocationId": "loc_4875d4b33b",
+    "body$.destinationLocationId": "loc_6f1481844c",
+    "body$.incoterm": "EXW",
+    "body$.cargoReadyDate": "2026-11-26",
+    "body$.equipment[0].type": "20GP",
+    "body$.equipment[0].quantity": "2",
+    "body$.dangerousGoods": "null"
+   },
+   "bodyFields": [
+    "body$.mode",
+    "body$.originLocationId",
+    "body$.destinationLocationId",
+    "body$.incoterm",
+    "body$.cargoReadyDate",
+    "body$.equipment[0].type",
+    "body$.equipment[0].quantity",
+    "body$.dangerousGoods"
+   ]
+  }
+ ],
+ "reason": "request body structure differs across runs (6 shapes); no condition found for 5 of them: body shape seen in 1 row(s), absent in 14 row(s) — need ≥2 rows on each side to infer the condition"
+}

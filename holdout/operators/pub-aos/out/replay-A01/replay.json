@@ -1,0 +1,564 @@
+[
+ {
+  "flowId": "account {row}",
+  "rowId": "A01-us-direct-login",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "POST /accountservice/ws/{}#0: copied recorded UI values for unsettled fields: cookie._ga (flagged), cookie._ga_TBPYED8WSW (flagged)",
+   "GET /catalog/api/v1/categories#0: copied recorded UI values for unsettled fields: cookie._ga (flagged), cookie._ga_TBPYED8WSW (flagged), cookie._gid (flagged)",
+   "GET /catalog/api/v1/deals/search#0: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "GET /app/user/views/register-page.html#0: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._gid)",
+   "POST /accountservice/ws/{}#1: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "POST /accountservice/ws/{}#2: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /css/images/Check.png#0:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/Check.png#0:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/Check.png#0:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /css/images/Check.png#0:cookie._gid), body (flagged)",
+   "POST /accountservice/ws/{}#3: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "GET /order/api/v1/carts/{}#0: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "POST /accountservice/ws/{}#5: copied recorded UI values for unsettled fields: body (flagged)",
+   "GET /order/api/v1/carts/{}#1: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "POST /accountservice/ws/{}#6: copied recorded UI values for unsettled fields: path[2] (flagged), header.soapaction (flagged), cookie._ga_56EMNRF2S2 (flagged), body (flagged)",
+   "POST /accountservice/ws/{}#7: copied recorded UI values for unsettled fields: path[2] (flagged), header.soapaction (flagged), body (flagged)",
+   "POST /accountservice/ws/{}#8: copied recorded UI values for unsettled fields: path[2] (flagged), header.soapaction (flagged), body (flagged)",
+   "POST /accountservice/ws/{}#9: copied recorded UI values for unsettled fields: path[2] (flagged), cookie._ga_56EMNRF2S2 (flagged), body (flagged)",
+   "GET /app/account/views/accountDetails-page.html#0: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/SafePay.png#0:cookie._ga_56EMNRF2S2)",
+   "POST /accountservice/ws/{}#10: copied recorded UI values for unsettled fields: path[2] (flagged), cookie._ga_56EMNRF2S2 (flagged), body (flagged)",
+   "POST /accountservice/ws/{}#11: copied recorded UI values for unsettled fields: path[2] (flagged), header.soapaction (flagged), cookie._ga_56EMNRF2S2 (flagged), body (flagged)",
+   "POST /accountservice/ws/{}#14: copied recorded UI values for unsettled fields: path[2] (flagged), header.soapaction (flagged), cookie._ga_56EMNRF2S2 (flagged), body (flagged)",
+   "POST /accountservice/ws/{}#15: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/"
+    },
+    "status": 200,
+    "responseSnippet": "<!DOCTYPE html > <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <meta name=\"description\" content=\"\"> <meta name=\"author\" content=\"\"> <link rel=\"shortcut icon\" href=\"css/images/f",
+    "attempts": 1
+   },
+   {
+    "step": "GET /services.properties#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/services.properties"
+    },
+    "status": 200,
+    "responseSnippet": "account.soapservice.url.host=172.31.43.192 account.soapservice.url.port=8082 account.soapservice.url.suffix=/accountservice/ws account.soapservice.url.wsdl=/accountservice.wsdl catalog.service.url.host=172.31.44.84 catalog.service.url.port=8080 catalog.service.url.suffix=catalog/api/v1 order.service",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/DemoAppConfig/parameters/by_tool/ALL#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/DemoAppConfig/parameters/by_tool/ALL"
+    },
+    "status": 200,
+    "responseSnippet": "{\"parameters\":[{\"parameterName\":\"Email_in_login\",\"datatype\":\"enum:[Yes,No]\",\"description\":\"Determines whether a mandatory Email field is added to the login screen. Use this parameter to demonstrate that in BPT, a single component can be modified without updating other tests. Default = No. Yes = Add ",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (flagged)",
+     "cookie._ga_TBPYED8WSW (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountConfigurationRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountConfigurationRequest xmlns=\"com.advantage.online.store.accountservice\"></GetAccountConfigurationRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAccountConfigurationResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:numberOfFailedLoginAttemptsBeforeBlocking>3</ns2:numberOfFailedLoginAttemptsBeforeBlocking><n",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/categories#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (flagged)",
+     "cookie._ga_TBPYED8WSW (flagged)",
+     "cookie._gid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/categories"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"categoryId\":1,\"categoryName\":\"LAPTOPS\",\"managedImageId\":\"laptops\",\"products\":[{\"id\":11,\"productName\":\"HP Pavilion x360 - 11t Touch Laptop\",\"price\":319.99,\"description\":\"There’s no limit to what this value-packed convertible PC can do. Easily convert from notebook to stand to tent to tablet mode. ",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/deals/search#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/deals/search?dealOfTheDay=true"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"id\":1,\"dealType\":10,\"description\":\"Redesigned with you in mind, the HP Pavilion keeps getting better. Our best-selling notebook is now more powerful so you can watch more, play more, and store more, all in style.\",\"promotionHeader\":\"EXPLORE THE NEW DESIGN\",\"promotionSubHeader\":\"Supremely thin, ye",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/tempFiles/popularProducts.json#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/tempFiles/popularProducts.json"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"id\": 16, \"productName\": \"HP ELITEPAD 1000 G2 TABLET\", \"price\": 550, \"description\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit\", \"imageUrl\" : \"css/images/Popular-item3.jpg\", \"attributes\" : [ {\"attributeName\" : \"PRICE\", \"attributeValue\" : 400}, {\"attributeName\" : \"COLOR\", \"attributeVa",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/views/home-page.html#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/views/home-page.html"
+    },
+    "status": 200,
+    "responseSnippet": "<scroll-to-top></scroll-to-top> <section> <!-- five pictures --> <article id=\"our_products\"> <search mobile-search></search> <div class=\"container \"> <div class=\"rowSection\"> <div id=\"speakersImg\" aria-label=\"SpeakersCategory\" ng-click=\"redirect('/category/' + categories[3].categoryName + '/' + cate",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/user/views/register-page.html#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._gid)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/user/views/register-page.html"
+    },
+    "status": 200,
+    "responseSnippet": "<nav class=\"pages\"> <a translate=\"HOME\" href=\"#/\"></a> <a class=\"select\" translate=\"CREATE_ACCOUNT\"> </a> </nav> <section id=\"registerPage\"> <article> <h3 class=\"roboto-regular sticky fixedImportant fixed\" translate=\"CREATE_ACCOUNT\"></h3> <sec-form sec-is-valid-form=\"isValidForm(valid)\"> <div id=\"re",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#1",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetCountriesRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetCountriesRequest xmlns=\"com.advantage.online.store.accountservice\"></GetCountriesRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetCountriesResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:Country><ns2:id>34</ns2:id><ns2:name>Afganistan</ns2:name><ns2:isoName>af</ns2:isoName><ns2:phonePrefix>",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#2",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /css/images/Check.png#0:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/Check.png#0:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/Check.png#0:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /css/images/Check.png#0:cookie._gid)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountCreateRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>1 Beacon St</address><allowOffersPromotion>true</allowOffersPromotion><cityName>Boston</cityName><countryId>United States,us</countryId><email>aosav5j7j81k@example.com</email><firstName>Ivy</firstName><lastName>Chen</lastName><loginName>aosav5j7j81k</loginName><password>Acct1Pass</password><phoneNumber>6175550111</phoneNumber><stateProvince>MA</stateProvince><zipcode>02108</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountCreateResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>false</ns2:success><ns2:userId>-1</ns2:userId><ns2:reason>User name already ",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#3",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountLoginRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email>aosav5j7j81k@example.com</email><loginPassword>Acct1Pass</loginPassword><loginUser>aosav5j7j81k</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountLoginResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>true</ns2:success><ns2:userId>490331759</ns2:userId><ns2:reason>Login Success",
+    "attempts": 1
+   },
+   {
+    "step": "GET /order/api/v1/carts/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/order/api/v1/carts/490331759"
+    },
+    "status": 200,
+    "responseSnippet": "{\"userId\":490331759,\"productsInCart\":[],\"sessionId\":\"020BB6C9D78D9A97AA99A9B76A2E8A2F\"}",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#4",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountLogoutRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLogoutRequest xmlns=\"com.advantage.online.store.accountservice\"><loginUser>490331759</loginUser><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></AccountLogoutRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountLogoutResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>true</ns2:success><ns2:userId>490331759</ns2:userId><ns2:reason>Logout Succe",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#5",
+    "sent": true,
+    "fallbacks": [
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountLoginRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>Acct1Pass</loginPassword><loginUser>aosav5j7j81k</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountLoginResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>true</ns2:success><ns2:userId>490331759</ns2:userId><ns2:reason>Login Success",
+    "attempts": 1
+   },
+   {
+    "step": "GET /order/api/v1/carts/{}#1",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/order/api/v1/carts/490331759"
+    },
+    "status": 200,
+    "responseSnippet": "{\"userId\":490331759,\"productsInCart\":[],\"sessionId\":\"BFAD898050EDBB53BF968B339252C482\"}",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#6",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (flagged)",
+     "header.soapaction (flagged)",
+     "cookie._ga_56EMNRF2S2 (flagged)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountByIdNewRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAccountByIdNewResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:AccountResponse><ns2:id>490331759</ns2:id><ns2:lastName>Chen</ns2:lastName><ns2:firstName>Ivy</ns2:",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#7",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (flagged)",
+     "header.soapaction (flagged)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAddressesByAccountIdRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAddressesByAccountIdRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAddressesByAccountIdRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAddressesByAccountIdResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:ShippingAddress><ns2:id>6657</ns2:id><ns2:addressLine1>1 Beacon St</ns2:addressLine1><ns2:cit",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#8",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (flagged)",
+     "header.soapaction (flagged)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountPaymentPreferencesRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:PaymentPreferences xmlns:ns2=\"com.advantage.online.store.accountservice\"/></SOAP-ENV:Body></SOAP-ENV:Envelope>",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/account/views/myAccount-page.html#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/account/views/myAccount-page.html"
+    },
+    "status": 200,
+    "responseSnippet": " <nav class=\"pages fixed fixedImportant\"> <a translate=\"HOME\" href=\"#/\" ></a> <a class=\"select\" translate=\"MY_ACCOUNT\"></a> </nav> <section> <article class=\"popup\"> <h3 class=\"roboto-regular sticky fixed fixedImportant\" translate=\"MY_ACCOUNT\"></h3> <div id=\"myAccountContainer\"> <!--ACCOUNT DETAILS S",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#9",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (flagged)",
+     "cookie._ga_56EMNRF2S2 (flagged)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountByIdNewRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAccountByIdNewResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:AccountResponse><ns2:id>490331759</ns2:id><ns2:lastName>Chen</ns2:lastName><ns2:firstName>Ivy</ns2:",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/account/views/accountDetails-page.html#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/SafePay.png#0:cookie._ga_56EMNRF2S2)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/account/views/accountDetails-page.html"
+    },
+    "status": 200,
+    "responseSnippet": "<nav class=\"pages\"> <a translate=\"HOME\" href=\"#/\"></a> <a translate=\"MY_ACCOUNT\" href=\"#/myAccount\"></a> <a class=\"select\" translate=\"ACCOUNT_DETAILS\"> </a> </nav> <!--TODO: change id from registerPage to accountDetails-page--> <section id=\"registerPage\"> <article> <h3 class=\"roboto-regular sticky f",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#10",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (flagged)",
+     "cookie._ga_56EMNRF2S2 (flagged)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountUpdateRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Chen</lastName><firstName>Ivy</firstName><accountId>490331759</accountId><countryId>United States,us</countryId><stateProvince>MA</stateProvince><cityName>Cambridge</cityName><address>1 Beacon St</address><zipcode>02108</zipcode><phoneNumber>6175550999</phoneNumber><email>aosav5j7j81k@example.com</email><accountType>20</accountType><allowOffersPromotion>true</allowOffersPromotion><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountUpdateResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>true</ns2:success><ns2:userId>490331759</ns2:userId><ns2:reason>Account upda",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#11",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (flagged)",
+     "header.soapaction (flagged)",
+     "cookie._ga_56EMNRF2S2 (flagged)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountByIdNewRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAccountByIdNewResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:AccountResponse><ns2:id>490331759</ns2:id><ns2:lastName>Chen</ns2:lastName><ns2:firstName>Ivy</ns2:",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#12",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAddressesByAccountIdRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAddressesByAccountIdRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAddressesByAccountIdRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAddressesByAccountIdResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:ShippingAddress><ns2:id>6656</ns2:id><ns2:addressLine1>1 Beacon St</ns2:addressLine1><ns2:cit",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#13",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountPaymentPreferencesRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:PaymentPreferences xmlns:ns2=\"com.advantage.online.store.accountservice\"/></SOAP-ENV:Body></SOAP-ENV:Envelope>",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#14",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (flagged)",
+     "header.soapaction (flagged)",
+     "cookie._ga_56EMNRF2S2 (flagged)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountLogoutRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLogoutRequest xmlns=\"com.advantage.online.store.accountservice\"><loginUser>490331759</loginUser><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></AccountLogoutRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountLogoutResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>true</ns2:success><ns2:userId>490331759</ns2:userId><ns2:reason>Logout Succe",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/{}#15",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "accountCity",
+    "note": "unsettled: matches only the test's own input or request (input.city) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "accountCountry",
+    "note": "unsettled: matches only the test's own input or request (input.country) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "accountName",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "loggedInUser",
+    "note": "unsettled: matches only the test's own input or request (between(req:POST /accountservice/ws/{}#5:body; {\"before\":\"><loginUser>\",\"after\":\"<\"})) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "loginError",
+    "note": "not reached in the UI run of this row — not checked"
+   },
+   {
+    "name": "registeredUser",
+    "note": "unsettled: matches only the test's own input or request (between(req:POST /accountservice/ws/{}#3:body; {\"before\":\"ice\\\"><email>\",\"after\":\"@\"})) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "updatedCity",
+    "note": "unsettled: matches only the test's own input or request (input.newCity) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "updatedCountry",
+    "expected": "United States",
+    "actual": "United States",
+    "ok": true
+   },
+   {
+    "name": "updatedName",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "updatedPhone",
+    "note": "unsettled: matches only the test's own input or request (input.newPhone) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   }
+  ]
+ }
+]

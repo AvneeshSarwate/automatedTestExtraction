@@ -1,0 +1,25 @@
+:root{--bg:#f5f7f9;--card:#fff;--ink:#1d2731;--muted:#5d6b78;--line:#dde3e8;--brand:#0f6e74;--brand-2:#e3f1f1;--warn:#a65b00;--warn-bg:#fff4e0;--bad:#a8202a;--bad-bg:#fdeaea;--ok:#1d6b3a;--ok-bg:#e5f5ea}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header.top{display:flex;align-items:center;gap:20px;padding:10px 24px;background:var(--brand);color:#fff}
+header.top .brand{font-weight:700;letter-spacing:.2px}header.top nav a{color:#fff;margin-right:14px;text-decoration:none;opacity:.9}
+header.top .who{margin-left:auto;font-size:13px}header.top button{background:transparent;border:1px solid #fff8;color:#fff;border-radius:4px;padding:3px 10px;cursor:pointer;margin-left:8px}
+main{max-width:980px;margin:24px auto;padding:0 16px}.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:16px}
+h1{font-size:22px;margin:0 0 14px}h2{font-size:17px;margin:0 0 10px}.muted{color:var(--muted)}
+label{display:block;font-weight:600;font-size:13px;margin:10px 0 4px}input[type=text],input[type=email],input[type=password],input[type=search],select,textarea{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.radios{display:flex;gap:18px;margin-top:6px}.radios label{font-weight:400;display:flex;gap:6px;align-items:center;margin:0}
+button.primary{background:var(--brand);color:#fff;border:0;border-radius:6px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}button.primary:disabled{opacity:.5;cursor:default}
+button.secondary{background:#fff;color:var(--brand);border:1px solid var(--brand);border-radius:6px;padding:8px 14px;font:inherit;cursor:pointer}
+button.danger{background:#fff;color:var(--bad);border:1px solid var(--bad);border-radius:6px;padding:8px 14px;font:inherit;cursor:pointer}
+.actions{display:flex;gap:10px;margin-top:16px}.err{background:var(--bad-bg);color:var(--bad);padding:8px 12px;border-radius:6px;margin:10px 0}.field-err{color:var(--bad);font-size:12px}
+.notice{background:var(--ok-bg);color:var(--ok);padding:10px 12px;border-radius:6px;margin:10px 0}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}th{font-size:12px;color:var(--muted);text-transform:uppercase}
+.days{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.days button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;cursor:pointer;min-width:84px;text-align:center}
+.days button small{display:block;color:var(--muted);font-size:11px}.days button.sel{border-color:var(--brand);background:var(--brand-2)}.days button:disabled{opacity:.45;cursor:default}
+.slots{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 12px}.slots button{border:1px solid var(--brand);color:var(--brand);background:#fff;border-radius:16px;padding:4px 12px;cursor:pointer}
+.slots button:disabled{border-color:var(--line);color:#aab4bd;text-decoration:line-through;cursor:default}.slots button.sel{background:var(--brand);color:#fff}
+.badge{display:inline-block;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:600}.badge.confirmed{background:var(--ok-bg);color:var(--ok)}.badge.pending_eligibility,.badge.insurance_review{background:var(--warn-bg);color:var(--warn)}.badge.cancelled{background:var(--bad-bg);color:var(--bad)}
+dl.kv{display:grid;grid-template-columns:180px 1fr;gap:6px 12px;margin:0}dl.kv dt{color:var(--muted)}dl.kv dd{margin:0}
+.spinner{display:inline-block;width:14px;height:14px;border:2px solid var(--warn);border-right-color:transparent;border-radius:50%;animation:sp 0.8s linear infinite;vertical-align:-2px;margin-right:6px}@keyframes sp{to{transform:rotate(360deg)}}
+.hold{background:var(--brand-2);padding:10px 12px;border-radius:6px;margin:10px 0}.boot{padding:40px;text-align:center;color:var(--muted)}
+.login{max-width:380px;margin:60px auto}

@@ -1,0 +1,118 @@
+{
+ "id": "learned.explain.label-code-map",
+ "pass": false,
+ "problems": [
+  "1 CONFLICT(s): previously settled items would change or unsettle — review, then fix the heuristic or re-run with --approve <ids|all>",
+  "leave-one-row-out mispredictions increase on: dev-a (1→3), dev-b (0→8), ho-a-20261124 (2→7)"
+ ],
+ "gains": [
+  {
+   "case": "dev-a",
+   "id": "certificate of insurance > issue COI {row}|<outcome>|certificateStatus",
+   "before": "flagged",
+   "after": "settled: mapValue(resp:GET /api/policies/{}/certificates#1:body$.items[0].status; {\"map\":\"{\\\"ISSUED\\\":\\\"Issued\\\",\\\"PENDING_REVIEW\\\":\\\"Pending underwriter review\\\"}\"})"
+  },
+  {
+   "case": "dev-a",
+   "id": "quote and bind > new business {row}|<outcome>|quoteStatus",
+   "before": "flagged",
+   "after": "settled: mapValue(resp:GET /api/quotes/{}#0:body$.status; {\"map\":\"{\\\"QUOTED\\\":\\\"Quoted\\\",\\\"REFERRED\\\":\\\"Referred to underwriting\\\",\\\"DECLINED\\\":\\\"Declined\\\"}\"})"
+  },
+  {
+   "case": "dev-b",
+   "id": "dual authorisation > {row} {scenario}|GET /api/sortcodes/{}#0|path[2]",
+   "before": "flagged",
+   "after": "settled: mapValue(input.sortCode; {\"map\":\"{\\\"200000\\\":\\\"200000\\\",\\\"309089\\\":\\\"309089\\\",\\\"401162\\\":\\\"401162\\\",\\\"60-83-71\\\":\\\"608371\\\",\\\"30-90-89\\\":\\\"309089\\\"}\"})"
+  },
+  {
+   "case": "dev-b",
+   "id": "dual authorisation > {row} {scenario}|POST /payees/new#0|form.sortCode",
+   "before": "flagged",
+   "after": "settled: mapValue(input.sortCode; {\"map\":\"{\\\"200000\\\":\\\"20-00-00\\\",\\\"309089\\\":\\\"30-90-89\\\",\\\"401162\\\":\\\"40-11-62\\\",\\\"60-83-71\\\":\\\"60-83-71\\\",\\\"30-90-89\\\":\\\"30-90-89\\\"}\"})"
+  },
+  {
+   "case": "dev-b",
+   "id": "make a payment > {row} {scenario}|GET /api/sortcodes/{}#0|path[2]",
+   "before": "flagged",
+   "after": "settled: mapValue(input.sortCode; {\"map\":\"{\\\"200000\\\":\\\"200000\\\",\\\"309089\\\":\\\"309089\\\",\\\"401162\\\":\\\"401162\\\",\\\"30-90-89\\\":\\\"309089\\\",\\\"60-83-71\\\":\\\"608371\\\"}\"})"
+  },
+  {
+   "case": "dev-b",
+   "id": "make a payment > {row} {scenario}|POST /payees/new#0|form.sortCode",
+   "before": "flagged",
+   "after": "settled: mapValue(input.sortCode; {\"map\":\"{\\\"200000\\\":\\\"20-00-00\\\",\\\"309089\\\":\\\"30-90-89\\\",\\\"401162\\\":\\\"40-11-62\\\",\\\"30-90-89\\\":\\\"30-90-89\\\",\\\"60-83-71\\\":\\\"60-83-71\\\"}\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|PATCH /api/v1/appointments/{}#0|body$.changeReason",
+   "before": "flagged",
+   "after": "settled: mapValue(input.changeReason; {\"map\":\"{\\\"Practitioner unavailable\\\":\\\"practitioner_unavailable\\\",\\\"Scheduling error\\\":\\\"scheduling_error\\\",\\\"Patient request\\\":\\\"patient_request\\\"}\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|POST /api/v1/appointments#0|body$.reminderChannel",
+   "before": "flagged",
+   "after": "settled: mapValue(input.reminderChannel; {\"map\":\"{\\\"Email\\\":\\\"email\\\",\\\"Text message (SMS)\\\":\\\"sms\\\"}\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|POST /api/v1/appointments/{}/{}#0|body$.reasonCode",
+   "before": "flagged",
+   "after": "settled: mapValue(input.changeReason; {\"map\":\"{\\\"Clinic initiated\\\":\\\"clinic_initiated\\\",\\\"No longer needed\\\":\\\"no_longer_needed\\\",\\\"Patient request\\\":\\\"patient_request\\\",\\\"Patient illness\\\":\\\"illness\\\"}\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|POST /api/v1/appointments#0|body$.reminderChannel",
+   "before": "flagged",
+   "after": "settled: mapValue(input.reminderChannel; {\"map\":\"{\\\"Text message (SMS)\\\":\\\"sms\\\",\\\"Email\\\":\\\"email\\\"}\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|POST /api/v1/patients#0|body$.coverage.type",
+   "before": "flagged",
+   "after": "settled: mapValue(input.coverage; {\"map\":\"{\\\"Self-pay\\\":\\\"self_pay\\\",\\\"Insurance\\\":\\\"insurance\\\"}\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|POST /api/v1/patients#0|body$.sex",
+   "before": "flagged",
+   "after": "settled: mapValue(input.sex; {\"map\":\"{\\\"Male\\\":\\\"male\\\",\\\"Female\\\":\\\"female\\\",\\\"Prefer not to say\\\":\\\"unknown\\\",\\\"Other\\\":\\\"other\\\"}\"})"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|<outcome>|appointmentStatus",
+   "before": "settled: input.expectedStatus",
+   "after": "settled: mapValue(resp:GET /api/v1/appointments/{}#0:body$.status; {\"map\":\"{\\\"confirmed\\\":\\\"Confirmed\\\",\\\"insurance_review\\\":\\\"Insurance review\\\"}\"})"
+  }
+ ],
+ "shadows": [
+  {
+   "case": "dev-a",
+   "id": "certificate of insurance > issue COI {row}|GET /api/policies#0|query.q",
+   "before": "settled: input.policyNumber",
+   "after": "settled: mapValue(input.state; {\"map\":\"{\\\"GA\\\":\\\"GL-TX-100101\\\",\\\"NY\\\":\\\"GL-NY-100301\\\",\\\"FL\\\":\\\"BOP-FL-100102\\\",\\\"TX\\\":\\\"GL-TX-100101\\\",\\\"NJ\\\":\\\"BOP-IL-100302\\\",\\\"PA\\\":\\\"GL-NY-100301\\\",\\\"AZ\\\":\\\"BOP-AZ-100202\\\",\\\"IL\\\":\\\"BOP-IL-100302\\\",\\\"CA\\\":\\\"GL-CA-100201\\\",\\\"NV\\\":\\\"GL-CA-100201\\\"}\"})"
+  },
+  {
+   "case": "dev-a",
+   "id": "quote and bind > new business {row}|POST /api/submissions#0|body$.priorClaims",
+   "before": "settled: input.priorClaims",
+   "after": "settled: mapValue(input.holderZip; {\"map\":\"{\\\"10001\\\":\\\"1\\\",\\\"10007\\\":\\\"0\\\",\\\"33131\\\":\\\"1\\\",\\\"60601\\\":\\\"3\\\",\\\"60654\\\":\\\"0\\\",\\\"60657\\\":\\\"2\\\",\\\"77002\\\":\\\"0\\\",\\\"78701\\\":\\\"0\\\",\\\"85004\\\":\\\"0\\\",\\\"94102\\\":\\\"1\\\",\\\"94105\\\":\\\"0\\\"}\"})"
+  }
+ ],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 3,
+  "dev-b": 8,
+  "ho-a-20261124": 7,
+  "pub-toolshop": 0
+ }
+}

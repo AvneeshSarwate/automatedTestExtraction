@@ -1,0 +1,98 @@
+{
+ "id": "learned.branch.categorical-pair",
+ "pass": false,
+ "problems": [
+  "3 CONFLICT(s): previously settled items would change or unsettle — review, then fix the heuristic or re-run with --approve <ids|all>"
+ ],
+ "gains": [
+  {
+   "case": "dev-b",
+   "id": "dual authorisation > {row} {scenario}|GET /api/payments/{}/status#0|<branch>",
+   "before": "flagged",
+   "after": "settled: pair(input.daysAhead, input.decision) == \"0|approve\""
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape 1>",
+   "before": "flagged",
+   "after": "settled: pair(input.hazmat, input.mode) == \"no|FCL\""
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape 3>",
+   "before": "flagged",
+   "after": "settled: pair(input.hazmat, input.mode) == \"no|AIR\""
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape 5>",
+   "before": "flagged",
+   "after": "settled: pair(input.hazmat, input.mode) == \"no|LCL\""
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape 6>",
+   "before": "flagged",
+   "after": "settled: pair(input.hazmat, input.mode) == \"yes|FCL\""
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /portal/bookings#0|<shape 1>",
+   "before": "flagged",
+   "after": "settled: pair(input.insurance, filled(input.cardExpiry)) == \"no|empty\""
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /portal/bookings#0|<shape 3>",
+   "before": "flagged",
+   "after": "settled: pair(input.insurance, filled(input.cardExpiry)) == \"yes|filled\""
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape 4>",
+   "before": "settled: input.expectBooking == \"ON_HOLD\"",
+   "after": "settled: pair(input.hazmat, input.mode) == \"yes|AIR\""
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /portal/bookings#0|<shape 2>",
+   "before": "settled: input.cargoValue in [\"12,750.50\",\"250,000\",\"42,000\"]",
+   "after": "settled: pair(input.insurance, filled(input.cardExpiry)) == \"yes|empty\""
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /portal/bookings#0|<shape 4>",
+   "before": "settled: input.cardExpiry in [\"01/29\",\"03/30\",\"08/28\",\"10/29\"]",
+   "after": "settled: pair(input.insurance, filled(input.cardExpiry)) == \"no|filled\""
+  }
+ ],
+ "shadows": [],
+ "basePred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "baseWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "ho-b-20261124": [],
+  "pub-toolshop": []
+ },
+ "candWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "ho-b-20261124": [],
+  "pub-toolshop": []
+ }
+}

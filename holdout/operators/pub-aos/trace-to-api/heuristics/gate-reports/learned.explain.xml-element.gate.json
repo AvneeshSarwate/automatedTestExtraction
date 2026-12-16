@@ -1,0 +1,98 @@
+{
+ "id": "learned.explain.xml-element",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|GET /order/api/v1/carts/{}#0|header.authorization",
+   "before": "flagged",
+   "after": "settled: \"Basic \" + xmlText(resp:POST /accountservice/ws/{}#3:raw; {\"tag\":\"t_authorization\"})"
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/{}#3|body",
+   "before": "flagged",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(req:POST /accountservice/ws/{}#2:body; {\"tag\":\"email\"}) + \"</email><loginPassword>\" + input.password + \"</loginPassword><loginUser>\" + xmlText(req:POST /accountservice/ws/{}#2:body; {\"tag\":\"loginName\"}) + \"</loginUser></AccountLoginRequest></soap:Body></soap:Enve...\""
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/{}#4|body",
+   "before": "flagged",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(resp:POST /accountservice/ws/{}#3:raw; {\"tag\":\"userId\"}) + \"</loginUser><base64Token>\" + \"Basic \" + xmlText(resp:POST /accountservice/ws/{}#3:raw; {\"tag\":\"t_authorization\"}) + \"</base64Token></AccountLogoutRequest></soap:Body></soap:E...\""
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|<outcome>|loginError",
+   "before": "settled: between(resp:POST /accountservice/ws/{}#5:raw; {\"before\":\"<ns2:reason>\",\"after\":\"<\"})",
+   "after": "settled: xmlText(resp:POST /accountservice/ws/{}#5:raw; {\"tag\":\"reason\"})"
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|<outcome>|updatedCountry",
+   "before": "settled: first(between(resp:POST /accountservice/ws/{}#11:raw; {\"before\":\"countryName>\",\"after\":\"<\"}) | input.newCountry)",
+   "after": "settled: first(xmlText(resp:POST /accountservice/ws/{}#11:raw; {\"tag\":\"countryName\"}) | xmlText(resp:POST /accountservice/ws/{}#12:raw; {\"tag\":\"countryName\"}))"
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|GET /order/api/v1/carts/{}#0|path[4]",
+   "before": "settled: between(resp:POST /accountservice/ws/{}#3:raw; {\"before\":\"<ns2:userId>\",\"after\":\"<\"})",
+   "after": "settled: xmlText(resp:POST /accountservice/ws/{}#3:raw; {\"tag\":\"userId\"})"
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|GET /order/api/v1/carts/{}#1|header.authorization",
+   "before": "settled: req:GET /order/api/v1/carts/{}#0:header.authorization",
+   "after": "settled: xmlText(req:POST /accountservice/ws/{}#4:body; {\"tag\":\"base64Token\"})"
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|GET /order/api/v1/carts/{}#1|path[4]",
+   "before": "settled: resp:GET /order/api/v1/carts/{}#0:body$.userId",
+   "after": "settled: xmlText(resp:POST /accountservice/ws/{}#5:raw; {\"tag\":\"userId\"})"
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/{}#15|body",
+   "before": "settled: req:POST /accountservice/ws/{}#4:body",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(req:POST /accountservice/ws/{}#14:body; {\"tag\":\"accountId\"}) + \"</loginUser><base64Token>\" + xmlText(req:POST /accountservice/ws/{}#14:body; {\"tag\":\"base64Token\"}) + \"</base64Token></AccountLogoutRequest></soap:Body></soap:E...\""
+  }
+ ],
+ "basePred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "pub-aos-20261125": 3,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "pub-aos-20261125": 3,
+  "pub-toolshop": 0
+ },
+ "baseWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "pub-aos-20261125": [
+   "[account-account-A01-us-direct-login-repeat1] POST /accountservice/ws/{}#10 cookie._ga_56EMNRF2S2: req:GET /css/images/SafePay.png#0:cookie._ga_56EMNRF2S2 → \"GS2.2.s1795552820$o1$g1$t1795552830$j50$l0$h0\" but UI sent \"GS2.2.s1795552820$o1$g1$t1795552831$j49$l0$h0\"",
+   "[account-account-A04-in-wrong-then-right] POST /accountservice/ws/{}#11 cookie._ga_56EMNRF2S2: req:POST /accountservice/ws/{}#10:cookie._ga_56EMNRF2S2 → \"GS2.2.s1795552427$o1$g1$t1795552436$j51$l0$h0\" but UI sent \"GS2.2.s1795552427$o1$g1$t1795552437$j50$l0$h0\"",
+   "[account-account-A06-es-wrong-country-change] outcome updatedCountry: first(between(resp:POST /accountservice/ws/{}#11:raw; {\"before\":\"countryName>\",\"after\":\"<\"}) | input.country) → \"Spain\" but UI showed \"Portugal\""
+  ],
+  "pub-toolshop": []
+ },
+ "candWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "pub-aos-20261125": [
+   "[account-account-A01-us-direct-login-repeat1] POST /accountservice/ws/{}#10 cookie._ga_56EMNRF2S2: req:GET /css/images/SafePay.png#0:cookie._ga_56EMNRF2S2 → \"GS2.2.s1795552820$o1$g1$t1795552830$j50$l0$h0\" but UI sent \"GS2.2.s1795552820$o1$g1$t1795552831$j49$l0$h0\"",
+   "[account-account-A04-in-wrong-then-right] POST /accountservice/ws/{}#11 cookie._ga_56EMNRF2S2: req:POST /accountservice/ws/{}#10:cookie._ga_56EMNRF2S2 → \"GS2.2.s1795552427$o1$g1$t1795552436$j51$l0$h0\" but UI sent \"GS2.2.s1795552427$o1$g1$t1795552437$j50$l0$h0\"",
+   "[account-account-A06-es-wrong-country-change] outcome updatedCountry: first(between(resp:POST /accountservice/ws/{}#11:raw; {\"before\":\"countryName>\",\"after\":\"<\"}) | input.country) → \"Spain\" but UI showed \"Portugal\""
+  ],
+  "pub-toolshop": []
+ }
+}

@@ -1,0 +1,815 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r04",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r04",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r04",
+   "inputs": {
+    "id": {
+     "value": "r04"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "los"
+    },
+    "destLocode": {
+     "value": "USLAX"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5521"
+    },
+    "consigneeName": {
+     "value": "Pacific Home Goods"
+    },
+    "goodsDescription": {
+     "value": "Rattan furniture"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "18500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6a7e0e79b018d08c9d1bb20be79999a7778399f7ee17258b3a0d36d4b4a7bec5",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "12/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-5521.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540139221
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540139221,
+   "rowId": "r04",
+   "inputs": {
+    "id": {
+     "value": "r04"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "los"
+    },
+    "destLocode": {
+     "value": "USLAX"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5521"
+    },
+    "consigneeName": {
+     "value": "Pacific Home Goods"
+    },
+    "goodsDescription": {
+     "value": "Rattan furniture"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "18500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6a7e0e79b018d08c9d1bb20be79999a7778399f7ee17258b3a0d36d4b4a7bec5",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "12/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-5521.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540139221,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540139250,
+   "name": "username",
+   "value": "northwind.ship"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540139254,
+   "name": "password",
+   "secret": true,
+   "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268",
+   "t": 1795540139365
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268",
+   "t": 1795540139365
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540139375,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540139377,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540139382,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540139383,
+   "name": "mode",
+   "value": "FCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540139387,
+   "name": "originQuery",
+   "value": "Singa"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540139391,
+   "name": "originLocode",
+   "value": "SGSIN"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "3e9e9a989f40e2ca",
+   "b64": "Pp6amJ9A4so=",
+   "t": 1795540139644
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=Singa&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540139646
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540139718,
+   "name": "destQuery",
+   "value": "los"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540139729,
+   "name": "destLocode",
+   "value": "USLAX"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "d640863e09a788d2",
+   "b64": "1kCGPgmniNI=",
+   "t": 1795540139982
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=los&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540139983
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540140048,
+   "name": "containerType",
+   "value": "20GP"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540140054,
+   "name": "containerCount",
+   "value": "1"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540140060,
+   "name": "incoterm",
+   "value": "CIF"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "45ecf285-faec-4630-978b-d5393c2dc53b",
+   "t": 1795540140092
+  },
+  {
+   "kind": "gen.random",
+   "hex": "48ca810bb83d5044",
+   "b64": "SMqBC7g9UEQ=",
+   "t": 1795540140092
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540140092
+  },
+  {
+   "kind": "gen.random",
+   "hex": "1ac9c1d7b1fea651",
+   "b64": "GsnB17H+plE=",
+   "t": 1795540140607
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_61da17cb42a9f5fb",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540140607
+  },
+  {
+   "kind": "gen.random",
+   "hex": "6f1e547a4721916c",
+   "b64": "bx5UekchkWw=",
+   "t": 1795540141118
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_61da17cb42a9f5fb",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540141118
+  },
+  {
+   "kind": "gen.random",
+   "hex": "49589c7ea3df9918",
+   "b64": "SVicfqPfmRg=",
+   "t": 1795540141624
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_61da17cb42a9f5fb",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540141625
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540141923,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540141927,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540141927,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540141932,
+   "name": "offerTotal",
+   "actual": "$2,291.48",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540141936,
+   "name": "offerCarrier",
+   "actual": "Nordline Container Lines",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540141936,
+   "name": "service",
+   "value": "STANDARD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "9fa554fd143f1d88",
+   "b64": "n6VU/RQ/HYg=",
+   "t": 1795540141959
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_0221afa13033780a/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540141959
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_61da17cb42a9f5fb\",\"offerId\":\"ofr_0221afa13033780a\",\"service\":\"STANDARD\",\"holdId\":\"hld_78aa44258ec083d7\"}",
+   "t": 1795540141973
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "2f0ee2a0-2e42-4e4c-99bc-a8defe6d316d",
+   "t": 1795540141990
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "2f0ee2a0-2e42-4e4c-99bc-a8defe6d316d",
+   "t": 1795540141990
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "94d3db06-be21-44bd-bab3-cd4a5d4ce64f",
+   "t": 1795540141990
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540141990
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540142009,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540142011,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_61da17cb42a9f5fb\",\"offerId\":\"ofr_0221afa13033780a\",\"service\":\"STANDARD\",\"holdId\":\"hld_78aa44258ec083d7\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_78aa44258ec083d7"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540142011,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540142011,
+   "name": "poNumber",
+   "value": "NW-5521"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540142015,
+   "name": "consigneeName",
+   "value": "Pacific Home Goods"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540142019,
+   "name": "goodsDescription",
+   "value": "Rattan furniture"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540142022,
+   "name": "insurance",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540142049,
+   "name": "cargoValue",
+   "value": "18500"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "74d07c6b112fc9f4",
+   "b64": "dNB8axEvyfQ=",
+   "t": 1795540142406
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/insurance/quote?holdId=hld_78aa44258ec083d7&insuredValue=18500",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/booking.js?v=2026.11.3:20:22\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540142406
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540142842,
+   "name": "insurancePremium",
+   "actual": "$64.75",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540142844,
+   "name": "grandTotal",
+   "actual": "$2,356.23",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540142866,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540142868,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_61da17cb42a9f5fb\",\"offerId\":\"ofr_0221afa13033780a\",\"service\":\"STANDARD\",\"holdId\":\"hld_78aa44258ec083d7\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_78aa44258ec083d7"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540142868,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540142868,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "6a7e0e79b018d08c9d1bb20be79999a7778399f7ee17258b3a0d36d4b4a7bec5",
+   "length": 19
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540142885,
+   "name": "cardExpiry",
+   "value": "12/29"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540142890,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.7680867208691395,
+   "t": 1795540142931
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540142933,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540142935,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_61da17cb42a9f5fb\",\"offerId\":\"ofr_0221afa13033780a\",\"service\":\"STANDARD\",\"holdId\":\"hld_78aa44258ec083d7\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_78aa44258ec083d7"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540142935,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_rnfuqui5\"}",
+   "t": 1795540142945
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540142946
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:token\",\"requestId\":\"req_rnfuqui5\",\"token\":{\"id\":\"tok_73d7f35eed00f69564fe2a50\",\"card\":{\"brand\":\"visa\",\"last4\":\"1111\",\"exp_month\":12,\"exp_year\":2029}}}",
+   "t": 1795540142947
+  },
+  {
+   "kind": "gen.random",
+   "hex": "81c7b3ec4f293221",
+   "b64": "gcez7E8pMiE=",
+   "t": 1795540142957
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-MR3VV",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540142958
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540142975,
+   "name": "bookingRef",
+   "actual": "FBK-261124-MR3VV",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "b969c4bc54faaf55",
+   "b64": "uWnEvFT6r1U=",
+   "t": 1795540143567
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-MR3VV",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540143567
+  },
+  {
+   "kind": "gen.random",
+   "hex": "e064a18a04389b4a",
+   "b64": "4GShigQ4m0o=",
+   "t": 1795540144171
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-MR3VV",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540144172
+  },
+  {
+   "kind": "gen.random",
+   "hex": "1740c94ec0848490",
+   "b64": "F0DJTsCEhJA=",
+   "t": 1795540144777
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-MR3VV",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540144778
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540145297,
+   "name": "bookingStatus",
+   "actual": "Confirmed",
+   "expected": "Confirmed"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540145299,
+   "name": "bookingTotal",
+   "actual": "$2,356.23",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540145302,
+   "name": "bookingPo",
+   "actual": "NW-5521",
+   "expected": "NW-5521"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540145305,
+   "name": "carrierRef",
+   "actual": "NOR83599331",
+   "expected": {
+    "regex": "^[A-Z]{3}\\d{8}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540145305,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540145306,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_61da17cb42a9f5fb\",\"offerId\":\"ofr_0221afa13033780a\",\"service\":\"STANDARD\",\"holdId\":\"hld_78aa44258ec083d7\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-MR3VV"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540145306
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540145307,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "bbccafda-a8ea-45f9-bdc1-48d0db5fc268"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_61da17cb42a9f5fb\",\"offerId\":\"ofr_0221afa13033780a\",\"service\":\"STANDARD\",\"holdId\":\"hld_78aa44258ec083d7\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-MR3VV"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540145308,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "8cb6ecd0866cb62ba2da81d65f9dd1e0e32a2235a2550f1540919e4c0910fd45"
+    }
+   ]
+  }
+ ]
+}

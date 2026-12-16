@@ -1,0 +1,29 @@
+{
+ "id": "learned.lib.date-format",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|POST /api/v1/patients#0|body$.dateOfBirth",
+   "before": "flagged",
+   "after": "settled: mdyToIso(input.dob)"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ }
+}

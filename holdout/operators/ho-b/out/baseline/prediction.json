@@ -1,0 +1,53 @@
+[
+ {
+  "flowId": "quote and book shipment {row}",
+  "rows": 12,
+  "heldOutRuns": 24,
+  "fields": {
+   "correct": 2108,
+   "wrong": 2,
+   "unpredicted": 164,
+   "missing": 124
+  },
+  "steps": {
+   "correct": 220,
+   "wrong": 0,
+   "unknown": 100,
+   "unmodeled": 0
+  },
+  "novelRuns": 4,
+  "outcomes": {
+   "correct": 116,
+   "wrong": 0,
+   "unpredicted": 50
+  },
+  "wrong": [
+   "[quote-and-book-quote-and-book-shipment-r08-chromium] GET /bff/v2/insurance/quote#0 query.insuredValue: numfmt(input.cargoValue; {\"dec\":0,\"group\":\"\",\"point\":\".\"}) → \"12751\" but UI sent \"12750.50\"",
+   "[quote-and-book-quote-and-book-shipment-r08-chromium-repeat1] GET /bff/v2/insurance/quote#0 query.insuredValue: numfmt(input.cargoValue; {\"dec\":0,\"group\":\"\",\"point\":\".\"}) → \"12751\" but UI sent \"12750.50\""
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rows": 12,
+  "heldOutRuns": 24,
+  "fields": {
+   "correct": 1484,
+   "wrong": 0,
+   "unpredicted": 122,
+   "missing": 0
+  },
+  "steps": {
+   "correct": 154,
+   "wrong": 0,
+   "unknown": 110,
+   "unmodeled": 0
+  },
+  "novelRuns": 2,
+  "outcomes": {
+   "correct": 22,
+   "wrong": 0,
+   "unpredicted": 66
+  },
+  "wrong": []
+ }
+]

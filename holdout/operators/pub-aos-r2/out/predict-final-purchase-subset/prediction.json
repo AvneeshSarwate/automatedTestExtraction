@@ -1,0 +1,26 @@
+[
+ {
+  "flowId": "purchase {row}",
+  "rows": 4,
+  "heldOutRuns": 8,
+  "fields": {
+   "correct": 0,
+   "wrong": 0,
+   "unpredicted": 0,
+   "missing": 0
+  },
+  "steps": {
+   "correct": 0,
+   "wrong": 0,
+   "unknown": 0,
+   "unmodeled": 0
+  },
+  "novelRuns": 8,
+  "outcomes": {
+   "correct": 0,
+   "wrong": 0,
+   "unpredicted": 0
+  },
+  "wrong": []
+ }
+]

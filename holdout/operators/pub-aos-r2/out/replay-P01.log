@@ -1,0 +1,4 @@
+purchase {row} P01-us-safepay-speaker: FAIL — POST /accountservice/ws/GetAccountConfigurationRequest#0: copied recorded UI values for unsettled fields: cookie._ga (flagged), cookie._ga_TBPYED8WSW (flagged)
+wrote out/replay-P01/replay.md
+
+EXIT 2 WALL 23.5s

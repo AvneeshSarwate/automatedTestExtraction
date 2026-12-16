@@ -1,0 +1,482 @@
+[
+ {
+  "flowId": "purchase: {row}",
+  "rowId": "std-backpack-onesie",
+  "verdict": "PASS",
+  "reasons": [],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartBadge",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cartItemCount",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "checkoutError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+   },
+   {
+    "name": "completeHeader",
+    "note": "unsettled: constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "itemTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "paymentInfo",
+    "note": "unsettled: constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "stillOnOverview",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+   },
+   {
+    "name": "tax",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   }
+  ]
+ },
+ {
+  "flowId": "purchase: {row}",
+  "rowId": "std-three-items-hilo",
+  "verdict": "PASS",
+  "reasons": [],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartBadge",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cartItemCount",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "checkoutError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+   },
+   {
+    "name": "completeHeader",
+    "note": "unsettled: constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "itemTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "paymentInfo",
+    "note": "unsettled: constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "stillOnOverview",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+   },
+   {
+    "name": "tax",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   }
+  ]
+ },
+ {
+  "flowId": "purchase: {row}",
+  "rowId": "std-single-lohi",
+  "verdict": "PASS",
+  "reasons": [],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartBadge",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cartItemCount",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "checkoutError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+   },
+   {
+    "name": "completeHeader",
+    "note": "unsettled: constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "itemTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "paymentInfo",
+    "note": "unsettled: constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "stillOnOverview",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+   },
+   {
+    "name": "tax",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   }
+  ]
+ },
+ {
+  "flowId": "purchase: {row}",
+  "rowId": "std-remove-in-cart",
+  "verdict": "PASS",
+  "reasons": [],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartBadge",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cartItemCount",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "checkoutError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+   },
+   {
+    "name": "completeHeader",
+    "note": "unsettled: constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "itemTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "paymentInfo",
+    "note": "unsettled: constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "stillOnOverview",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+   },
+   {
+    "name": "tax",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   }
+  ]
+ },
+ {
+  "flowId": "purchase: {row}",
+  "rowId": "perf-glitch-jacket",
+  "verdict": "PASS",
+  "reasons": [],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartBadge",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cartItemCount",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "checkoutError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+   },
+   {
+    "name": "completeHeader",
+    "note": "unsettled: constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "itemTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "paymentInfo",
+    "note": "unsettled: constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "stillOnOverview",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+   },
+   {
+    "name": "tax",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   }
+  ]
+ },
+ {
+  "flowId": "purchase: {row}",
+  "rowId": "visual-user-two-items",
+  "verdict": "PASS",
+  "reasons": [],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartBadge",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cartItemCount",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "checkoutError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+   },
+   {
+    "name": "completeHeader",
+    "note": "unsettled: constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "itemTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "paymentInfo",
+    "note": "unsettled: constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "stillOnOverview",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+   },
+   {
+    "name": "tax",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   }
+  ]
+ },
+ {
+  "flowId": "purchase: {row}",
+  "rowId": "std-missing-postal",
+  "verdict": "PASS",
+  "reasons": [],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartBadge",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cartItemCount",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "checkoutError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+   },
+   {
+    "name": "completeHeader",
+    "note": "unsettled: constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "itemTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "paymentInfo",
+    "note": "unsettled: constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "stillOnOverview",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+   },
+   {
+    "name": "tax",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   }
+  ]
+ },
+ {
+  "flowId": "purchase: {row}",
+  "rowId": "error-user-finish-broken",
+  "verdict": "PASS",
+  "reasons": [],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartBadge",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cartItemCount",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "checkoutError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+   },
+   {
+    "name": "completeHeader",
+    "note": "unsettled: constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "itemTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "paymentInfo",
+    "note": "unsettled: constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "stillOnOverview",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+   },
+   {
+    "name": "tax",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   }
+  ]
+ }
+]

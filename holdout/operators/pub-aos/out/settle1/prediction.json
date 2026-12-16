@@ -1,0 +1,30 @@
+[
+ {
+  "flowId": "account {row}",
+  "rows": 6,
+  "heldOutRuns": 11,
+  "fields": {
+   "correct": 2927,
+   "wrong": 2,
+   "unpredicted": 418,
+   "missing": 18
+  },
+  "steps": {
+   "correct": 297,
+   "wrong": 0,
+   "unknown": 11,
+   "unmodeled": 0
+  },
+  "novelRuns": 0,
+  "outcomes": {
+   "correct": 13,
+   "wrong": 1,
+   "unpredicted": 90
+  },
+  "wrong": [
+   "[account-account-A01-us-direct-login-repeat1] POST /accountservice/ws/{}#10 cookie._ga_56EMNRF2S2: req:GET /css/images/SafePay.png#0:cookie._ga_56EMNRF2S2 → \"GS2.2.s1795552820$o1$g1$t1795552830$j50$l0$h0\" but UI sent \"GS2.2.s1795552820$o1$g1$t1795552831$j49$l0$h0\"",
+   "[account-account-A04-in-wrong-then-right] POST /accountservice/ws/{}#11 cookie._ga_56EMNRF2S2: req:POST /accountservice/ws/{}#10:cookie._ga_56EMNRF2S2 → \"GS2.2.s1795552427$o1$g1$t1795552436$j51$l0$h0\" but UI sent \"GS2.2.s1795552427$o1$g1$t1795552437$j50$l0$h0\"",
+   "[account-account-A06-es-wrong-country-change] outcome updatedCountry: first(between(resp:POST /accountservice/ws/{}#11:raw; {\"before\":\"countryName>\",\"after\":\"<\"}) | input.country) → \"Spain\" but UI showed \"Portugal\""
+  ]
+ }
+]

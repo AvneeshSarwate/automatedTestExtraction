@@ -1,0 +1,16 @@
+{
+  "branches": {
+    "quote and book shipment {row}|GET /select-account#0": "resp:POST /login#0:location.path[0] == \"select-account\"",
+    "quote and book shipment {row}|POST /session/account#0": "resp:GET /select-account#0:status == \"200\"",
+    "track shipment and upload document {row}|GET /select-account#0": "resp:POST /login#0:location.path[0] == \"select-account\"",
+    "track shipment and upload document {row}|POST /session/account#0": "resp:GET /select-account#0:status == \"200\"",
+    "quote and book shipment {row}|GET /bff/v2/insurance/quote#0": "input.insurance == \"yes\"",
+    "quote and book shipment {row}|GET /portal/bookings/{}#0": "resp:POST /portal/bookings#0:status == \"303\"",
+    "quote and book shipment {row}|GET /bff/v2/bookings/{}#0": "resp:GET /portal/bookings/{}#0:status == \"200\"",
+    "track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents/{}/finalize#0": "resp:POST /bff/v2/shipments/{}/documents#0:status == \"201\"",
+    "track shipment and upload document {row}|GET /bff/v2/documents/{}#0": "resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:status == \"202\""
+  },
+  "fields": {
+    "quote and book shipment {row}|GET /bff/v2/locations#1|query.kind": "req:GET /bff/v2/locations#0:query.kind"
+  }
+}

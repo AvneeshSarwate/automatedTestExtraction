@@ -1,0 +1,48 @@
+{
+ "id": "learned.explain.keyed-lookup-transformed",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/patients/{}#0|path[3]",
+   "before": "flagged",
+   "after": "settled: pickJson(resp:GET /api/v1/patients#0:json, mdyToIso(input.searchDob); {\"arr\":\"$.items\",\"key\":\"$.dateOfBirth\",\"field\":\"$.id\"})"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/patients/{}#1|path[3]",
+   "before": "settled: req:GET /api/v1/patients/{}/appointments#0:path[3]",
+   "after": "settled: pickJson(resp:GET /api/v1/patients#0:json, mdyToIso(input.searchDob); {\"arr\":\"$.items\",\"key\":\"$.dateOfBirth\",\"field\":\"$.id\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/patients/{}/appointments#0|path[3]",
+   "before": "settled: resp:GET /api/v1/patients/{}#0:body$.id",
+   "after": "settled: pickJson(resp:GET /api/v1/patients#0:json, mdyToIso(input.searchDob); {\"arr\":\"$.items\",\"key\":\"$.dateOfBirth\",\"field\":\"$.id\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|POST /api/v1/appointments#0|body$.patientId",
+   "before": "settled: resp:GET /api/v1/patients/{}#1:body$.id",
+   "after": "settled: pickJson(resp:GET /api/v1/patients#0:json, mdyToIso(input.searchDob); {\"arr\":\"$.items\",\"key\":\"$.dateOfBirth\",\"field\":\"$.id\"})"
+  }
+ ],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ }
+}

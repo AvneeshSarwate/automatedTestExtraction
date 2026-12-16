@@ -1,0 +1,84 @@
+{
+ "id": "learned.explain.xml-element-template",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/AccountLoginRequest#0|body",
+   "before": "flagged",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(req:POST /accountservice/ws/AccountCreateRequest#0:body; {\"tag\":\"email\"}) + \"</email><loginPassword>«secret:password»</loginPassword><...\" + between(req:POST /accountservice/ws/AccountCreateRequest#0:body; {\"before\":\"ryId><email>\",\"after\":\"@\"}) + \"</loginUser></AccountLoginRequest></soap:Body></soap:Enve...\""
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/AccountLoginRequest#2|body",
+   "before": "flagged",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(req:POST /accountservice/ws/AccountLoginRequest#1:body; {\"tag\":\"loginUser\"}) + \"</loginUser></AccountLoginRequest></soap:Body></soap:Enve...\""
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/AccountLogoutRequest#1|body",
+   "before": "settled: req:POST /accountservice/ws/AccountLogoutRequest#0:body",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + resp:GET /order/api/v1/carts/{}#1:body$.userId + \"</loginUser><base64Token>Basic «secret:credentials»</base...\""
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/GetAccountByIdNewRequest#1|body",
+   "before": "settled: req:POST /accountservice/ws/GetAccountByIdNewRequest#0:body",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(resp:POST /accountservice/ws/GetAddressesByAccountIdRequest#0:raw; {\"tag\":\"accountId\"}) + \"</accountId><base64Token>Basic «secret:credentials»</base...\""
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/GetAccountByIdNewRequest#2|body",
+   "before": "settled: req:POST /accountservice/ws/GetAccountByIdNewRequest#1:body",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(resp:POST /accountservice/ws/GetAddressesByAccountIdRequest#0:raw; {\"tag\":\"accountId\"}) + \"</accountId><base64Token>Basic «secret:credentials»</base...\""
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/GetAccountPaymentPreferencesRequest#0|body",
+   "before": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + resp:GET /order/api/v1/carts/{}#1:body$.userId + \"</accountId><base64Token>Basic «secret:credentials»</base...\"",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(resp:POST /accountservice/ws/GetAddressesByAccountIdRequest#0:raw; {\"tag\":\"accountId\"}) + \"</accountId><base64Token>Basic «secret:credentials»</base...\""
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/GetAccountPaymentPreferencesRequest#1|body",
+   "before": "settled: req:POST /accountservice/ws/GetAccountPaymentPreferencesRequest#0:body",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(resp:POST /accountservice/ws/GetAddressesByAccountIdRequest#1:raw; {\"tag\":\"accountId\"}) + \"</accountId><base64Token>Basic «secret:credentials»</base...\""
+  },
+  {
+   "case": "pub-aos-20261125",
+   "id": "account {row}|POST /accountservice/ws/GetAddressesByAccountIdRequest#1|body",
+   "before": "settled: req:POST /accountservice/ws/GetAddressesByAccountIdRequest#0:body",
+   "after": "settled: \"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?><soap:Envelope xmln...\" + xmlText(resp:POST /accountservice/ws/GetAddressesByAccountIdRequest#0:raw; {\"tag\":\"accountId\"}) + \"</accountId><base64Token>Basic «secret:credentials»</base...\""
+  }
+ ],
+ "basePred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "pub-aos-20261125": 0,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "pub-aos-20261125": 0,
+  "pub-toolshop": 0
+ },
+ "baseWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "pub-aos-20261125": [],
+  "pub-toolshop": []
+ },
+ "candWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "pub-aos-20261125": [],
+  "pub-toolshop": []
+ }
+}

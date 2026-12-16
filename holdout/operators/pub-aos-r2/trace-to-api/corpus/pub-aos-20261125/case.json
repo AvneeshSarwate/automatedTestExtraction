@@ -1,0 +1,8 @@
+{
+ "name": "pub-aos-20261125",
+ "addedAt": "2026-11-25T16:45:22.678Z",
+ "runs": 28,
+ "allowOrigins": [],
+ "note": "account flow only (purchase dir too slow for the 5-min gate budget)",
+ "gridFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/pub-aos/grid.json"
+}

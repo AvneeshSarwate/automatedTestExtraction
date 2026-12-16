@@ -1,0 +1,56 @@
+{
+ "id": "learned.explain.positional-pick",
+ "pass": false,
+ "problems": [
+  "leave-one-row-out mispredictions increase on: pub-toolshop (0→2)"
+ ],
+ "gains": [
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/slots#0|query.date",
+   "before": "flagged",
+   "after": "settled: pickAt(resp:GET /api/v1/availability#0:json, input.dayIndex; {\"arr\":\"$.days\",\"field\":\"$.date\",\"base\":1})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/slots#1|query.date",
+   "before": "flagged",
+   "after": "settled: pickAt(resp:GET /api/v1/availability#1:json, input.newDayIndex; {\"arr\":\"$.days\",\"field\":\"$.date\",\"base\":1})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|GET /api/v1/slots#0|query.date",
+   "before": "flagged",
+   "after": "settled: pickAt(resp:GET /api/v1/availability#0:json, input.dayIndex; {\"arr\":\"$.days\",\"field\":\"$.date\",\"base\":1})"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [
+  {
+   "case": "pub-toolshop",
+   "id": "checkout: {row}|GET https://api.practicesoftwaretesting.com/products/{}/related#0|path[1]",
+   "before": "settled: resp:GET https://api.practicesoftwaretesting.com/products/{}#0:body$.id",
+   "after": "settled: pickAt(resp:GET https://api.practicesoftwaretesting.com/products/{}#0:json, input.quantity; {\"arr\":\"$.specs\",\"field\":\"$.product_id\",\"base\":1})"
+  },
+  {
+   "case": "pub-toolshop",
+   "id": "checkout: {row}|POST https://api.practicesoftwaretesting.com/carts/{}#0|body$.product_id",
+   "before": "settled: req:GET https://api.practicesoftwaretesting.com/products/{}/related#0:path[1]",
+   "after": "settled: pickAt(resp:GET https://api.practicesoftwaretesting.com/products/{}#0:json, input.quantity; {\"arr\":\"$.specs\",\"field\":\"$.product_id\",\"base\":1})"
+  }
+ ],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 2
+ }
+}

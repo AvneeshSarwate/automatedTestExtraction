@@ -1,0 +1,50 @@
+[
+ {
+  "flowId": "quote and book shipment {row}",
+  "rows": 15,
+  "heldOutRuns": 30,
+  "fields": {
+   "correct": 2644,
+   "wrong": 0,
+   "unpredicted": 148,
+   "missing": 156
+  },
+  "steps": {
+   "correct": 322,
+   "wrong": 0,
+   "unknown": 94,
+   "unmodeled": 0
+  },
+  "novelRuns": 4,
+  "outcomes": {
+   "correct": 136,
+   "wrong": 0,
+   "unpredicted": 62
+  },
+  "wrong": []
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rows": 15,
+  "heldOutRuns": 30,
+  "fields": {
+   "correct": 1884,
+   "wrong": 0,
+   "unpredicted": 126,
+   "missing": 0
+  },
+  "steps": {
+   "correct": 288,
+   "wrong": 0,
+   "unknown": 72,
+   "unmodeled": 0
+  },
+  "novelRuns": 0,
+  "outcomes": {
+   "correct": 30,
+   "wrong": 0,
+   "unpredicted": 86
+  },
+  "wrong": []
+ }
+]

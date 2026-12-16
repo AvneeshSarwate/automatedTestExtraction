@@ -1,0 +1,6 @@
+{
+  "name": "t2a-testbed",
+  "private": true,
+  "type": "module",
+  "devDependencies": { "@playwright/test": "1.65.1" }
+}

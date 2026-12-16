@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "body": {
+    "customer": {
+      "id": "cst-9b2f",
+      "name": "Smith",
+      "accountType": "Checking"
+    }
+  }
+}

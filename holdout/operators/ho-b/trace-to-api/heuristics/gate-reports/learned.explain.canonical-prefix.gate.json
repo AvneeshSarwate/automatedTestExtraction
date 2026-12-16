@@ -1,0 +1,29 @@
+{
+ "id": "learned.explain.canonical-prefix",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|body$.dangerousGoods.unNumber",
+   "before": "flagged",
+   "after": "settled: ensurePrefix(input.unNumber; {\"prefix\":\"UN\"})"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ }
+}

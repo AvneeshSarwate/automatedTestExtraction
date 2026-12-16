@@ -1,0 +1,6 @@
+body{margin:0;padding:8px 10px;font:13px system-ui,sans-serif;color:#222;background:#fff}
+label{display:block;font-size:12px;color:#555;margin:4px 0 2px}
+input{width:100%;box-sizing:border-box;padding:6px 8px;border:1px solid #c8ccd2;border-radius:4px;font:inherit}
+.pv-row{display:flex;gap:10px}.pv-row>div{flex:1}
+#pv-error{color:#c0392b;min-height:16px;font-size:12px;margin-top:4px}
+.pv-foot{font-size:10px;color:#999;text-align:right}

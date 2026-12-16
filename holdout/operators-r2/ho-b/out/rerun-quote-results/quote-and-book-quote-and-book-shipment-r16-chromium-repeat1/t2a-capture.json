@@ -1,0 +1,724 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r16",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r16",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r16",
+   "inputs": {
+    "id": {
+     "value": "r16"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Rotter"
+    },
+    "originLocode": {
+     "value": "NLRTM"
+    },
+    "destQuery": {
+     "value": "new y"
+    },
+    "destLocode": {
+     "value": "USNYC"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1263"
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "PO-88230"
+    },
+    "consigneeName": {
+     "value": "Hudson Coatings Inc."
+    },
+    "goodsDescription": {
+     "value": "Paint, flammable"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-88230.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540195722
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540195722,
+   "rowId": "r16",
+   "inputs": {
+    "id": {
+     "value": "r16"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Rotter"
+    },
+    "originLocode": {
+     "value": "NLRTM"
+    },
+    "destQuery": {
+     "value": "new y"
+    },
+    "destLocode": {
+     "value": "USNYC"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1263"
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "PO-88230"
+    },
+    "consigneeName": {
+     "value": "Hudson Coatings Inc."
+    },
+    "goodsDescription": {
+     "value": "Paint, flammable"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-88230.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540195722,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540195750,
+   "name": "username",
+   "value": "acme.ops"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540195753,
+   "name": "password",
+   "secret": true,
+   "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a",
+   "t": 1795540195864
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a",
+   "t": 1795540195864
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540195875,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540195877,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540195883,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540195883,
+   "name": "mode",
+   "value": "FCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540195887,
+   "name": "originQuery",
+   "value": "Rotter"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540195892,
+   "name": "originLocode",
+   "value": "NLRTM"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "f63af57c38b8b5a1",
+   "b64": "9jr1fDi4taE=",
+   "t": 1795540196144
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=Rotter&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540196145
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540196217,
+   "name": "destQuery",
+   "value": "new y"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540196228,
+   "name": "destLocode",
+   "value": "USNYC"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "e04d84e7c8d16f06",
+   "b64": "4E2E58jRbwY=",
+   "t": 1795540196479
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=new%20y&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540196479
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540196547,
+   "name": "containerType",
+   "value": "20GP"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540196554,
+   "name": "containerCount",
+   "value": "1"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540196563,
+   "name": "hazmat",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540196592,
+   "name": "unNumber",
+   "value": "1263"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540196597,
+   "name": "incoterm",
+   "value": "FOB"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "ba035d23-992b-4947-bcdf-e43da12db4fd",
+   "t": 1795540196624
+  },
+  {
+   "kind": "gen.random",
+   "hex": "be90c5646ee0d14f",
+   "b64": "vpDFZG7g0U8=",
+   "t": 1795540196624
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540196624
+  },
+  {
+   "kind": "gen.random",
+   "hex": "ac633699575345d0",
+   "b64": "rGM2mVdTRdA=",
+   "t": 1795540197140
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_81869ecfeb9e8536",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540197140
+  },
+  {
+   "kind": "gen.random",
+   "hex": "f07e022380acd241",
+   "b64": "8H4CI4Cs0kE=",
+   "t": 1795540197645
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_81869ecfeb9e8536",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540197647
+  },
+  {
+   "kind": "gen.random",
+   "hex": "4b0289f876e07650",
+   "b64": "SwKJ+HbgdlA=",
+   "t": 1795540198152
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_81869ecfeb9e8536",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540198152
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540198442,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540198444,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540198444,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540198447,
+   "name": "offerTotal",
+   "actual": "$1,542.93",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540198449,
+   "name": "offerCarrier",
+   "actual": "Nordline Container Lines",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540198449,
+   "name": "service",
+   "value": "STANDARD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "fe8687e8f093baf3",
+   "b64": "/oaH6PCTuvM=",
+   "t": 1795540198456
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_6a34f362c5e4dd5a/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540198456
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_81869ecfeb9e8536\",\"offerId\":\"ofr_6a34f362c5e4dd5a\",\"service\":\"STANDARD\",\"holdId\":\"hld_ea52c7ccc9240de0\"}",
+   "t": 1795540198470
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540198499,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540198501,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_81869ecfeb9e8536\",\"offerId\":\"ofr_6a34f362c5e4dd5a\",\"service\":\"STANDARD\",\"holdId\":\"hld_ea52c7ccc9240de0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_ea52c7ccc9240de0"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540198501,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540198501,
+   "name": "poNumber",
+   "value": "PO-88230"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540198505,
+   "name": "consigneeName",
+   "value": "Hudson Coatings Inc."
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540198508,
+   "name": "goodsDescription",
+   "value": "Paint, flammable"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540198513,
+   "name": "grandTotal",
+   "actual": "$1,542.93",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540198547,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540198548,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_81869ecfeb9e8536\",\"offerId\":\"ofr_6a34f362c5e4dd5a\",\"service\":\"STANDARD\",\"holdId\":\"hld_ea52c7ccc9240de0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_ea52c7ccc9240de0"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540198548,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540198597,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "0b9135c7bddd1959",
+   "b64": "C5E1x73dGVk=",
+   "t": 1795540198599
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-0W5HH",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540198599
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540198603,
+   "label": "confirm booking",
+   "local": {
+    "fp.deviceId": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_81869ecfeb9e8536\",\"offerId\":\"ofr_6a34f362c5e4dd5a\",\"service\":\"STANDARD\",\"holdId\":\"hld_ea52c7ccc9240de0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-0W5HH"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540198603,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540198618,
+   "name": "bookingRef",
+   "actual": "FBK-261124-0W5HH",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "58f3d0496a6fe72d",
+   "b64": "WPPQSWpv5y0=",
+   "t": 1795540199203
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-0W5HH",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540199204
+  },
+  {
+   "kind": "gen.random",
+   "hex": "ba9b10c0a48b3656",
+   "b64": "upsQwKSLNlY=",
+   "t": 1795540199809
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-0W5HH",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540199809
+  },
+  {
+   "kind": "gen.random",
+   "hex": "5d55d1e93747d0b9",
+   "b64": "XVXR6TdH0Lk=",
+   "t": 1795540200416
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-0W5HH",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540200416
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540200918,
+   "name": "bookingStatus",
+   "actual": "Confirmed",
+   "expected": "Confirmed"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540200920,
+   "name": "bookingTotal",
+   "actual": "$1,542.93",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540200923,
+   "name": "bookingPo",
+   "actual": "PO-88230",
+   "expected": "PO-88230"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540200926,
+   "name": "carrierRef",
+   "actual": "NOR45147998",
+   "expected": {
+    "regex": "^[A-Z]{3}\\d{8}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540200926,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540200927,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_81869ecfeb9e8536\",\"offerId\":\"ofr_6a34f362c5e4dd5a\",\"service\":\"STANDARD\",\"holdId\":\"hld_ea52c7ccc9240de0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-0W5HH"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540200927
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540200928,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "83b6c0f1-4d04-4c5f-a570-b221af40cb1a"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_81869ecfeb9e8536\",\"offerId\":\"ofr_6a34f362c5e4dd5a\",\"service\":\"STANDARD\",\"holdId\":\"hld_ea52c7ccc9240de0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-0W5HH"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540200929,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "8c27ef29926a89f8b156d1a711764295e58b6a9aa4f9e6f93b55f9bbdaaa7542"
+    }
+   ]
+  }
+ ]
+}

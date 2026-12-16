@@ -1,0 +1,7 @@
+{
+  "branches": {
+    "account {row}|POST /accountservice/ws/AccountLoginRequest#2": "input.loginMode == \"wrongFirst\"",
+    "purchase {row}|POST /accountservice/ws/AddSafePayMethodRequest#0": "input.saveSafePay == \"yes\"",
+    "purchase {row}|POST /accountservice/ws/AddMasterCreditMethodRequest#0": "input.paymentMethod == \"MasterCredit\""
+  }
+}

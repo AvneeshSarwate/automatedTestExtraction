@@ -1,0 +1,128 @@
+[
+  {
+    "id": "R01", "scenario": "officer pays existing supplier within limit",
+    "username": "lchen", "password": "Quay!Lantern58", "totpSecret": "",
+    "payeeMode": "existing", "accountType": "", "payeeName": "Kestrel Freight Services Ltd", "sortCode": "", "accountNumber": "", "copAction": "", "expectedCop": "",
+    "fromAccount": "Business Current - 4417", "amount": "1250", "reference": "INV 20931", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Completed",
+    "approver": "dmorgan", "approverPassword": "Harbour#2291", "approverTotpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Completed"
+  },
+  {
+    "id": "R02", "scenario": "officer over own limit from payroll",
+    "username": "lchen", "password": "Quay!Lantern58", "totpSecret": "",
+    "payeeMode": "existing", "accountType": "", "payeeName": "Hannah Whitlock", "sortCode": "", "accountNumber": "", "copAction": "", "expectedCop": "",
+    "fromAccount": "Payroll - 9032", "amount": "7,800.00", "reference": "salary adv nov", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Awaiting authorisation",
+    "approver": "rpatel", "approverPassword": "Anchor&Vale406", "approverTotpSecret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Completed"
+  },
+  {
+    "id": "R03", "scenario": "submit-only clerk pays utility from petty cash",
+    "username": "tokafor", "password": "Ledger$Pine73", "totpSecret": "",
+    "payeeMode": "existing", "accountType": "", "payeeName": "Northside Utilities", "sortCode": "", "accountNumber": "", "copAction": "", "expectedCop": "",
+    "fromAccount": "Petty Cash - 1186", "amount": "85.4", "reference": "ACC 556120", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Awaiting authorisation",
+    "approver": "dmorgan", "approverPassword": "Harbour#2291", "approverTotpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "decision": "reject", "rejectReason": "Duplicate of invoice 4471", "expectedApprovalError": "", "expectedFinalStatus": "Rejected"
+  },
+  {
+    "id": "R04", "scenario": "admin with token adds payee, exact name match",
+    "username": "dmorgan", "password": "Harbour#2291", "totpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "payeeMode": "new", "accountType": "business", "payeeName": "Brightwater Office Supplies Ltd", "sortCode": "309089", "accountNumber": "41762209", "copAction": "", "expectedCop": "Match",
+    "fromAccount": "Business Current - 4417", "amount": "640.00", "reference": "PO-88213", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Completed",
+    "approver": "rpatel", "approverPassword": "Anchor&Vale406", "approverTotpSecret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Completed"
+  },
+  {
+    "id": "R05", "scenario": "close match, accept suggested name",
+    "username": "lchen", "password": "Quay!Lantern58", "totpSecret": "",
+    "payeeMode": "new", "accountType": "business", "payeeName": "Brightwater Office Supplies", "sortCode": "30-90-89", "accountNumber": "41762209", "copAction": "use_suggested", "expectedCop": "Close match",
+    "fromAccount": "Business Current - 4417", "amount": "312.75", "reference": "stationery q4", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Completed",
+    "approver": "dmorgan", "approverPassword": "Harbour#2291", "approverTotpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Completed"
+  },
+  {
+    "id": "R06", "scenario": "close match (typo), keep entered name",
+    "username": "dmorgan", "password": "Harbour#2291", "totpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "payeeMode": "new", "accountType": "business", "payeeName": "Coran Engineering Ltd", "sortCode": "401162", "accountNumber": "30551874", "copAction": "continue", "expectedCop": "Close match",
+    "fromAccount": "Business Current - 4417", "amount": "2200", "reference": "CE/2291/A", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Completed",
+    "approver": "rpatel", "approverPassword": "Anchor&Vale406", "approverTotpSecret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+    "decision": "reject", "rejectReason": "Payee name not confirmed", "expectedApprovalError": "", "expectedFinalStatus": "Rejected"
+  },
+  {
+    "id": "R07", "scenario": "no match, continue with risk acknowledgement",
+    "username": "lchen", "password": "Quay!Lantern58", "totpSecret": "",
+    "payeeMode": "new", "accountType": "personal", "payeeName": "P Raman", "sortCode": "200000", "accountNumber": "62014475", "copAction": "continue", "expectedCop": "No match",
+    "fromAccount": "Business Current - 4417", "amount": "150", "reference": "Expenses Oct", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Completed",
+    "approver": "rpatel", "approverPassword": "Anchor&Vale406", "approverTotpSecret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Completed"
+  },
+  {
+    "id": "R08", "scenario": "director schedules large future payment; authoriser over limit",
+    "username": "rpatel", "password": "Anchor&Vale406", "totpSecret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+    "payeeMode": "existing", "accountType": "", "payeeName": "Kestrel Freight Services Ltd", "sortCode": "", "accountNumber": "", "copAction": "", "expectedCop": "",
+    "fromAccount": "Business Current - 4417", "amount": "48500", "reference": "Q4 HAULAGE", "daysAhead": 5,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Scheduled",
+    "approver": "dmorgan", "approverPassword": "Harbour#2291", "approverTotpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "This payment is above your authorisation limit of £25,000.00", "expectedFinalStatus": ""
+  },
+  {
+    "id": "R09", "scenario": "payee account closed, payment returned",
+    "username": "lchen", "password": "Quay!Lantern58", "totpSecret": "",
+    "payeeMode": "existing", "accountType": "", "payeeName": "Old Mill Joinery", "sortCode": "", "accountNumber": "", "copAction": "", "expectedCop": "",
+    "fromAccount": "Business Current - 4417", "amount": "980.00", "reference": "OMJ 1102", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Failed - returned by beneficiary bank",
+    "approver": "dmorgan", "approverPassword": "Harbour#2291", "approverTotpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Failed - returned by beneficiary bank"
+  },
+  {
+    "id": "R10", "scenario": "insufficient funds in petty cash",
+    "username": "tokafor", "password": "Ledger$Pine73", "totpSecret": "",
+    "payeeMode": "existing", "accountType": "", "payeeName": "Hannah Whitlock", "sortCode": "", "accountNumber": "", "copAction": "", "expectedCop": "",
+    "fromAccount": "Petty Cash - 1186", "amount": "900", "reference": "FLOAT TOPUP", "daysAhead": 0,
+    "errorAt": "payment", "expectedError": "The amount is more than the available balance in Petty Cash - 1186", "expectedStatus": "",
+    "approver": "", "approverPassword": "", "approverTotpSecret": "",
+    "decision": "", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": ""
+  },
+  {
+    "id": "R11", "scenario": "new payee with 7-digit account number",
+    "username": "lchen", "password": "Quay!Lantern58", "totpSecret": "",
+    "payeeMode": "new", "accountType": "business", "payeeName": "Brightwater Office Supplies Ltd", "sortCode": "309089", "accountNumber": "4176220", "copAction": "", "expectedCop": "",
+    "fromAccount": "Business Current - 4417", "amount": "10", "reference": "TEST", "daysAhead": 0,
+    "errorAt": "payee", "expectedError": "Enter a valid 8-digit account number", "expectedStatus": "",
+    "approver": "", "approverPassword": "", "approverTotpSecret": "",
+    "decision": "", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": ""
+  },
+  {
+    "id": "R12", "scenario": "admin schedules payroll payment in two weeks",
+    "username": "dmorgan", "password": "Harbour#2291", "totpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "payeeMode": "existing", "accountType": "", "payeeName": "Hannah Whitlock", "sortCode": "", "accountNumber": "", "copAction": "", "expectedCop": "",
+    "fromAccount": "Payroll - 9032", "amount": "3,000", "reference": "BONUS DEC", "daysAhead": 14,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Scheduled",
+    "approver": "rpatel", "approverPassword": "Anchor&Vale406", "approverTotpSecret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Scheduled"
+  },
+  {
+    "id": "R13", "scenario": "clerk adds payee (match) and submits",
+    "username": "tokafor", "password": "Ledger$Pine73", "totpSecret": "",
+    "payeeMode": "new", "accountType": "business", "payeeName": "Talbot & Hale LLP", "sortCode": "60-83-71", "accountNumber": "90817263", "copAction": "", "expectedCop": "Match",
+    "fromAccount": "Business Current - 4417", "amount": "1500", "reference": "Retainer Nov", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Awaiting authorisation",
+    "approver": "rpatel", "approverPassword": "Anchor&Vale406", "approverTotpSecret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Completed"
+  },
+  {
+    "id": "R14", "scenario": "name matches but wrong account type",
+    "username": "lchen", "password": "Quay!Lantern58", "totpSecret": "",
+    "payeeMode": "new", "accountType": "business", "payeeName": "Priya Raman", "sortCode": "200000", "accountNumber": "62014475", "copAction": "continue", "expectedCop": "Close match",
+    "fromAccount": "Payroll - 9032", "amount": "75.5", "reference": "mileage", "daysAhead": 0,
+    "errorAt": "", "expectedError": "", "expectedStatus": "Completed",
+    "approver": "dmorgan", "approverPassword": "Harbour#2291", "approverTotpSecret": "KRUGS4ZANFZSA3TPOQQGCIDTMVRXEZLU",
+    "decision": "approve", "rejectReason": "", "expectedApprovalError": "", "expectedFinalStatus": "Completed"
+  }
+]

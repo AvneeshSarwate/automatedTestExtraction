@@ -1,0 +1,667 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r19",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r19",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r19",
+   "inputs": {
+    "id": {
+     "value": "r19"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "los"
+    },
+    "destLocode": {
+     "value": "USLAX"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "4000"
+    },
+    "volumeCbm": {
+     "value": "1.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5602"
+    },
+    "consigneeName": {
+     "value": "Harbor Tools Co."
+    },
+    "goodsDescription": {
+     "value": "Steel hand tools"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "10/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "13671077b66a29874a2578b5240319092ef2a1043228e433e9b006b5e53e7513",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-5602.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540210068
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540210068,
+   "rowId": "r19",
+   "inputs": {
+    "id": {
+     "value": "r19"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "los"
+    },
+    "destLocode": {
+     "value": "USLAX"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "4000"
+    },
+    "volumeCbm": {
+     "value": "1.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5602"
+    },
+    "consigneeName": {
+     "value": "Harbor Tools Co."
+    },
+    "goodsDescription": {
+     "value": "Steel hand tools"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "10/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "13671077b66a29874a2578b5240319092ef2a1043228e433e9b006b5e53e7513",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-5602.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540210068,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540210096,
+   "name": "username",
+   "value": "northwind.ship"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540210100,
+   "name": "password",
+   "secret": true,
+   "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "9a317fff-b84a-40a8-bcdc-dd03bde398a1",
+   "t": 1795540210209
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "9a317fff-b84a-40a8-bcdc-dd03bde398a1",
+   "t": 1795540210209
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540210220,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540210222,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "9a317fff-b84a-40a8-bcdc-dd03bde398a1"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540210228,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540210228,
+   "name": "mode",
+   "value": "LCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540210232,
+   "name": "originQuery",
+   "value": "hong"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540210237,
+   "name": "originLocode",
+   "value": "HKHKG"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "fdca61b80bbcc0ef",
+   "b64": "/cphuAu8wO8=",
+   "t": 1795540210490
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=hong&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540210491
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540210557,
+   "name": "destQuery",
+   "value": "los"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540210561,
+   "name": "destLocode",
+   "value": "USLAX"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "f0157ddf126bdb12",
+   "b64": "8BV93xJr2xI=",
+   "t": 1795540210812
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=los&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540210813
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540210853,
+   "name": "weightKg",
+   "value": "4000"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540210856,
+   "name": "volumeCbm",
+   "value": "1.5"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540210859,
+   "name": "incoterm",
+   "value": "CIF"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "c4f802c3-f96e-469c-bd57-378a26db22b4",
+   "t": 1795540210886
+  },
+  {
+   "kind": "gen.random",
+   "hex": "6fee5c25e635069e",
+   "b64": "b+5cJeY1Bp4=",
+   "t": 1795540210886
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540210886
+  },
+  {
+   "kind": "gen.random",
+   "hex": "6e5cbebe2142f851",
+   "b64": "bly+viFC+FE=",
+   "t": 1795540211403
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_db314d47d252f850",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540211403
+  },
+  {
+   "kind": "gen.random",
+   "hex": "697f2746a2e5558b",
+   "b64": "aX8nRqLlVYs=",
+   "t": 1795540211910
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_db314d47d252f850",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540211911
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540212204,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540212207,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "9a317fff-b84a-40a8-bcdc-dd03bde398a1"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540212207,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540212211,
+   "name": "offerTotal",
+   "actual": "$829.27",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540212214,
+   "name": "offerCarrier",
+   "actual": "Atlas Consolidators Direct",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540212214,
+   "name": "service",
+   "value": "STANDARD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "f6223d3f01965859",
+   "b64": "9iI9PwGWWFk=",
+   "t": 1795540212236
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_3e437e276a27a47b/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540212236
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_db314d47d252f850\",\"offerId\":\"ofr_3e437e276a27a47b\",\"service\":\"STANDARD\",\"holdId\":\"hld_c7683e0ffe085ad4\"}",
+   "t": 1795540212250
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "08fbfe5c-1041-442f-8d2c-44b68d8d5324",
+   "t": 1795540212268
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "08fbfe5c-1041-442f-8d2c-44b68d8d5324",
+   "t": 1795540212268
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "06d48a4b-1d9f-4443-9fb3-1469f948cc54",
+   "t": 1795540212268
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540212268
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540212288,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540212289,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "9a317fff-b84a-40a8-bcdc-dd03bde398a1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_db314d47d252f850\",\"offerId\":\"ofr_3e437e276a27a47b\",\"service\":\"STANDARD\",\"holdId\":\"hld_c7683e0ffe085ad4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_c7683e0ffe085ad4"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540212289,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540212290,
+   "name": "poNumber",
+   "value": "NW-5602"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540212294,
+   "name": "consigneeName",
+   "value": "Harbor Tools Co."
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540212297,
+   "name": "goodsDescription",
+   "value": "Steel hand tools"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540212303,
+   "name": "grandTotal",
+   "actual": "$829.27",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540212326,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540212327,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "9a317fff-b84a-40a8-bcdc-dd03bde398a1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_db314d47d252f850\",\"offerId\":\"ofr_3e437e276a27a47b\",\"service\":\"STANDARD\",\"holdId\":\"hld_c7683e0ffe085ad4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_c7683e0ffe085ad4"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540212327,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540212328,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+   "length": 16
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540212342,
+   "name": "cardExpiry",
+   "value": "10/29"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540212346,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "13671077b66a29874a2578b5240319092ef2a1043228e433e9b006b5e53e7513",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.5266425033016018,
+   "t": 1795540212375
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540212377,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540212378,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "9a317fff-b84a-40a8-bcdc-dd03bde398a1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_db314d47d252f850\",\"offerId\":\"ofr_3e437e276a27a47b\",\"service\":\"STANDARD\",\"holdId\":\"hld_c7683e0ffe085ad4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_c7683e0ffe085ad4"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_iyj16akn\"}",
+   "t": 1795540212390
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540212390
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:token\",\"requestId\":\"req_iyj16akn\",\"token\":{\"id\":\"tok_ad9ed31c3a07bf750a852c67\",\"card\":{\"brand\":\"visa\",\"last4\":\"0002\",\"exp_month\":10,\"exp_year\":2029}}}",
+   "t": 1795540212391
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "fa6ba8d6-4493-4a0b-89e6-4da8366ba926",
+   "t": 1795540212402
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540212403
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540212417,
+   "name": "bookingError",
+   "actual": "Payment failed: Your card was declined.",
+   "expected": "Payment failed: Your card was declined."
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540212417
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540212420,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "9a317fff-b84a-40a8-bcdc-dd03bde398a1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_db314d47d252f850\",\"offerId\":\"ofr_3e437e276a27a47b\",\"service\":\"STANDARD\",\"holdId\":\"hld_c7683e0ffe085ad4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540212420,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "697db376faf213913313a727d4e694214010e9f616c5bc99ee9eecf7e5d30e22"
+    }
+   ]
+  }
+ ]
+}

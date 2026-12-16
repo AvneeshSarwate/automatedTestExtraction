@@ -1,0 +1,186 @@
+{
+  "comment": "Precedence order matters: within each kind, earlier entries win when several verified explanations exist. Edit only via `t2a accept` (records provenance and regenerates goldens).",
+  "libraryVersion": 11,
+  "heuristics": [
+    {
+      "id": "core.lib.basic",
+      "module": "core/lib-basic.ts",
+      "export": "heuristic",
+      "origin": "core"
+    },
+    {
+      "id": "core.request.mocked",
+      "module": "core/request-classify.ts",
+      "export": "mocked",
+      "origin": "core"
+    },
+    {
+      "id": "core.request.static",
+      "module": "core/request-classify.ts",
+      "export": "staticAssets",
+      "origin": "core"
+    },
+    {
+      "id": "learned.request.edge-infrastructure",
+      "module": "learned/edge-infrastructure.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "request",
+      "addedAt": "2026-11-24T07:28:48.926Z",
+      "rationale": "pub-toolshop: same-origin Cloudflare /cdn-cgi RUM beacons and bot-challenge posts were 73 residue items (browser timings, challenge payloads) and would have been replayed/load-tested. Generalizes to edge/CDN infra paths on any first-party origin."
+    },
+    {
+      "id": "core.request.telemetry",
+      "module": "core/request-classify.ts",
+      "export": "telemetry",
+      "origin": "core"
+    },
+    {
+      "id": "core.request.external",
+      "module": "core/request-classify.ts",
+      "export": "external",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.cookiejar",
+      "module": "core/explainers.ts",
+      "export": "cookieJar",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.constant",
+      "module": "core/explainers.ts",
+      "export": "constant",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.baseurl",
+      "module": "core/explainers.ts",
+      "export": "baseUrl",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.input",
+      "module": "core/explainers.ts",
+      "export": "input",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.correlate",
+      "module": "core/explainers.ts",
+      "export": "correlate",
+      "origin": "core"
+    },
+    {
+      "id": "learned.explain.relative-date",
+      "module": "learned/relative-date.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T07:50:59.753Z",
+      "rationale": "Client-computed dates relative to today (input day offsets, presets per categorical input such as today / first of next month / +30 days) were unexplained in dev-a and dev-b; recomputed at replay time so they never go stale."
+    },
+    {
+      "id": "learned.explain.keyed-lookup",
+      "module": "learned/keyed-lookup.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T07:54:21.380Z",
+      "rationale": "Record chosen by a human-readable key (JSON array element or <select> option label = grid input) — the classic 'pick ID by label' correlation; 5 fields unexplained in dev-a/dev-b/toolshop. Low precedence (after correlate) because high precedence produced coincidental lookups (invoice by billing country) on single-record lists."
+    },
+    {
+      "id": "learned.explain.number-format",
+      "module": "learned/number-format.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T08:00:06.347Z",
+      "rationale": "UI re-formats numbers before sending (grouping separators, fixed decimals, EU/US styles): amount and revenue fields unexplained in dev-a/dev-b. Format inferred from the sent value and must be explicit in params."
+    },
+    {
+      "id": "learned.lib.date-format",
+      "module": "learned/date-format.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "library",
+      "addedAt": "2026-11-24T08:36:46.795Z",
+      "rationale": "ho-a: date of birth typed MM/DD/YYYY was sent as ISO YYYY-MM-DD (unexplained in 28 runs). Client-side localized-date to ISO conversion is a common form/date-picker mechanism; only the unambiguous month-first order is registered."
+    },
+    {
+      "id": "learned.lib.phone-e164",
+      "module": "learned/phone-e164.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "library",
+      "addedAt": "2026-11-24T08:41:03.560Z",
+      "rationale": "ho-a: mobile phone typed in 12 punctuation styles was always sent as E.164 (+1...). Client-side phone normalization (libphonenumber-style, NANP default) is a common mechanism in registration/checkout forms."
+    },
+    {
+      "id": "learned.explain.blank-to-null",
+      "module": "learned/blank-to-null.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T15:59:02.477Z",
+      "rationale": "ho-a: optional e-mail sent lower-cased when typed and as JSON null when left blank (28 runs unexplained). Optional form fields sent as null are common; requires blank and filled runs as evidence."
+    },
+    {
+      "id": "learned.explain.first-available",
+      "module": "learned/first-available.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T16:03:22.595Z",
+      "rationale": "ho-a: slot ids for hold and reschedule = first available slot in the chosen part of day; the chosen index differs between repeats because earlier runs took slots (3 fields). 'First enabled option in a chosen section' is common in booking/inventory UIs; guarded by requiring >=2 records per category and evidence the availability flag mattered."
+    },
+    {
+      "id": "learned.explain.keyed-lookup-transformed",
+      "module": "learned/keyed-lookup-transformed.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T16:07:48.754Z",
+      "rationale": "ho-a: patient picked from search results by date of birth typed MM/DD/YYYY while the JSON stores YYYY-MM-DD. Generalizes keyed lookup to a reformatted key via one registered transform; same choice guard (>=2 records)."
+    },
+    {
+      "id": "core.explain.generated",
+      "module": "core/explainers.ts",
+      "export": "generated",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.clock",
+      "module": "core/explainers.ts",
+      "export": "clock",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.storage",
+      "module": "core/explainers.ts",
+      "export": "storage",
+      "origin": "core"
+    },
+    {
+      "id": "core.branch.partition",
+      "module": "core/control.ts",
+      "export": "partition",
+      "origin": "core"
+    },
+    {
+      "id": "core.poll.until",
+      "module": "core/control.ts",
+      "export": "pollUntil",
+      "origin": "core"
+    },
+    {
+      "id": "learned.poll.leaves-transient",
+      "module": "learned/poll-leaves-transient.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "poll",
+      "addedAt": "2026-11-24T16:12:10.921Z",
+      "rationale": "ho-a (eligibility check) and dev-b (payment PROCESSING): poll ends when a status-like field leaves its transient value while the terminal value differs per run; core.poll.until cannot express this. 4 polls settled, none changed."
+    }
+  ]
+}

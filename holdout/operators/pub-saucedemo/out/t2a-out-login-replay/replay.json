@@ -1,0 +1,224 @@
+[
+ {
+  "flowId": "login: {row}",
+  "rowId": "locked-out",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /inventory.html#0: unsettled branch — followed the UI run of this row",
+   "GET /#1: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /inventory.html#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "loginError",
+    "expected": "Epic sadface: Sorry, this user has been locked out.",
+    "actual": "Epic sadface: Sorry, this user has been locked out.",
+    "ok": true
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess input.expect)"
+   },
+   {
+    "name": "protectedPageError",
+    "ok": false,
+    "note": "could not evaluate \"Epic sadface: You can only access '/\" + req:GET /inventory.html#0:path[0] + \"' when you are logged in.\""
+   }
+  ]
+ },
+ {
+  "flowId": "login: {row}",
+  "rowId": "wrong-password",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /inventory.html#0: unsettled branch — followed the UI run of this row",
+   "GET /#1: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /inventory.html#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "loginError",
+    "expected": "Epic sadface: Username and password do not match any user in this service",
+    "actual": "Epic sadface: Username and password do not match any user in this service",
+    "ok": true
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess input.expect)"
+   },
+   {
+    "name": "protectedPageError",
+    "ok": false,
+    "note": "could not evaluate \"Epic sadface: You can only access '/\" + req:GET /inventory.html#0:path[0] + \"' when you are logged in.\""
+   }
+  ]
+ },
+ {
+  "flowId": "login: {row}",
+  "rowId": "missing-password",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /inventory.html#0: unsettled branch — followed the UI run of this row",
+   "GET /#1: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /inventory.html#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "loginError",
+    "expected": "Epic sadface: Password is required",
+    "actual": "Epic sadface: Password is required",
+    "ok": true
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess input.expect)"
+   },
+   {
+    "name": "protectedPageError",
+    "ok": false,
+    "note": "could not evaluate \"Epic sadface: You can only access '/\" + req:GET /inventory.html#0:path[0] + \"' when you are logged in.\""
+   }
+  ]
+ },
+ {
+  "flowId": "login: {row}",
+  "rowId": "valid-then-logout",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /inventory.html#0: unsettled branch — followed the UI run of this row",
+   "GET /inventory.html#0: copied recorded UI values for unsettled fields: path[0] (flagged)",
+   "GET /#1: unsettled branch — followed the UI run of this row",
+   "GET /#1: copied recorded UI values for unsettled fields: path[0] (flagged), query./inventory.html (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /inventory.html#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)"
+    ],
+    "uiStatus": [
+     404
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /#1",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query./inventory.html (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "loginError",
+    "actual": "Products",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "pageTitle",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess input.expect)"
+   },
+   {
+    "name": "protectedPageError",
+    "expected": "Epic sadface: You can only access '/inventory.html' when you are logged in.",
+    "actual": "Epic sadface: You can only access '/inventory.html' when you are logged in.",
+    "ok": true
+   }
+  ]
+ }
+]

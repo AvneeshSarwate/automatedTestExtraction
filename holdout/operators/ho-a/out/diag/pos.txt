@@ -1,0 +1,9 @@
+## dev-a (1)
+- [quote-and-bind-quote-and-b-01856--il-consultant-card-monthly-chromium-repeat1] PATCH /api/quotes/{}#0 header.x-request-id: gen:uuid → (check failed) but UI sent "«secret:cardCvc»0cf47-d0a1-41e8-b286-730fb793ccd6"
+## dev-b (0)
+## ho-a-20261124 (2)
+- [change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email] POST /api/v1/appointments/{}/{}#0 header.if-match: "W/\"" + resp:GET /api/v1/appointments/{}#0:body$.id + ".2\"" → "W/\"apt_C9zBsR9RgXRZ.2\"" but UI sent "W/\"apt_C9zBsR9RgXRZ.1\""
+- [change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email-repeat1] POST /api/v1/appointments/{}/{}#0 header.if-match: "W/\"" + resp:GET /api/v1/appointments/{}#0:body$.id + ".2\"" → "W/\"apt_udRNiS9Kfd6D.2\"" but UI sent "W/\"apt_udRNiS9Kfd6D.1\""
+## pub-toolshop (2)
+- [checkout-checkout-fr-giftcard] outcome cartBadge: pickAt(resp:GET https://api.practicesoftwaretesting.com/product-specs/names#0:json, input.quantity; {"arr":"$[39].values","field":"$","base":1}) → "5" but UI showed "4"
+- [checkout-checkout-fr-giftcard-repeat1] outcome cartBadge: pickAt(resp:GET https://api.practicesoftwaretesting.com/product-specs/names#0:json, input.quantity; {"arr":"$[39].values","field":"$","base":1}) → "5" but UI showed "4"

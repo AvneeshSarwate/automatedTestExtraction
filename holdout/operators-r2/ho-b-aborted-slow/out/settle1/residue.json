@@ -1,0 +1,332 @@
+[
+ {
+  "id": "quote and book shipment {row}|GET /select-account#0|<branch>",
+  "kind": "branch",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "GET /select-account#0",
+  "reason": "5 different conditions fit equally (resp:POST /login#0:header.location == \"/select-account?next=%2Fportal%2Fquotes%2Fnew\" | resp:POST /login#0:location.path[0] == \"select-account\" | input.accountCode in [\"GLX\",\"INI\"] | input.shipmentRef in [\"SHP-GLX-30551\",\"SHP-GLX-30560\",\"SHP-INI-77002\"] | …) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 8
+ },
+ {
+  "id": "quote and book shipment {row}|POST /session/account#0|form.accountId",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /session/account#0",
+  "field": "form.accountId",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 8,
+  "samples": [
+   "acct_7a8a7c862630",
+   "acct_6b8eac062375"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|POST /session/account#0|<branch>",
+  "kind": "branch",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /session/account#0",
+  "reason": "6 different conditions fit equally (resp:GET /select-account#0:status == \"200\" | resp:POST /login#0:header.location == \"/select-account?next=%2Fportal%2Fquotes%2Fnew\" | resp:POST /login#0:location.path[0] == \"select-account\" | input.accountCode in [\"GLX\",\"INI\"] | …) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 8
+ },
+ {
+  "id": "quote and book shipment {row}|GET /bff/v2/locations#0|query.kind",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "GET /bff/v2/locations#0",
+  "field": "query.kind",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 30,
+  "samples": [
+   "sea",
+   "air"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|GET /bff/v2/locations#1|query.kind",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "GET /bff/v2/locations#1",
+  "field": "query.kind",
+  "reason": "low-entropy value with 2 competing explanations (resp:GET /bff/v2/locations#0:body$.items[0].kind | req:GET /bff/v2/locations#0:query.kind) — add more varied rows, or choose one in decisions.json",
+  "runs": 30,
+  "samples": [
+   "sea",
+   "air"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|<shape>",
+  "kind": "shape",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /bff/v2/quote-requests#0",
+  "reason": "request body structure differs across runs (6 shapes); no condition found for 5 of them: body shape seen in 1 row(s), absent in 14 row(s) — need ≥2 rows on each side to infer the condition"
+ },
+ {
+  "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|body$.cargo.chargeableWeightKg",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /bff/v2/quote-requests#0",
+  "field": "body$.cargo.chargeableWeightKg",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 8,
+  "samples": [
+   "518",
+   "234",
+   "260",
+   "100.5"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|POST /bff/v2/quote-requests#0|body$.dangerousGoods.unNumber",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /bff/v2/quote-requests#0",
+  "field": "body$.dangerousGoods.unNumber",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 6,
+  "samples": [
+   "UN1263",
+   "UN3481",
+   "UN1993"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|GET /portal/bookings/new#0|query.hold",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "GET /portal/bookings/new#0",
+  "field": "query.hold",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 30,
+  "samples": [
+   "hld_71cf6950b86d1d9d",
+   "hld_d7ba78520801627d",
+   "hld_a3a386c713ba80f6",
+   "hld_72d306b47014bd87"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|GET /bff/v2/insurance/quote#0|<branch>",
+  "kind": "branch",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "GET /bff/v2/insurance/quote#0",
+  "reason": "2 different conditions fit equally (input.cargoValue in [\"12,750.50\",\"18500\",\"250,000\",\"42,000\",\"7,300.25\",\"9500\"] | input.insurance == \"yes\") — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 12
+ },
+ {
+  "id": "quote and book shipment {row}|POST /portal/bookings#0|<shape>",
+  "kind": "shape",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /portal/bookings#0",
+  "reason": "request body structure differs across runs (4 shapes); no condition found for 3 of them: no single feature explains when body shape happens"
+ },
+ {
+  "id": "quote and book shipment {row}|POST /portal/bookings#0|form.cardLast4",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /portal/bookings#0",
+  "field": "form.cardLast4",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 12,
+  "samples": [
+   "1111",
+   "4444",
+   "0002"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|POST /portal/bookings#0|form.paymentToken",
+  "kind": "field",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "POST /portal/bookings#0",
+  "field": "form.paymentToken",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 12,
+  "samples": [
+   "tok_6eb2061823633b6352adb53d",
+   "tok_4ae43e2d067e81d69715f921",
+   "tok_d3e98e412ed69b2e6f9b91da",
+   "tok_ebdca264d23db5ca5c0c4862"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|GET /portal/bookings/{}#0|<branch>",
+  "kind": "branch",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "GET /portal/bookings/{}#0",
+  "reason": "2 different conditions fit equally (resp:POST /portal/bookings#0:status == \"303\" | input.expectBooking in [\"CONFIRMED\",\"ON_HOLD\",\"PENDING_CREDIT_REVIEW\"]) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 22
+ },
+ {
+  "id": "quote and book shipment {row}|GET /bff/v2/bookings/{}#0|<branch>",
+  "kind": "branch",
+  "flowId": "quote and book shipment {row}",
+  "stepId": "GET /bff/v2/bookings/{}#0",
+  "reason": "3 different conditions fit equally (resp:GET /portal/bookings/{}#0:status == \"200\" | resp:POST /portal/bookings#0:status == \"303\" | input.expectBooking in [\"CONFIRMED\",\"ON_HOLD\",\"PENDING_CREDIT_REVIEW\"]) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 22
+ },
+ {
+  "id": "quote and book shipment {row}|<outcome>|grandTotal",
+  "kind": "outcome",
+  "flowId": "quote and book shipment {row}",
+  "field": "outcome.grandTotal",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 30,
+  "samples": [
+   "$5,665.23",
+   "$1,383.05",
+   "$2,728.71",
+   "$2,356.23"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|<outcome>|insurancePremium",
+  "kind": "outcome",
+  "flowId": "quote and book shipment {row}",
+  "field": "outcome.insurancePremium",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 12,
+  "samples": [
+   "$147.00",
+   "$64.75",
+   "$45.00",
+   "$875.00"
+  ]
+ },
+ {
+  "id": "quote and book shipment {row}|<outcome>|offerTotal",
+  "kind": "outcome",
+  "flowId": "quote and book shipment {row}",
+  "field": "outcome.offerTotal",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 30,
+  "samples": [
+   "$5,665.23",
+   "$1,236.05",
+   "$2,728.71",
+   "$2,291.48"
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|GET /select-account#0|<branch>",
+  "kind": "branch",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "GET /select-account#0",
+  "reason": "5 different conditions fit equally (resp:POST /login#0:header.location == \"/select-account?next=%2Fportal%2Fshipments\" | resp:POST /login#0:location.path[0] == \"select-account\" | input.accountCode in [\"GLX\",\"INI\"] | input.shipmentRef in [\"SHP-GLX-30551\",\"SHP-GLX-30560\",\"SHP-INI-77002\"] | …) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 8
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /session/account#0|form.accountId",
+  "kind": "field",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /session/account#0",
+  "field": "form.accountId",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 8,
+  "samples": [
+   "acct_7a8a7c862630",
+   "acct_6b8eac062375"
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /session/account#0|<branch>",
+  "kind": "branch",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /session/account#0",
+  "reason": "6 different conditions fit equally (resp:GET /select-account#0:status == \"200\" | resp:POST /login#0:header.location == \"/select-account?next=%2Fportal%2Fshipments\" | resp:POST /login#0:location.path[0] == \"select-account\" | input.accountCode in [\"GLX\",\"INI\"] | …) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 8
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents#0|body$.sha256",
+  "kind": "field",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /bff/v2/shipments/{}/documents#0",
+  "field": "body$.sha256",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 26,
+  "samples": [
+   "9489f4466836d8173b5454a132106c9f03dcd8bb59213c5c26078ecb99984a66",
+   "3a21dc982b66f7223053d3ac57b92ed6d6f0626feded0b504af49b6887fde514",
+   "6c0106d765e43dd4339f59ebc7950b24345db4f595999122541cc38fbf4dca05",
+   "95636729be09c5a387e3b6b18619232b2077dedcf8183baec9fff4d44b4a32f5"
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents#0|body$.sizeBytes",
+  "kind": "field",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /bff/v2/shipments/{}/documents#0",
+  "field": "body$.sizeBytes",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 26,
+  "samples": [
+   "176",
+   "177",
+   "179",
+   "175"
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents/{}/finalize#0|body$.etag",
+  "kind": "field",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+  "field": "body$.etag",
+  "reason": "no heuristic explains it (unexplained)",
+  "runs": 26,
+  "samples": [
+   "\"a0a4c97caca18980ea9fe998033c3bc8\"",
+   "\"bd4a954cf4d933182dace240340c4689\"",
+   "\"7ebede0df348e488efc5c646094b587f\"",
+   "\"aee9cf8518f0bba0c5e1108874eab92c\""
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|POST /bff/v2/shipments/{}/documents/{}/finalize#0|<branch>",
+  "kind": "branch",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+  "reason": "2 different conditions fit equally (resp:POST /bff/v2/shipments/{}/documents#0:status == \"201\" | input.expectDoc in [\"ACCEPTED\",\"REJECTED\"]) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 26
+ },
+ {
+  "id": "track shipment and upload document {row}|GET /bff/v2/documents/{}#0|<branch>",
+  "kind": "branch",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "GET /bff/v2/documents/{}#0",
+  "reason": "3 different conditions fit equally (resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:status == \"202\" | resp:POST /bff/v2/shipments/{}/documents#0:status == \"201\" | input.expectDoc in [\"ACCEPTED\",\"REJECTED\"]) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 26
+ },
+ {
+  "id": "track shipment and upload document {row}|GET /bff/v2/documents/{}#0|<poll>",
+  "kind": "poll",
+  "flowId": "track shipment and upload document {row}",
+  "stepId": "GET /bff/v2/documents/{}#0",
+  "reason": "repeated 2–3 times; no response field marks the final attempt"
+ },
+ {
+  "id": "track shipment and upload document {row}|<outcome>|documentError",
+  "kind": "outcome",
+  "flowId": "track shipment and upload document {row}",
+  "field": "outcome.documentError",
+  "reason": "constant UI text \"Only PDF files are accepted.\" — not traced to any response (a fixed label: assert it in the UI test, or trace it by capturing the response that carries it) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 4,
+  "samples": [
+   "Only PDF files are accepted."
+  ]
+ },
+ {
+  "id": "track shipment and upload document {row}|<outcome>|lastMilestone",
+  "kind": "outcome",
+  "flowId": "track shipment and upload document {row}",
+  "field": "outcome.lastMilestone",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 30,
+  "samples": [
+   "Vessel departed — Rotterdam",
+   "Delivered to consignee — New York",
+   "Booking confirmed — Shanghai",
+   "Flight departed — Hong Kong"
+  ]
+ }
+]

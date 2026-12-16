@@ -1,0 +1,712 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r03",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r03",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r03",
+   "inputs": {
+    "id": {
+     "value": "r03"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "frankf"
+    },
+    "originLocode": {
+     "value": "DEFRA"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "420"
+    },
+    "volumeCbm": {
+     "value": "3.1"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88152/A"
+    },
+    "consigneeName": {
+     "value": "Midwest Robotics Inc."
+    },
+    "goodsDescription": {
+     "value": "Servo motors"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24031"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-24031.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540133939
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540133939,
+   "rowId": "r03",
+   "inputs": {
+    "id": {
+     "value": "r03"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "frankf"
+    },
+    "originLocode": {
+     "value": "DEFRA"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "420"
+    },
+    "volumeCbm": {
+     "value": "3.1"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88152/A"
+    },
+    "consigneeName": {
+     "value": "Midwest Robotics Inc."
+    },
+    "goodsDescription": {
+     "value": "Servo motors"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24031"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-24031.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540133939,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540133968,
+   "name": "username",
+   "value": "acme.ops"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540133973,
+   "name": "password",
+   "secret": true,
+   "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "49466788-a57b-49db-be7a-69f384dc43db",
+   "t": 1795540134079
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "49466788-a57b-49db-be7a-69f384dc43db",
+   "t": 1795540134080
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540134090,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540134091,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "49466788-a57b-49db-be7a-69f384dc43db"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540134098,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540134098,
+   "name": "mode",
+   "value": "AIR"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540134102,
+   "name": "originQuery",
+   "value": "frankf"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540134107,
+   "name": "originLocode",
+   "value": "DEFRA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "1057d398b383e9db",
+   "b64": "EFfTmLOD6ds=",
+   "t": 1795540134360
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=frankf&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540134363
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540134410,
+   "name": "destQuery",
+   "value": "chicago"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540134418,
+   "name": "destLocode",
+   "value": "USORD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "f5460bbb1f9233b6",
+   "b64": "9UYLux+SM7Y=",
+   "t": 1795540134669
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=chicago&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540134670
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540134747,
+   "name": "weightKg",
+   "value": "420"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540134756,
+   "name": "volumeCbm",
+   "value": "3.1"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540134762,
+   "name": "incoterm",
+   "value": "DAP"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "0ae790b1-99bb-4d73-8c56-df87fc8e5528",
+   "t": 1795540134805
+  },
+  {
+   "kind": "gen.random",
+   "hex": "6c0abfa097788ff5",
+   "b64": "bAq/oJd4j/U=",
+   "t": 1795540134805
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540134805
+  },
+  {
+   "kind": "gen.random",
+   "hex": "bc0e12d9cf3f664c",
+   "b64": "vA4S2c8/Zkw=",
+   "t": 1795540135321
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_55d0bb1232737cdc",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540135322
+  },
+  {
+   "kind": "gen.random",
+   "hex": "088687d9b3695daf",
+   "b64": "CIaH2bNpXa8=",
+   "t": 1795540135827
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_55d0bb1232737cdc",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540135827
+  },
+  {
+   "kind": "gen.random",
+   "hex": "161ec1c8f751db47",
+   "b64": "Fh7ByPdR20c=",
+   "t": 1795540136335
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_55d0bb1232737cdc",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540136336
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540136637,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540136640,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "49466788-a57b-49db-be7a-69f384dc43db"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540136640,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540136642,
+   "name": "offerTotal",
+   "actual": "$2,728.71",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540136644,
+   "name": "offerCarrier",
+   "actual": "Skybridge Express",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540136644,
+   "name": "service",
+   "value": "EXPRESS"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "a3febb294fde7250",
+   "b64": "o/67KU/eclA=",
+   "t": 1795540136655
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_6a5ad485456a43fe/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540136655
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_55d0bb1232737cdc\",\"offerId\":\"ofr_6a5ad485456a43fe\",\"service\":\"EXPRESS\",\"holdId\":\"hld_e83b224c160c07a4\"}",
+   "t": 1795540136670
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540136701,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540136704,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "49466788-a57b-49db-be7a-69f384dc43db"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_55d0bb1232737cdc\",\"offerId\":\"ofr_6a5ad485456a43fe\",\"service\":\"EXPRESS\",\"holdId\":\"hld_e83b224c160c07a4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_e83b224c160c07a4"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540136704,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540136704,
+   "name": "poNumber",
+   "value": "PO-88152/A"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540136708,
+   "name": "consigneeName",
+   "value": "Midwest Robotics Inc."
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540136712,
+   "name": "goodsDescription",
+   "value": "Servo motors"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540136718,
+   "name": "grandTotal",
+   "actual": "$2,728.71",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540136746,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540136748,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "49466788-a57b-49db-be7a-69f384dc43db"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_55d0bb1232737cdc\",\"offerId\":\"ofr_6a5ad485456a43fe\",\"service\":\"EXPRESS\",\"holdId\":\"hld_e83b224c160c07a4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_e83b224c160c07a4"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540136748,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540136797,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "86055e00a75d278a",
+   "b64": "hgVeAKddJ4o=",
+   "t": 1795540136799
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-R76PE",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540136799
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540136802,
+   "label": "confirm booking",
+   "local": {
+    "fp.deviceId": "49466788-a57b-49db-be7a-69f384dc43db"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_55d0bb1232737cdc\",\"offerId\":\"ofr_6a5ad485456a43fe\",\"service\":\"EXPRESS\",\"holdId\":\"hld_e83b224c160c07a4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-R76PE"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540136802,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540136819,
+   "name": "bookingRef",
+   "actual": "FBK-261124-R76PE",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "162383463dd50c38",
+   "b64": "FiODRj3VDDg=",
+   "t": 1795540137404
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-R76PE",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540137404
+  },
+  {
+   "kind": "gen.random",
+   "hex": "8e5316510e1f5044",
+   "b64": "jlMWUQ4fUEQ=",
+   "t": 1795540138011
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-R76PE",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540138012
+  },
+  {
+   "kind": "gen.random",
+   "hex": "60fcfa8fdb42cf0d",
+   "b64": "YPz6j9tCzw0=",
+   "t": 1795540138620
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-R76PE",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540138620
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540139129,
+   "name": "bookingStatus",
+   "actual": "Confirmed",
+   "expected": "Confirmed"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540139132,
+   "name": "bookingTotal",
+   "actual": "$2,728.71",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540139138,
+   "name": "bookingPo",
+   "actual": "PO-88152/A",
+   "expected": "PO-88152/A"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540139143,
+   "name": "carrierRef",
+   "actual": "SKY56089844",
+   "expected": {
+    "regex": "^[A-Z]{3}\\d{8}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540139143,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540139145,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "49466788-a57b-49db-be7a-69f384dc43db"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_55d0bb1232737cdc\",\"offerId\":\"ofr_6a5ad485456a43fe\",\"service\":\"EXPRESS\",\"holdId\":\"hld_e83b224c160c07a4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-R76PE"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540139146
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540139148,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "49466788-a57b-49db-be7a-69f384dc43db"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_55d0bb1232737cdc\",\"offerId\":\"ofr_6a5ad485456a43fe\",\"service\":\"EXPRESS\",\"holdId\":\"hld_e83b224c160c07a4\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-R76PE"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540139149,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "bdcf56fa784685e6add8786cbe498689089ff587de074edc90f3205a4ff8d0fd"
+    }
+   ]
+  }
+ ]
+}

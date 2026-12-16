@@ -1,0 +1,53 @@
+[
+ {
+  "flowId": "quote and book shipment {row}",
+  "rows": 15,
+  "heldOutRuns": 30,
+  "fields": {
+   "correct": 2584,
+   "wrong": 2,
+   "unpredicted": 206,
+   "missing": 156
+  },
+  "steps": {
+   "correct": 336,
+   "wrong": 0,
+   "unknown": 80,
+   "unmodeled": 0
+  },
+  "novelRuns": 4,
+  "outcomes": {
+   "correct": 136,
+   "wrong": 0,
+   "unpredicted": 62
+  },
+  "wrong": [
+   "[quote-and-book-quote-and-book-shipment-r15-chromium] POST /portal/bookings#0 form.cargoValue: input.cargoValue → \"5,000\" but UI sent \"\"",
+   "[quote-and-book-quote-and-book-shipment-r15-chromium-repeat1] POST /portal/bookings#0 form.cargoValue: input.cargoValue → \"5,000\" but UI sent \"\""
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rows": 15,
+  "heldOutRuns": 30,
+  "fields": {
+   "correct": 1876,
+   "wrong": 0,
+   "unpredicted": 134,
+   "missing": 0
+  },
+  "steps": {
+   "correct": 288,
+   "wrong": 0,
+   "unknown": 72,
+   "unmodeled": 0
+  },
+  "novelRuns": 0,
+  "outcomes": {
+   "correct": 30,
+   "wrong": 0,
+   "unpredicted": 86
+  },
+  "wrong": []
+ }
+]

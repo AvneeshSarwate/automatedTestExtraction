@@ -1,0 +1,78 @@
+{
+ "id": "learned.poll.leaves-transient",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "dev-b",
+   "id": "dual authorisation > {row} {scenario}|GET /api/payments/{}/status#0|<poll>",
+   "before": "flagged",
+   "after": "settled: !(resp:GET /api/payments/{}/status#0:body$.status in [\"PROCESSING\"])"
+  },
+  {
+   "case": "dev-b",
+   "id": "make a payment > {row} {scenario}|GET /api/payments/{}/status#0|<poll>",
+   "before": "flagged",
+   "after": "settled: !(resp:GET /api/payments/{}/status#0:body$.status in [\"PROCESSING\"])"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/appointments/{}#0|<poll>",
+   "before": "flagged",
+   "after": "settled: !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"])"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|GET /api/v1/appointments/{}#0|<poll>",
+   "before": "flagged",
+   "after": "settled: !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"])"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [
+  {
+   "case": "dev-a",
+   "id": "quote and bind > new business {row}|GET /api/policies/{}/documents#0|<poll>",
+   "before": "settled: resp:GET /api/policies/{}/documents#0:body$.status == \"READY\"",
+   "after": "settled: !(resp:GET /api/policies/{}/documents#0:body$.status in [\"GENERATING\"])"
+  },
+  {
+   "case": "dev-a",
+   "id": "quote and bind > new business {row}|GET /api/rating-jobs/{}#0|<poll>",
+   "before": "settled: resp:GET /api/rating-jobs/{}#0:body$.status == \"COMPLETE\"",
+   "after": "settled: !(resp:GET /api/rating-jobs/{}#0:body$.status in [\"RUNNING\"])"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/appointments/apt_NPxrvsMEnEXL#0|<poll>",
+   "before": "settled: resp:GET /api/v1/appointments/apt_NPxrvsMEnEXL#0:header.etag == \"W/\\\"apt_NPxrvsMEnEXL.2\\\"\"",
+   "after": "settled: !(resp:GET /api/v1/appointments/apt_NPxrvsMEnEXL#0:body$.status in [\"pending_eligibility\"])"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/appointments/apt_VSmGPHJRxqiN#0|<poll>",
+   "before": "settled: resp:GET /api/v1/appointments/apt_VSmGPHJRxqiN#0:header.etag == \"W/\\\"apt_VSmGPHJRxqiN.2\\\"\"",
+   "after": "settled: !(resp:GET /api/v1/appointments/apt_VSmGPHJRxqiN#0:body$.status in [\"pending_eligibility\"])"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|GET /api/v1/appointments/apt_yPPPOgCcTMrG#0|<poll>",
+   "before": "settled: resp:GET /api/v1/appointments/apt_yPPPOgCcTMrG#0:header.etag == \"W/\\\"apt_yPPPOgCcTMrG.2\\\"\"",
+   "after": "settled: !(resp:GET /api/v1/appointments/apt_yPPPOgCcTMrG#0:body$.status in [\"pending_eligibility\"])"
+  }
+ ],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ }
+}

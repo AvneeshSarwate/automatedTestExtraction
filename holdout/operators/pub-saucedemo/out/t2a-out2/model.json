@@ -1,0 +1,581 @@
+{
+ "schema": "t2a.model/1",
+ "createdFrom": [
+  "../../apps/pub-saucedemo/test-results/login-login-locked-out",
+  "../../apps/pub-saucedemo/test-results/login-login-locked-out-repeat1",
+  "../../apps/pub-saucedemo/test-results/login-login-missing-password",
+  "../../apps/pub-saucedemo/test-results/login-login-missing-password-repeat1",
+  "../../apps/pub-saucedemo/test-results/login-login-valid-std-then-logout",
+  "../../apps/pub-saucedemo/test-results/login-login-valid-std-then-logout-repeat1",
+  "../../apps/pub-saucedemo/test-results/login-login-valid-then-logout",
+  "../../apps/pub-saucedemo/test-results/login-login-valid-then-logout-repeat1",
+  "../../apps/pub-saucedemo/test-results/login-login-wrong-password",
+  "../../apps/pub-saucedemo/test-results/login-login-wrong-password-repeat1",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-error-user-finish-broken",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-error-user-finish-broken-repeat1",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-perf-glitch-jacket",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-perf-glitch-jacket-repeat1",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-backpack-onesie",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-backpack-onesie-repeat1",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-missing-postal",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-missing-postal-repeat1",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-remove-in-cart",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-remove-in-cart-repeat1",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-single-lohi",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-single-lohi-repeat1",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-three-items-hilo",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-std-three-items-hilo-repeat1",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-visual-user-two-items",
+  "../../apps/pub-saucedemo/test-results/purchase-purchase-visual-user-two-items-repeat1"
+ ],
+ "heuristicsVersion": "5+19",
+ "flows": [
+  {
+   "flowId": "login: {row}",
+   "runs": [
+    "login-login-locked-out",
+    "login-login-locked-out-repeat1",
+    "login-login-missing-password",
+    "login-login-missing-password-repeat1",
+    "login-login-valid-std-then-logout",
+    "login-login-valid-std-then-logout-repeat1",
+    "login-login-valid-then-logout",
+    "login-login-valid-then-logout-repeat1",
+    "login-login-wrong-password",
+    "login-login-wrong-password-repeat1"
+   ],
+   "rows": [
+    "locked-out",
+    "missing-password",
+    "valid-std-then-logout",
+    "valid-then-logout",
+    "wrong-password"
+   ],
+   "steps": [
+    {
+     "id": "GET /#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "https://www.saucedemo.com",
+     "pathTemplate": "/",
+     "presentIn": 10,
+     "of": 10,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        ""
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": ""
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /inventory.html#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "https://www.saucedemo.com",
+     "pathTemplate": "/inventory.html",
+     "presentIn": 4,
+     "of": 10,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "flagged",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        "inventory.html"
+       ],
+       "reason": "constant \"inventory.html\" was only observed with one value of secret input \"password\" — it may be derived from that secret (e.g. a one-time code); supply it via a value hook or add rows with other password values"
+      }
+     ],
+     "responseStatus": [
+      404
+     ],
+     "condition": {
+      "status": "flagged",
+      "reason": "no single feature explains when this step happens"
+     }
+    },
+    {
+     "id": "GET /#1",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "https://www.saucedemo.com",
+     "pathTemplate": "/",
+     "presentIn": 4,
+     "of": 10,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "flagged",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        ""
+       ],
+       "reason": "constant \"\" was only observed with one value of secret input \"password\" — it may be derived from that secret (e.g. a one-time code); supply it via a value hook or add rows with other password values"
+      },
+      {
+       "field": "query./inventory.html",
+       "status": "flagged",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        ""
+       ],
+       "reason": "constant \"\" was only observed with one value of secret input \"password\" — it may be derived from that secret (e.g. a one-time code); supply it via a value hook or add rows with other password values"
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "flagged",
+      "reason": "no single feature explains when this step happens"
+     }
+    }
+   ],
+   "excluded": [
+    {
+     "step": "GET https://fonts.googleapis.com/css2#0",
+     "origin": "https://fonts.googleapis.com",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 10
+    },
+    {
+     "step": "GET /assets/index-DnLqFcJI.js#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 10
+    },
+    {
+     "step": "GET /assets/index-aSZoiKGF.css#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 10
+    },
+    {
+     "step": "POST https://events.backtrace.io/api/unique-events/submit#0",
+     "origin": "https://events.backtrace.io",
+     "reason": "external origin https://events.backtrace.io (not replayed by default) [core.request.external]",
+     "count": 10
+    },
+    {
+     "step": "POST https://events.backtrace.io/api/summed-events/submit#0",
+     "origin": "https://events.backtrace.io",
+     "reason": "external origin https://events.backtrace.io (not replayed by default) [core.request.external]",
+     "count": 10
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2#0",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 10
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBK6PYK0.woff2#0",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 10
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbYf-Vlg.woff2#0",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 10
+    },
+    {
+     "step": "POST https://submit.backtrace.io/UNIVERSE/TOKEN/json#0",
+     "origin": "https://submit.backtrace.io",
+     "reason": "external origin https://submit.backtrace.io (not replayed by default) [core.request.external]",
+     "count": 4
+    },
+    {
+     "step": "GET /assets/sauce-backpack-1200x1500-CjRW-Djj.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 2
+    },
+    {
+     "step": "GET /assets/bike-light-1200x1500-DxcZRFOA.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 2
+    },
+    {
+     "step": "GET /assets/bolt-shirt-1200x1500-mR0ldpVS.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 2
+    },
+    {
+     "step": "GET /assets/sauce-pullover-1200x1500-BfbI-PSd.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 2
+    },
+    {
+     "step": "GET /assets/red-onesie-1200x1500-BrSuq0ic.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 2
+    },
+    {
+     "step": "GET /assets/red-tatt-1200x1500-E-qp6aYf.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 2
+    },
+    {
+     "step": "GET https://fonts.googleapis.com/css2#1",
+     "origin": "https://fonts.googleapis.com",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 4
+    },
+    {
+     "step": "GET /assets/index-DnLqFcJI.js#1",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 4
+    },
+    {
+     "step": "GET /assets/index-aSZoiKGF.css#1",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 4
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBK6PYK0.woff2#1",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 4
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbYf-Vlg.woff2#1",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 4
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2#1",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 4
+    },
+    {
+     "step": "GET /assets/sl-404-Cq1a9k9X.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 2
+    }
+   ],
+   "outcomes": [
+    {
+     "name": "loginError",
+     "status": "settled",
+     "source": {
+      "op": "input",
+      "name": "expect"
+     },
+     "heuristic": "core.explain.input"
+    },
+    {
+     "name": "pageTitle",
+     "status": "settled",
+     "source": {
+      "op": "input",
+      "name": "expect"
+     },
+     "heuristic": "core.explain.input"
+    },
+    {
+     "name": "protectedPageError",
+     "status": "settled",
+     "source": {
+      "op": "concat",
+      "parts": [
+       {
+        "op": "const",
+        "value": "Epic sadface: You can only access '/"
+       },
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "req",
+         "step": "GET /inventory.html#0",
+         "field": "path[0]"
+        }
+       },
+       {
+        "op": "const",
+        "value": "' when you are logged in."
+       }
+      ]
+     },
+     "heuristic": "core.explain.correlate"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "flowId": "purchase: {row}",
+   "runs": [
+    "purchase-purchase-error-user-finish-broken",
+    "purchase-purchase-error-user-finish-broken-repeat1",
+    "purchase-purchase-perf-glitch-jacket",
+    "purchase-purchase-perf-glitch-jacket-repeat1",
+    "purchase-purchase-std-backpack-onesie",
+    "purchase-purchase-std-backpack-onesie-repeat1",
+    "purchase-purchase-std-missing-postal",
+    "purchase-purchase-std-missing-postal-repeat1",
+    "purchase-purchase-std-remove-in-cart",
+    "purchase-purchase-std-remove-in-cart-repeat1",
+    "purchase-purchase-std-single-lohi",
+    "purchase-purchase-std-single-lohi-repeat1",
+    "purchase-purchase-std-three-items-hilo",
+    "purchase-purchase-std-three-items-hilo-repeat1",
+    "purchase-purchase-visual-user-two-items",
+    "purchase-purchase-visual-user-two-items-repeat1"
+   ],
+   "rows": [
+    "error-user-finish-broken",
+    "perf-glitch-jacket",
+    "std-backpack-onesie",
+    "std-missing-postal",
+    "std-remove-in-cart",
+    "std-single-lohi",
+    "std-three-items-hilo",
+    "visual-user-two-items"
+   ],
+   "steps": [
+    {
+     "id": "GET /#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "https://www.saucedemo.com",
+     "pathTemplate": "/",
+     "presentIn": 16,
+     "of": 16,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 16,
+       "distinct": 1,
+       "samples": [
+        ""
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": ""
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    }
+   ],
+   "excluded": [
+    {
+     "step": "GET https://fonts.googleapis.com/css2#0",
+     "origin": "https://fonts.googleapis.com",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "GET /assets/index-DnLqFcJI.js#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "GET /assets/index-aSZoiKGF.css#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "POST https://events.backtrace.io/api/unique-events/submit#0",
+     "origin": "https://events.backtrace.io",
+     "reason": "external origin https://events.backtrace.io (not replayed by default) [core.request.external]",
+     "count": 16
+    },
+    {
+     "step": "POST https://events.backtrace.io/api/summed-events/submit#0",
+     "origin": "https://events.backtrace.io",
+     "reason": "external origin https://events.backtrace.io (not replayed by default) [core.request.external]",
+     "count": 16
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2#0",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 15
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBK6PYK0.woff2#0",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbYf-Vlg.woff2#0",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "GET /assets/sauce-backpack-1200x1500-CjRW-Djj.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 14
+    },
+    {
+     "step": "GET /assets/bike-light-1200x1500-DxcZRFOA.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "GET /assets/bolt-shirt-1200x1500-mR0ldpVS.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "GET /assets/sauce-pullover-1200x1500-BfbI-PSd.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "GET /assets/red-onesie-1200x1500-BrSuq0ic.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "GET /assets/red-tatt-1200x1500-E-qp6aYf.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 16
+    },
+    {
+     "step": "POST https://submit.backtrace.io/UNIVERSE/TOKEN/json#0",
+     "origin": "https://submit.backtrace.io",
+     "reason": "external origin https://submit.backtrace.io (not replayed by default) [core.request.external]",
+     "count": 2
+    },
+    {
+     "step": "POST https://submit.backtrace.io/UNIVERSE/TOKEN/json#1",
+     "origin": "https://submit.backtrace.io",
+     "reason": "external origin https://submit.backtrace.io (not replayed by default) [core.request.external]",
+     "count": 2
+    },
+    {
+     "step": "GET https://fonts.gstatic.com/l/font#0",
+     "origin": "https://fonts.gstatic.com",
+     "reason": "static asset (font) [core.request.static]",
+     "count": 1
+    },
+    {
+     "step": "GET /assets/checkmark-VLWQafip.png#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 12
+    },
+    {
+     "step": "GET /assets/sl-404-Cq1a9k9X.jpg#0",
+     "origin": "https://www.saucedemo.com",
+     "reason": "static asset (image) [core.request.static]",
+     "count": 2
+    }
+   ],
+   "outcomes": [
+    {
+     "name": "cartBadge",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained)"
+    },
+    {
+     "name": "cartItemCount",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained)"
+    },
+    {
+     "name": "checkoutError",
+     "status": "flagged",
+     "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Error: Postal Code is required\")"
+    },
+    {
+     "name": "completeHeader",
+     "status": "flagged",
+     "reason": "constant UI text \"Thank you for your order!\" — not traced to any response (assert it via a response field override)"
+    },
+    {
+     "name": "itemTotal",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained)"
+    },
+    {
+     "name": "orderTotal",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained)"
+    },
+    {
+     "name": "pageTitle",
+     "status": "flagged",
+     "reason": "constant UI text \"Products\" — not traced to any response (assert it via a response field override)"
+    },
+    {
+     "name": "paymentInfo",
+     "status": "flagged",
+     "reason": "constant UI text \"SauceCard #31337\" — not traced to any response (assert it via a response field override)"
+    },
+    {
+     "name": "stillOnOverview",
+     "status": "flagged",
+     "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Checkout: Overview\")"
+    },
+    {
+     "name": "tax",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained)"
+    }
+   ],
+   "warnings": []
+  }
+ ]
+}

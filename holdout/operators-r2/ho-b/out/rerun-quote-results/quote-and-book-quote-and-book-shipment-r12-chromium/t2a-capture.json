@@ -1,0 +1,656 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r12",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r12",
+  "project": "chromium",
+  "repeatEachIndex": 0,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r12",
+   "inputs": {
+    "id": {
+     "value": "r12"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "santos"
+    },
+    "originLocode": {
+     "value": "BRSSZ"
+    },
+    "destQuery": {
+     "value": "antwerp"
+    },
+    "destLocode": {
+     "value": "BEANR"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1200"
+    },
+    "volumeCbm": {
+     "value": "4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5560"
+    },
+    "consigneeName": {
+     "value": "Antwerp Coffee Roasters NV"
+    },
+    "goodsDescription": {
+     "value": "Green coffee beans"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6198350527e2bbb5e686764c5b9ce5c79b533e4eab13b4008caa39d9843866f9",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "06/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540091070
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540091070,
+   "rowId": "r12",
+   "inputs": {
+    "id": {
+     "value": "r12"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "santos"
+    },
+    "originLocode": {
+     "value": "BRSSZ"
+    },
+    "destQuery": {
+     "value": "antwerp"
+    },
+    "destLocode": {
+     "value": "BEANR"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1200"
+    },
+    "volumeCbm": {
+     "value": "4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5560"
+    },
+    "consigneeName": {
+     "value": "Antwerp Coffee Roasters NV"
+    },
+    "goodsDescription": {
+     "value": "Green coffee beans"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6198350527e2bbb5e686764c5b9ce5c79b533e4eab13b4008caa39d9843866f9",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "06/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540091070,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540091100,
+   "name": "username",
+   "value": "northwind.ship"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540091104,
+   "name": "password",
+   "secret": true,
+   "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "710f697b-efc8-4241-a26d-4e792f6bb192",
+   "t": 1795540091211
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "710f697b-efc8-4241-a26d-4e792f6bb192",
+   "t": 1795540091211
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540091221,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540091223,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "710f697b-efc8-4241-a26d-4e792f6bb192"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540091229,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540091229,
+   "name": "mode",
+   "value": "LCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540091233,
+   "name": "originQuery",
+   "value": "santos"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540091237,
+   "name": "originLocode",
+   "value": "BRSSZ"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "06c06194802078a5",
+   "b64": "BsBhlIAgeKU=",
+   "t": 1795540091491
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=santos&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540091492
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540091567,
+   "name": "destQuery",
+   "value": "antwerp"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540091573,
+   "name": "destLocode",
+   "value": "BEANR"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "b3cfdd68cc6d02d4",
+   "b64": "s8/daMxtAtQ=",
+   "t": 1795540091824
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=antwerp&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540091824
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540091895,
+   "name": "weightKg",
+   "value": "1200"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540091899,
+   "name": "volumeCbm",
+   "value": "4"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540091904,
+   "name": "incoterm",
+   "value": "DAP"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "012e3fa7-698f-4d8c-b317-856cbf93a804",
+   "t": 1795540091937
+  },
+  {
+   "kind": "gen.random",
+   "hex": "4ea5b6665fc37ac8",
+   "b64": "TqW2Zl/Desg=",
+   "t": 1795540091937
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540091937
+  },
+  {
+   "kind": "gen.random",
+   "hex": "a6e77759e12d544e",
+   "b64": "pud3WeEtVE4=",
+   "t": 1795540092452
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_bd52e2b895eff3c3",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540092453
+  },
+  {
+   "kind": "gen.random",
+   "hex": "dda1d7ed298cce6c",
+   "b64": "3aHX7SmMzmw=",
+   "t": 1795540092959
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_bd52e2b895eff3c3",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540092960
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540093251,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540093254,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "710f697b-efc8-4241-a26d-4e792f6bb192"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540093254,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540093256,
+   "name": "offerTotal",
+   "actual": "$944.24",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540093257,
+   "name": "offerCarrier",
+   "actual": "Atlas Consolidators Direct",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540093257,
+   "name": "service",
+   "value": "STANDARD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "77fd28809c6ff945",
+   "b64": "d/0ogJxv+UU=",
+   "t": 1795540093269
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_baedb0de23803d1f/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540093269
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_bd52e2b895eff3c3\",\"offerId\":\"ofr_baedb0de23803d1f\",\"service\":\"STANDARD\",\"holdId\":\"hld_2895b3a5cc666baf\"}",
+   "t": 1795540093284
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "f783fcae-80a6-43de-9be6-f91411d9f278",
+   "t": 1795540093301
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "f783fcae-80a6-43de-9be6-f91411d9f278",
+   "t": 1795540093301
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "1711e323-4763-421a-9ce1-0763e64db094",
+   "t": 1795540093301
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540093302
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540093320,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540093322,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "710f697b-efc8-4241-a26d-4e792f6bb192"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_bd52e2b895eff3c3\",\"offerId\":\"ofr_baedb0de23803d1f\",\"service\":\"STANDARD\",\"holdId\":\"hld_2895b3a5cc666baf\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2895b3a5cc666baf"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540093322,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540093322,
+   "name": "poNumber",
+   "value": "NW-5560"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540093326,
+   "name": "consigneeName",
+   "value": "Antwerp Coffee Roasters NV"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540093331,
+   "name": "goodsDescription",
+   "value": "Green coffee beans"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540093336,
+   "name": "grandTotal",
+   "actual": "$944.24",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540093362,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540093364,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "710f697b-efc8-4241-a26d-4e792f6bb192"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_bd52e2b895eff3c3\",\"offerId\":\"ofr_baedb0de23803d1f\",\"service\":\"STANDARD\",\"holdId\":\"hld_2895b3a5cc666baf\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2895b3a5cc666baf"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540093364,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540093364,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "6198350527e2bbb5e686764c5b9ce5c79b533e4eab13b4008caa39d9843866f9",
+   "length": 16
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540093379,
+   "name": "cardExpiry",
+   "value": "06/29"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540093383,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.9862382275006415,
+   "t": 1795540093411
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540093412,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540093414,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "710f697b-efc8-4241-a26d-4e792f6bb192"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_bd52e2b895eff3c3\",\"offerId\":\"ofr_baedb0de23803d1f\",\"service\":\"STANDARD\",\"holdId\":\"hld_2895b3a5cc666baf\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2895b3a5cc666baf"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_zi5xi8pl\"}",
+   "t": 1795540093425
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540093426
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:error\",\"requestId\":\"req_zi5xi8pl\",\"error\":{\"type\":\"card_error\",\"code\":\"incorrect_number\",\"message\":\"Your card number is incorrect.\",\"param\":\"number\"}}",
+   "t": 1795540093427
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540093444,
+   "name": "paymentError",
+   "actual": "Your card number is incorrect.",
+   "expected": "Your card number is incorrect."
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540093444
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540093445,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "710f697b-efc8-4241-a26d-4e792f6bb192"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_bd52e2b895eff3c3\",\"offerId\":\"ofr_baedb0de23803d1f\",\"service\":\"STANDARD\",\"holdId\":\"hld_2895b3a5cc666baf\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2895b3a5cc666baf"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540093446,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "0f3796c1bdb3d401ec52a608d09083eadcbaa489dc1f5b206ec5f7e093247d1b"
+    }
+   ]
+  }
+ ]
+}

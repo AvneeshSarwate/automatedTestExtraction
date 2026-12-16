@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "path": "/api/customers",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "${customerName}",
+    "accountType": "${accountType}"
+  }
+}

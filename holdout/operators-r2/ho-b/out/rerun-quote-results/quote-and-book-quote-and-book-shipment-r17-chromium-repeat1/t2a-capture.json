@@ -1,0 +1,726 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r17",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r17",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r17",
+   "inputs": {
+    "id": {
+     "value": "r17"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "felix"
+    },
+    "destLocode": {
+     "value": "GBFXT"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "5000"
+    },
+    "volumeCbm": {
+     "value": "2"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "UN1993"
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "NW-5590"
+    },
+    "consigneeName": {
+     "value": "Thames Solvents Ltd"
+    },
+    "goodsDescription": {
+     "value": "Flammable liquid, n.o.s."
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "3,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "05/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "37c20f19f3272b5ccc3a5d80587eb9deb3f4afcf568c4280fb195568da8eb1a2",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5590.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540200993
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540200993,
+   "rowId": "r17",
+   "inputs": {
+    "id": {
+     "value": "r17"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "felix"
+    },
+    "destLocode": {
+     "value": "GBFXT"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "5000"
+    },
+    "volumeCbm": {
+     "value": "2"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "UN1993"
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "NW-5590"
+    },
+    "consigneeName": {
+     "value": "Thames Solvents Ltd"
+    },
+    "goodsDescription": {
+     "value": "Flammable liquid, n.o.s."
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "3,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "05/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "37c20f19f3272b5ccc3a5d80587eb9deb3f4afcf568c4280fb195568da8eb1a2",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5590.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540200993,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540201022,
+   "name": "username",
+   "value": "northwind.ship"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540201026,
+   "name": "password",
+   "secret": true,
+   "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "bbb9f44e-075e-4638-9157-1f389b0c8662",
+   "t": 1795540201135
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "bbb9f44e-075e-4638-9157-1f389b0c8662",
+   "t": 1795540201135
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540201145,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540201147,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "bbb9f44e-075e-4638-9157-1f389b0c8662"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540201153,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540201153,
+   "name": "mode",
+   "value": "LCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540201157,
+   "name": "originQuery",
+   "value": "Singa"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540201162,
+   "name": "originLocode",
+   "value": "SGSIN"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "89a6c28fee8bb537",
+   "b64": "iabCj+6LtTc=",
+   "t": 1795540201414
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=Singa&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540201415
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540201446,
+   "name": "destQuery",
+   "value": "felix"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540201450,
+   "name": "destLocode",
+   "value": "GBFXT"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "9ae39f47476c70da",
+   "b64": "muOfR0dscNo=",
+   "t": 1795540201701
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=felix&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540201701
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540201765,
+   "name": "weightKg",
+   "value": "5000"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540201770,
+   "name": "volumeCbm",
+   "value": "2"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540201773,
+   "name": "hazmat",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540201812,
+   "name": "unNumber",
+   "value": "UN1993"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540201817,
+   "name": "incoterm",
+   "value": "FOB"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "0e61d11f-062a-4292-b139-469cd2048524",
+   "t": 1795540201844
+  },
+  {
+   "kind": "gen.random",
+   "hex": "c51c75608ed2f197",
+   "b64": "xRx1YI7S8Zc=",
+   "t": 1795540201844
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540201845
+  },
+  {
+   "kind": "gen.random",
+   "hex": "399d4d973a9ebdfc",
+   "b64": "OZ1Nlzqevfw=",
+   "t": 1795540202360
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_19ec9898fddc688c",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540202361
+  },
+  {
+   "kind": "gen.random",
+   "hex": "3d9dfcc9bde63c66",
+   "b64": "PZ38yb3mPGY=",
+   "t": 1795540202872
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_19ec9898fddc688c",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540202872
+  },
+  {
+   "kind": "gen.random",
+   "hex": "7bbaeba7782626de",
+   "b64": "e7rrp3gmJt4=",
+   "t": 1795540203377
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_19ec9898fddc688c",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540203378
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540203655,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540203657,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "bbb9f44e-075e-4638-9157-1f389b0c8662"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540203657,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540203659,
+   "name": "offerTotal",
+   "actual": "$1,100.51",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540203661,
+   "name": "offerCarrier",
+   "actual": "Atlas Consolidators",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540203661,
+   "name": "service",
+   "value": "ECONOMY"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "e6d8c172d8d164cc",
+   "b64": "5tjBctjRZMw=",
+   "t": 1795540203678
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_f4c348e11cc97c8f/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540203678
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_19ec9898fddc688c\",\"offerId\":\"ofr_f4c348e11cc97c8f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_8d79891a99c6f9bf\"}",
+   "t": 1795540203693
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "3629f05b-90d8-4de3-8093-73dd20a87c0b",
+   "t": 1795540203709
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "3629f05b-90d8-4de3-8093-73dd20a87c0b",
+   "t": 1795540203709
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "3f2b986c-7727-444c-9875-4fbc9609de42",
+   "t": 1795540203709
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540203710
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540203728,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540203730,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "bbb9f44e-075e-4638-9157-1f389b0c8662"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_19ec9898fddc688c\",\"offerId\":\"ofr_f4c348e11cc97c8f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_8d79891a99c6f9bf\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_8d79891a99c6f9bf"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540203730,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540203730,
+   "name": "poNumber",
+   "value": "NW-5590"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540203735,
+   "name": "consigneeName",
+   "value": "Thames Solvents Ltd"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540203739,
+   "name": "goodsDescription",
+   "value": "Flammable liquid, n.o.s."
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540203742,
+   "name": "insurance",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540203772,
+   "name": "cargoValue",
+   "value": "3,000"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "b7f6a265fea5ee81",
+   "b64": "t/aiZf6l7oE=",
+   "t": 1795540204129
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/insurance/quote?holdId=hld_8d79891a99c6f9bf&insuredValue=3000",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/booking.js?v=2026.11.3:20:22\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540204131
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540204570,
+   "name": "insurancePremium",
+   "actual": "$45.00",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540204573,
+   "name": "grandTotal",
+   "actual": "$1,145.51",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540204590,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540204592,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "bbb9f44e-075e-4638-9157-1f389b0c8662"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_19ec9898fddc688c\",\"offerId\":\"ofr_f4c348e11cc97c8f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_8d79891a99c6f9bf\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_8d79891a99c6f9bf"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540204592,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540204592,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+   "length": 19
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540204614,
+   "name": "cardExpiry",
+   "value": "05/30"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540204620,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "37c20f19f3272b5ccc3a5d80587eb9deb3f4afcf568c4280fb195568da8eb1a2",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.5458061066758295,
+   "t": 1795540204653
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540204655,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540204656,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "bbb9f44e-075e-4638-9157-1f389b0c8662"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_19ec9898fddc688c\",\"offerId\":\"ofr_f4c348e11cc97c8f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_8d79891a99c6f9bf\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_8d79891a99c6f9bf"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_jnd4o3w5\"}",
+   "t": 1795540204668
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540204669
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:token\",\"requestId\":\"req_jnd4o3w5\",\"token\":{\"id\":\"tok_c1cbaedb17c0fa614a9d4779\",\"card\":{\"brand\":\"visa\",\"last4\":\"0002\",\"exp_month\":5,\"exp_year\":2030}}}",
+   "t": 1795540204670
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "c6b85173-d2e2-4cfa-882a-2c0bd36b0485",
+   "t": 1795540204681
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540204681
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540204700,
+   "name": "bookingError",
+   "actual": "Payment failed: Your card was declined.",
+   "expected": "Payment failed: Your card was declined."
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540204700
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540204702,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "bbb9f44e-075e-4638-9157-1f389b0c8662"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_19ec9898fddc688c\",\"offerId\":\"ofr_f4c348e11cc97c8f\",\"service\":\"ECONOMY\",\"holdId\":\"hld_8d79891a99c6f9bf\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540204702,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "fded5e481a68185078f554f4fb0dcff7286b5c8fab71b25fca1f419a5a2cea34"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,755 @@
+[
+ {
+  "id": "run|account-account-A06-es-wrong-country-change-repeat1",
+  "kind": "run",
+  "flowId": "account {row}",
+  "reason": "run account-account-A06-es-wrong-country-change-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P01-us-safepay-speaker",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P01-us-safepay-speaker has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P01-us-safepay-speaker-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P01-us-safepay-speaker-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P02-de-safepay-mouse-nosave",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P02-de-safepay-mouse-nosave has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P02-de-safepay-mouse-nosave-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P02-de-safepay-mouse-nosave-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P03-uk-mastercredit-tablet",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P03-uk-mastercredit-tablet has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P03-uk-mastercredit-tablet-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P03-uk-mastercredit-tablet-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P04-ca-mastercredit-speaker",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P04-ca-mastercredit-speaker has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P04-ca-mastercredit-speaker-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P04-ca-mastercredit-speaker-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P05-us-safepay-headset-qty4",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P05-us-safepay-headset-qty4 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P05-us-safepay-headset-qty4-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P05-us-safepay-headset-qty4-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P06-au-mastercredit-mouse",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P06-au-mastercredit-mouse has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P06-au-mastercredit-mouse-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P06-au-mastercredit-mouse-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P07-fr-safepay-laptop",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P07-fr-safepay-laptop has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P07-fr-safepay-laptop-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P07-fr-safepay-laptop-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P08-jp-mastercredit-speaker-qty3",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P08-jp-mastercredit-speaker-qty3 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P08-jp-mastercredit-speaker-qty3-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P08-jp-mastercredit-speaker-qty3-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#0|cookie._ga",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#0",
+  "field": "cookie._ga",
+  "reason": "explained only by client-side state (cookieJar:_ga); not reproducible in API replay",
+  "runs": 5,
+  "samples": [
+   "GA1.1.409152585.1795552391",
+   "GA1.1.1590253983.1795552821",
+   "GA1.1.565245889.1795552834",
+   "GA1.1.130489611.1795552416"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#0|cookie._ga_TBPYED8WSW",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#0",
+  "field": "cookie._ga_TBPYED8WSW",
+  "reason": "explained only by client-side state (cookieJar:_ga_TBPYED8WSW); not reproducible in API replay",
+  "runs": 5,
+  "samples": [
+   "GS2.1.s1795552391$o1$g0$t1795552391$j60$l0$h0",
+   "GS2.1.s1795552820$o1$g0$t1795552820$j60$l0$h0",
+   "GS2.1.s1795552833$o1$g0$t1795552833$j60$l0$h0",
+   "GS2.1.s1795552416$o1$g0$t1795552416$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|GET /catalog/api/v1/categories#0|cookie._ga",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._ga",
+  "reason": "explained only by client-side state (cookieJar:_ga); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GA1.2.409152585.1795552391",
+   "GA1.2.1590253983.1795552821",
+   "GA1.2.37220242.1795552404",
+   "GA1.2.565245889.1795552834"
+  ]
+ },
+ {
+  "id": "account {row}|GET /catalog/api/v1/categories#0|cookie._ga_TBPYED8WSW",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._ga_TBPYED8WSW",
+  "reason": "explained only by client-side state (cookieJar:_ga_TBPYED8WSW); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.1.s1795552391$o1$g0$t1795552391$j60$l0$h0",
+   "GS2.1.s1795552820$o1$g0$t1795552820$j60$l0$h0",
+   "GS2.1.s1795552404$o1$g0$t1795552404$j60$l0$h0",
+   "GS2.1.s1795552833$o1$g0$t1795552833$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|GET /catalog/api/v1/categories#0|cookie._gid",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._gid",
+  "reason": "explained only by client-side state (cookieJar:_gid); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GA1.2.1008987946.1795552391",
+   "GA1.2.1207455417.1795552821",
+   "GA1.2.53788439.1795552404",
+   "GA1.2.1413009051.1795552834"
+  ]
+ },
+ {
+  "id": "account {row}|GET /catalog/api/v1/deals/search#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /catalog/api/v1/deals/search#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g0$t1795552391$j60$l0$h0",
+   "GS2.2.s1795552820$o1$g0$t1795552820$j60$l0$h0",
+   "GS2.2.s1795552404$o1$g0$t1795552404$j60$l0$h0",
+   "GS2.2.s1795552834$o1$g0$t1795552834$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#1|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#1",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552394$j57$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552824$j56$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552407$j57$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552837$j57$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#2|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#2",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>1 Beacon St</address><allowOffersPromotion>true</allowOffersPromotion><cityName>Boston</cityName><countryId>United States,us</countryId><email>aosav5j7j81k@example.com</email><firstName>Ivy</firstName><lastName>Chen</lastName><loginName>aosav5j7j81k</loginName><password>Acct1Pass</password><phoneNumber>6175550111</phoneNumber><stateProvince>MA</stateProvince><zipcode>02108</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>1 Beacon St</address><allowOffersPromotion>true</allowOffersPromotion><cityName>Boston</cityName><countryId>United States,us</countryId><email>aosav5sexvwp@example.com</email><firstName>Ivy</firstName><lastName>Chen</lastName><loginName>aosav5sexvwp</loginName><password>Acct1Pass</password><phoneNumber>6175550111</phoneNumber><stateProvince>MA</stateProvince><zipcode>02108</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>Jungfernstieg 7</address><allowOffersPromotion>false</allowOffersPromotion><cityName>Hamburg</cityName><countryId>Germany,de</countryId><email>aosav5jhti40@example.de</email><firstName>Jonas</firstName><lastName>Becker</lastName><loginName>aosav5jhti40</loginName><password>Berl1nPw</password><phoneNumber></phoneNumber><stateProvince></stateProvince><zipcode>20354</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>Jungfernstieg 7</address><allowOffersPromotion>false</allowOffersPromotion><cityName>Hamburg</cityName><countryId>Germany,de</countryId><email>aosav5spb8vu@example.de</email><firstName>Jonas</firstName><lastName>Becker</lastName><loginName>aosav5spb8vu</loginName><password>Berl1nPw</password><phoneNumber></phoneNumber><stateProvince></stateProvince><zipcode>20354</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#3|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#3",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552396$j55$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552825$j55$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552409$j55$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552838$j56$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|GET /order/api/v1/carts/{}#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /order/api/v1/carts/{}#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552396$j55$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552826$j54$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552409$j55$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552838$j56$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#5|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#5",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>Acct1Pass</loginPassword><loginUser>aosav5j7j81k</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>Acct1Pass</loginPassword><loginUser>aosav5sexvwp</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>Wrong1Pw</loginPassword><loginUser>aosav5jhti40</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>Wrong1Pw</loginPassword><loginUser>aosav5spb8vu</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|GET /order/api/v1/carts/{}#1|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /order/api/v1/carts/{}#1",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552399$j52$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552829$j51$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552412$j52$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552842$j52$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#6|path[2]",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#6",
+  "field": "path[2]",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "GetAccountByIdNewRequest",
+   "AccountLoginRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#6|header.soapaction",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#6",
+  "field": "header.soapaction",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "com.advantage.online.store.accountserviceGetAccountByIdNewRequest",
+   "com.advantage.online.store.accountserviceAccountLoginRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#6|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#6",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552399$j52$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552829$j51$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552409$j55$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552838$j56$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#6|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#6",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>216615137</accountId><base64Token>Basic YW9zYXY1c2V4dndwOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>Berl1nPw</loginPassword><loginUser>aosav5jhti40</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>Berl1nPw</loginPassword><loginUser>aosav5spb8vu</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#7|path[2]",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#7",
+  "field": "path[2]",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "GetAddressesByAccountIdRequest",
+   "GetAccountByIdNewRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#7|header.soapaction",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#7",
+  "field": "header.soapaction",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "com.advantage.online.store.accountserviceGetAddressesByAccountIdRequest",
+   "com.advantage.online.store.accountserviceGetAccountByIdNewRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#7|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#7",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAddressesByAccountIdRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAddressesByAccountIdRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAddressesByAccountIdRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>216615137</accountId><base64Token>Basic YW9zYXY1c2V4dndwOkFjY3QxUGFzcw==</base64Token></GetAddressesByAccountIdRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>961277128</accountId><base64Token>Basic YW9zYXY1amh0aTQwOkJlcmwxblB3</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>495806682</accountId><base64Token>Basic YW9zYXY1c3BiOHZ1OkJlcmwxblB3</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#8|path[2]",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#8",
+  "field": "path[2]",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "GetAccountPaymentPreferencesRequest",
+   "GetAddressesByAccountIdRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#8|header.soapaction",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#8",
+  "field": "header.soapaction",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "com.advantage.online.store.accountserviceGetAccountPaymentPreferencesRequest",
+   "com.advantage.online.store.accountserviceGetAddressesByAccountIdRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#8|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#8",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>216615137</accountId><base64Token>Basic YW9zYXY1c2V4dndwOkFjY3QxUGFzcw==</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAddressesByAccountIdRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>961277128</accountId><base64Token>Basic YW9zYXY1amh0aTQwOkJlcmwxblB3</base64Token></GetAddressesByAccountIdRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAddressesByAccountIdRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>495806682</accountId><base64Token>Basic YW9zYXY1c3BiOHZ1OkJlcmwxblB3</base64Token></GetAddressesByAccountIdRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#9|path[2]",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#9",
+  "field": "path[2]",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "GetAccountByIdNewRequest",
+   "GetAccountPaymentPreferencesRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#9|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#9",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552401$j50$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552830$j50$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552412$j52$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552842$j52$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#9|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#9",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>216615137</accountId><base64Token>Basic YW9zYXY1c2V4dndwOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>961277128</accountId><base64Token>Basic YW9zYXY1amh0aTQwOkJlcmwxblB3</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>495806682</accountId><base64Token>Basic YW9zYXY1c3BiOHZ1OkJlcmwxblB3</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#10|path[2]",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#10",
+  "field": "path[2]",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "AccountUpdateRequest",
+   "GetAccountByIdNewRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#10|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#10",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552401$j50$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552831$j49$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552414$j50$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552843$j51$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#10|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#10",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Chen</lastName><firstName>Ivy</firstName><accountId>490331759</accountId><countryId>United States,us</countryId><stateProvince>MA</stateProvince><cityName>Cambridge</cityName><address>1 Beacon St</address><zipcode>02108</zipcode><phoneNumber>6175550999</phoneNumber><email>aosav5j7j81k@example.com</email><accountType>20</accountType><allowOffersPromotion>true</allowOffersPromotion><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Chen</lastName><firstName>Ivy</firstName><accountId>216615137</accountId><countryId>United States,us</countryId><stateProvince>MA</stateProvince><cityName>Cambridge</cityName><address>1 Beacon St</address><zipcode>02108</zipcode><phoneNumber>6175550999</phoneNumber><email>aosav5sexvwp@example.com</email><accountType>20</accountType><allowOffersPromotion>true</allowOffersPromotion><base64Token>Basic YW9zYXY1c2V4dndwOkFjY3QxUGFzcw==</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>961277128</accountId><base64Token>Basic YW9zYXY1amh0aTQwOkJlcmwxblB3</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>495806682</accountId><base64Token>Basic YW9zYXY1c3BiOHZ1OkJlcmwxblB3</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#11|path[2]",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#11",
+  "field": "path[2]",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "GetAccountByIdNewRequest",
+   "AccountUpdateRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#11|header.soapaction",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#11",
+  "field": "header.soapaction",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "com.advantage.online.store.accountserviceGetAccountByIdNewRequest",
+   "com.advantage.online.store.accountserviceAccountUpdateRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#11|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#11",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552401$j50$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552831$j49$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552414$j50$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552843$j51$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#11|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#11",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>490331759</accountId><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>216615137</accountId><base64Token>Basic YW9zYXY1c2V4dndwOkFjY3QxUGFzcw==</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Becker</lastName><firstName>Jonas</firstName><accountId>961277128</accountId><countryId>Germany,de</countryId><stateProvince></stateProvince><cityName>Munich</cityName><address>Jungfernstieg 7</address><zipcode>20354</zipcode><phoneNumber>0891234567</phoneNumber><email>aosav5jhti40@example.de</email><accountType>20</accountType><allowOffersPromotion>false</allowOffersPromotion><base64Token>Basic YW9zYXY1amh0aTQwOkJlcmwxblB3</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Becker</lastName><firstName>Jonas</firstName><accountId>495806682</accountId><countryId>Germany,de</countryId><stateProvince></stateProvince><cityName>Munich</cityName><address>Jungfernstieg 7</address><zipcode>20354</zipcode><phoneNumber>0891234567</phoneNumber><email>aosav5spb8vu@example.de</email><accountType>20</accountType><allowOffersPromotion>false</allowOffersPromotion><base64Token>Basic YW9zYXY1c3BiOHZ1OkJlcmwxblB3</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#14|path[2]",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#14",
+  "field": "path[2]",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "AccountLogoutRequest",
+   "GetAccountPaymentPreferencesRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#14|header.soapaction",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#14",
+  "field": "header.soapaction",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "com.advantage.online.store.accountserviceAccountLogoutRequest",
+   "com.advantage.online.store.accountserviceGetAccountPaymentPreferencesRequest"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#14|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#14",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552402$j49$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552832$j48$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552414$j50$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552843$j51$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#14|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#14",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLogoutRequest xmlns=\"com.advantage.online.store.accountservice\"><loginUser>490331759</loginUser><base64Token>Basic YW9zYXY1ajdqODFrOkFjY3QxUGFzcw==</base64Token></AccountLogoutRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLogoutRequest xmlns=\"com.advantage.online.store.accountservice\"><loginUser>216615137</loginUser><base64Token>Basic YW9zYXY1c2V4dndwOkFjY3QxUGFzcw==</base64Token></AccountLogoutRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>961277128</accountId><base64Token>Basic YW9zYXY1amh0aTQwOkJlcmwxblB3</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>495806682</accountId><base64Token>Basic YW9zYXY1c3BiOHZ1OkJlcmwxblB3</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#15|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#15",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 5,
+  "samples": [
+   "GS2.2.s1795552404$o1$g1$t1795552415$j49$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552845$j49$l0$h0",
+   "GS2.2.s1795552427$o1$g1$t1795552437$j50$l0$h0",
+   "GS2.2.s1795552856$o1$g1$t1795552867$j49$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/{}#15|<branch>",
+  "kind": "branch",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/{}#15",
+  "reason": "2 different conditions fit equally (input.allowOffers == \"no\" | input.loginMode == \"wrongFirst\") — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 5
+ },
+ {
+  "id": "account {row}|<outcome>|accountCity",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.accountCity",
+  "reason": "matches only the test's own input or request (input.city) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 11,
+  "samples": [
+   "Boston",
+   "Hamburg",
+   "Tel Aviv",
+   "Mumbai"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|accountCountry",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.accountCountry",
+  "reason": "matches only the test's own input or request (input.country) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 11,
+  "samples": [
+   "United States",
+   "Germany",
+   "Israel",
+   "India"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|accountName",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.accountName",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 11,
+  "samples": [
+   "Ivy Chen",
+   "Jonas Becker",
+   "Karin Levi",
+   "Lakshmi Iyer"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|loggedInUser",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.loggedInUser",
+  "reason": "matches only the test's own input or request (between(req:POST /accountservice/ws/{}#5:body; {\"before\":\"><loginUser>\",\"after\":\"<\"})) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 11,
+  "samples": [
+   "aosav5j7j81k",
+   "aosav5sexvwp",
+   "aosav5jhti40",
+   "aosav5spb8vu"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|registeredUser",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.registeredUser",
+  "reason": "matches only the test's own input or request (between(req:POST /accountservice/ws/{}#3:body; {\"before\":\"ice\\\"><email>\",\"after\":\"@\"})) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 11,
+  "samples": [
+   "aosav5j7j81k",
+   "aosav5sexvwp",
+   "aosav5jhti40",
+   "aosav5spb8vu"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|updatedCity",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.updatedCity",
+  "reason": "matches only the test's own input or request (input.newCity) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 11,
+  "samples": [
+   "Cambridge",
+   "Munich",
+   "Haifa",
+   "Pune"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|updatedName",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.updatedName",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 11,
+  "samples": [
+   "Ivy Chen",
+   "Jonas Becker",
+   "Karina Levi",
+   "Lakshmi Iyer"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|updatedPhone",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.updatedPhone",
+  "reason": "matches only the test's own input or request (input.newPhone) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 11,
+  "samples": [
+   "6175550999",
+   "0891234567",
+   "0481234567",
+   "2026001234"
+  ]
+ }
+]

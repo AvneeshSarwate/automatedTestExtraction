@@ -1,0 +1,768 @@
+[
+ {
+  "flowId": "purchase {row}",
+  "rowId": "P03-uk-mastercredit-tablet",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /accountservice/ws/GetAccountConfigurationRequest#0: copied recorded UI values for unsettled fields: cookie._ga (flagged), cookie._ga_TBPYED8WSW (flagged)",
+   "GET /catalog/api/v1/categories#0: copied recorded UI values for unsettled fields: cookie._ga (flagged), cookie._ga_TBPYED8WSW (flagged), cookie._gid (flagged)",
+   "GET /catalog/api/v1/deals/search#0: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "GET /app/user/views/register-page.html#0: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._gid)",
+   "POST /accountservice/ws/GetCountriesRequest#0: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "POST /accountservice/ws/AccountCreateRequest#0: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /css/images/Check.png#0:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/Check.png#0:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/Check.png#0:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /css/images/Check.png#0:cookie._gid), body (flagged)",
+   "POST /accountservice/ws/AccountCreateRequest#0: status 200 as in the UI, but the response says xml.success=\"false\", UI \"true\"; xml.reason=\"User name already exists\", UI \"New user created successfully.\"",
+   "POST /accountservice/ws/AccountLoginRequest#0: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "GET /order/api/v1/carts/{}#0: copied recorded UI values for unsettled fields: header.authorization (flagged)",
+   "GET /catalog/api/v1/categories/all_data#1: unsettled branch — followed the UI run of this row",
+   "GET /catalog/api/v1/categories/all_data#1: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /catalog/fetchImage#7:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /catalog/fetchImage#7:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /catalog/fetchImage#7:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /catalog/fetchImage#7:cookie._gid)",
+   "GET /catalog/api/v1/products/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /catalog/api/v1/categories/{}/products#0: unsettled branch — followed the UI run of this row",
+   "GET /app/views/product-page.html#0: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /catalog/fetchImage#6:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /catalog/fetchImage#6:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /catalog/fetchImage#6:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /catalog/fetchImage#6:cookie._gid)",
+   "GET /catalog/api/v1/MostPopularComments#0: unsettled branch — followed the UI run of this row",
+   "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0: unsettled branch — followed the UI run of this row",
+   "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0: unsettled branch — followed the UI run of this row",
+   "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0: unsettled branch — followed the UI run of this row",
+   "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), path[4] (flagged), path[5] (flagged), path[6] (flagged), path[7] (flagged), path[8] (flagged), query.quantity (flagged), header.authorization (flagged), header.content-type (flagged), header.origin (flagged), cookie._gat (flagged)",
+   "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0: unsettled branch — followed the UI run of this row",
+   "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0: unsettled branch — followed the UI run of this row",
+   "POST /order/api/v1/carts/{}/product/{}/color/FCC23D#0: unsettled branch — followed the UI run of this row",
+   "POST /order/api/v1/carts/{}/product/{}/color/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /order/api/v1/carts/{}#1: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /css/images/review_Left_disabled.png#0:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/review_Left_disabled.png#0:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/review_Left_disabled.png#0:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /css/images/review_Left_disabled.png#0:cookie._gid)",
+   "POST /accountservice/ws/GetAccountByIdRequest#0: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /css/images/SafePay.png#0:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/SafePay.png#0:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/SafePay.png#0:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /css/images/SafePay.png#0:cookie._gid)",
+   "POST /order/api/v1/shippingcost/#0: copied recorded UI values for unsettled fields: body$.seaddress.country (flagged), body$.secustomerName (flagged)",
+   "POST /accountservice/ws/AddMasterCreditMethodRequest#0: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /css/images/Shipex.png#0:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/Shipex.png#0:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/Shipex.png#0:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /css/images/Shipex.png#0:cookie._gid), body (flagged)",
+   "POST /order/api/v1/orders/users/{}#0: copied recorded UI values for unsettled fields: cookie._ga (source not available: req:GET /css/images/Shipex.png#0:cookie._ga), cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/Shipex.png#0:cookie._ga_56EMNRF2S2), cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/Shipex.png#0:cookie._ga_TBPYED8WSW), cookie._gid (source not available: req:GET /css/images/Shipex.png#0:cookie._gid), body$.orderPaymentInformation.Transaction_AccountNumber (flagged), body$.orderPaymentInformation.Transaction_MasterCredit_CardNumber (flagged), body$.orderPaymentInformation.Transaction_MasterCredit_ExpirationDate (flagged), body$.orderShippingInformation.Shipping_Address_CountryCode (flagged), body$.orderShippingInformation.Shipping_Cost (flagged)",
+   "DELETE /order/api/v1/carts/{}#0: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)",
+   "POST /accountservice/ws/AccountLogoutRequest#0: copied recorded UI values for unsettled fields: cookie._ga_56EMNRF2S2 (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/"
+    },
+    "status": 200,
+    "responseSnippet": "<!DOCTYPE html > <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <meta name=\"description\" content=\"\"> <meta name=\"author\" content=\"\"> <link rel=\"shortcut icon\" href=\"css/images/f",
+    "attempts": 1
+   },
+   {
+    "step": "GET /services.properties#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/services.properties"
+    },
+    "status": 200,
+    "responseSnippet": "account.soapservice.url.host=172.31.43.192 account.soapservice.url.port=8082 account.soapservice.url.suffix=/accountservice/ws account.soapservice.url.wsdl=/accountservice.wsdl catalog.service.url.host=172.31.44.84 catalog.service.url.port=8080 catalog.service.url.suffix=catalog/api/v1 order.service",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/DemoAppConfig/parameters/by_tool/ALL#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/DemoAppConfig/parameters/by_tool/ALL"
+    },
+    "status": 200,
+    "responseSnippet": "{\"parameters\":[{\"parameterName\":\"Email_in_login\",\"datatype\":\"enum:[Yes,No]\",\"description\":\"Determines whether a mandatory Email field is added to the login screen. Use this parameter to demonstrate that in BPT, a single component can be modified without updating other tests. Default = No. Yes = Add ",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/GetAccountConfigurationRequest#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (flagged)",
+     "cookie._ga_TBPYED8WSW (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountConfigurationRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountConfigurationRequest xmlns=\"com.advantage.online.store.accountservice\"></GetAccountConfigurationRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAccountConfigurationResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:numberOfFailedLoginAttemptsBeforeBlocking>3</ns2:numberOfFailedLoginAttemptsBeforeBlocking><n",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/categories#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (flagged)",
+     "cookie._ga_TBPYED8WSW (flagged)",
+     "cookie._gid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/categories"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"categoryId\":1,\"categoryName\":\"LAPTOPS\",\"managedImageId\":\"laptops\",\"products\":[{\"id\":6,\"productName\":\"HP ENVY x360 - 15t Laptop\",\"price\":699.99,\"description\":\"We took our remarkable 360° convertible PC and enhanced it with premium features to give you ultimate flexibility and enviable looks.\",\"pro",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/deals/search#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/deals/search?dealOfTheDay=true"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"id\":1,\"dealType\":10,\"description\":\"Redesigned with you in mind, the HP Pavilion keeps getting better. Our best-selling notebook is now more powerful so you can watch more, play more, and store more, all in style.\",\"promotionHeader\":\"EXPLORE THE NEW DESIGN\",\"promotionSubHeader\":\"Supremely thin, ye",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/tempFiles/popularProducts.json#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/tempFiles/popularProducts.json"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"id\": 16, \"productName\": \"HP ELITEPAD 1000 G2 TABLET\", \"price\": 550, \"description\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit\", \"imageUrl\" : \"css/images/Popular-item3.jpg\", \"attributes\" : [ {\"attributeName\" : \"PRICE\", \"attributeValue\" : 400}, {\"attributeName\" : \"COLOR\", \"attributeVa",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/views/home-page.html#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/views/home-page.html"
+    },
+    "status": 200,
+    "responseSnippet": "<scroll-to-top></scroll-to-top> <section> <!-- five pictures --> <article id=\"our_products\"> <search mobile-search></search> <div class=\"container \"> <div class=\"rowSection\"> <div id=\"speakersImg\" aria-label=\"SpeakersCategory\" ng-click=\"redirect('/category/' + categories[3].categoryName + '/' + cate",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/user/views/register-page.html#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /css/images/FacebookLogo.png#0:cookie._gid)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/user/views/register-page.html"
+    },
+    "status": 200,
+    "responseSnippet": "<nav class=\"pages\"> <a translate=\"HOME\" href=\"#/\"></a> <a class=\"select\" translate=\"CREATE_ACCOUNT\"> </a> </nav> <section id=\"registerPage\"> <article> <h3 class=\"roboto-regular sticky fixedImportant fixed\" translate=\"CREATE_ACCOUNT\"></h3> <sec-form sec-is-valid-form=\"isValidForm(valid)\"> <div id=\"re",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/GetCountriesRequest#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetCountriesRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetCountriesRequest xmlns=\"com.advantage.online.store.accountservice\"></GetCountriesRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetCountriesResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:Country><ns2:id>34</ns2:id><ns2:name>Afganistan</ns2:name><ns2:isoName>af</ns2:isoName><ns2:phonePrefix>",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/AccountCreateRequest#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /css/images/Check.png#0:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/Check.png#0:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/Check.png#0:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /css/images/Check.png#0:cookie._gid)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountCreateRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>221B Baker Street</address><allowOffersPromotion>true</allowOffersPromotion><cityName>London</cityName><countryId>United Kingdom,uk</countryId><email>aospwbbe7oh2@example.co.uk</email><firstName>Clara</firstName><lastName>Hughes</lastName><loginName>aospwbbe7oh2</loginName><password>«redacted:password»</password><phoneNumber>2079460000</phoneNumber><stateProvince></stateProvince><zipcode>12345</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountCreateResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>false</ns2:success><ns2:userId>-1</ns2:userId><ns2:reason>User name already ",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/AccountLoginRequest#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountLoginRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email>aospwbbe7oh2@example.co.uk</email><loginPassword>«redacted:password»</loginPassword><loginUser>aospwbbe7oh2</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountLoginResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>true</ns2:success><ns2:userId>318035847</ns2:userId><ns2:reason>Login Success",
+    "attempts": 1
+   },
+   {
+    "step": "GET /order/api/v1/carts/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "header.authorization (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/order/api/v1/carts/318035847"
+    },
+    "status": 200,
+    "responseSnippet": "{\"userId\":318035847,\"productsInCart\":[],\"sessionId\":\"057EF6D9AC4896F02A2E4E9CBFF109A9\"}",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/categories/all_data#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/categories/all_data"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"categoryId\":1,\"categoryName\":\"LAPTOPS\",\"categoryImageId\":\"laptops\",\"promotedProduct\":{\"id\":3,\"staringPrice\":\"650\",\"promotionHeader\":\"EXPLORE THE NEW DESIGN\",\"promotionSubHeader\":\"Supremely thin, yet incredibly durable\",\"productName\":\"HP Pavilion 15z Touch Laptop\",\"price\":449.99,\"description\":\"Red",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/products/search#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/products/search?name=tablet"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"categoryId\":3,\"categoryName\":\"TABLETS\",\"categoryImageId\":\"tablets\",\"products\":[{\"productId\":16,\"categoryId\":3,\"productName\":\"HP ElitePad 1000 G2 Tablet\",\"price\":1009.0,\"imageUrl\":\"3100\"},{\"productId\":17,\"categoryId\":3,\"productName\":\"HP Elite x2 1011 G1 Tablet\",\"price\":1279.0,\"imageUrl\":\"3200\"},{\"",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/views/search-page.html#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/views/search-page.html"
+    },
+    "status": 200,
+    "responseSnippet": " <section> <article id=\"searchPage\" ng-switch=\"noProducts\"> <search mobile-search ></search> <div> <nav class=\"pages categoryDataFixedNav\" data-ng-class=\"{ fixedImportant : viewAll }\"> <a translate=\"HOME\" href=\"#/\" ></a> <a class=\"select \"> {{ 'Search_Result' | translate}}: \"{{ searchKey }}\" </a> </",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/categories/all_data#1",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /catalog/fetchImage#7:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /catalog/fetchImage#7:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /catalog/fetchImage#7:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /catalog/fetchImage#7:cookie._gid)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/categories/all_data"
+    },
+    "status": 200,
+    "responseSnippet": "[{\"categoryId\":1,\"categoryName\":\"LAPTOPS\",\"categoryImageId\":\"laptops\",\"promotedProduct\":{\"id\":3,\"staringPrice\":\"650\",\"promotionHeader\":\"EXPLORE THE NEW DESIGN\",\"promotionSubHeader\":\"Supremely thin, yet incredibly durable\",\"productName\":\"HP Pavilion 15z Touch Laptop\",\"price\":449.99,\"description\":\"Red",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/products/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/catalog/api/v1/products/18"
+    },
+    "status": 200,
+    "responseSnippet": "{\"productId\":18,\"categoryId\":3,\"productName\":\"HP Pro Tablet 608 G1\",\"price\":479.0,\"description\":\"Transform your business with this small stylish business tablet equipped with a brilliant, high definition display and the pervasive connectivity to mobilize nearly any business process. Choose from an e",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/categories/{}/products#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /app/views/product-page.html#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /catalog/fetchImage#6:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /catalog/fetchImage#6:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /catalog/fetchImage#6:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /catalog/fetchImage#6:cookie._gid)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/views/product-page.html"
+    },
+    "status": 200,
+    "responseSnippet": "<nav class=\"pages fixedImportant productImage\"> <a translate=\"HOME\" href=\"/#\"></a> <a href ng-click=\"redirect('/category/' + breadCrumbCategoryName + '/' + product.categoryId)\"> {{categoryName}} </a> <a class=\"select\">{{::product.productName | uppercase}}</a> </nav> <section> <article class=\"max-wid",
+    "attempts": 1
+   },
+   {
+    "step": "GET /catalog/api/v1/MostPopularComments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "path[4] (flagged)",
+     "path[5] (flagged)",
+     "path[6] (flagged)",
+     "path[7] (flagged)",
+     "path[8] (flagged)",
+     "query.quantity (flagged)",
+     "header.authorization (flagged)",
+     "header.content-type (flagged)",
+     "header.origin (flagged)",
+     "cookie._gat (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/order/api/v1/carts/318035847/product/18/color/C3C3C3?quantity=1",
+     "body": "sessionId=057EF6D9AC4896F02A2E4E9CBFF109A9"
+    },
+    "status": 201,
+    "responseSnippet": "{\"userId\":318035847,\"productsInCart\":[{\"productId\":18,\"productName\":\"HP Pro Tablet 608 G1\",\"price\":479.0,\"quantity\":1,\"imageUrl\":\"3300\",\"color\":{\"code\":\"C3C3C3\",\"name\":\"GRAY\",\"inStock\":10},\"exists\":true,\"hasWarranty\":false}]}",
+    "attempts": 1
+   },
+   {
+    "step": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /order/api/v1/carts/{}/product/{}/color/FCC23D#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /order/api/v1/carts/{}#1",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /css/images/review_Left_disabled.png#0:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/review_Left_disabled.png#0:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/review_Left_disabled.png#0:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /css/images/review_Left_disabled.png#0:cookie._gid)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/order/api/v1/carts/318035847"
+    },
+    "status": 200,
+    "responseSnippet": "{\"userId\":318035847,\"productsInCart\":[{\"productId\":18,\"productName\":\"HP Pro Tablet 608 G1\",\"price\":479.0,\"quantity\":1,\"imageUrl\":\"3300\",\"color\":{\"code\":\"C3C3C3\",\"name\":\"GRAY\",\"inStock\":10},\"exists\":true,\"hasWarranty\":false}],\"sessionId\":\"55B3F1EAB2EC2DF7134533A9CA2CF84A\"}",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/views/shoppingCart.html#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/views/shoppingCart.html"
+    },
+    "status": 200,
+    "responseSnippet": " <section> <article class=\"sp\"> <nav class=\"pages fixedImportant \" style=\"top:65px\"> <a translate=\"HOME\" href=\"#/\"></a> <a class=\"select \"> {{ 'SHOPPING_CART' | translate }}</a> </nav> <h3 class=\"roboto-regular center sticky fixedImportant\"> {{'SHOPPING_CART' | translate}} <span ng-show=\"cart.produc",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/GetAccountByIdRequest#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /css/images/SafePay.png#0:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/SafePay.png#0:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/SafePay.png#0:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /css/images/SafePay.png#0:cookie._gid)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountByIdRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>318035847</accountId><base64Token>Basic «redacted:credentials»</base64Token></GetAccountByIdRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAccountByIdResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:AccountResponse><ns2:id>318035847</ns2:id><ns2:lastName>Hughes</ns2:lastName><ns2:firstName>Clara</ns2",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/GetAccountByIdNewRequest#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountByIdNewRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountByIdNewRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>318035847</accountId><base64Token>Basic «redacted:credentials»</base64Token></GetAccountByIdNewRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAccountByIdNewResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:AccountResponse><ns2:id>318035847</ns2:id><ns2:lastName>Hughes</ns2:lastName><ns2:firstName>Clara</",
+    "attempts": 1
+   },
+   {
+    "step": "GET /order/api/v1/carts/{}#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/order/api/v1/carts/318035847"
+    },
+    "status": 200,
+    "responseSnippet": "{\"userId\":318035847,\"productsInCart\":[{\"productId\":18,\"productName\":\"HP Pro Tablet 608 G1\",\"price\":479.0,\"quantity\":1,\"imageUrl\":\"3300\",\"color\":{\"code\":\"C3C3C3\",\"name\":\"GRAY\",\"inStock\":10},\"exists\":true,\"hasWarranty\":false}],\"sessionId\":\"55B3F1EAB2EC2DF7134533A9CA2CF84A\"}",
+    "attempts": 1
+   },
+   {
+    "step": "POST /order/api/v1/shippingcost/#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.seaddress.country (flagged)",
+     "body$.secustomerName (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/order/api/v1/shippingcost/",
+     "body": "{\"seaddress\":{\"addressLine1\":\"221B Baker Street\",\"addressLine2\":\"\",\"city\":\"London\",\"country\":\"uk\",\"postalCode\":12345,\"state\":\"\"},\"secustomerName\":\"Clara Hughes\",\"secustomerPhone\":2079460000,\"senumberOfProducts\":1,\"setransactionType\":\"SHIPPING_COST\",\"sessionId\":\"057EF6D9AC4896F02A2E4E9CBFF109A9\"}"
+    },
+    "status": 200,
+    "responseSnippet": "{\"code\":\"Ok\",\"reason\":\"Ok\",\"amount\":\"0.00\",\"currency\":\"USD\",\"transactionDate\":\"25112026\",\"setransactionType\":\"SHIPPING_COST\"}",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/GetAccountPaymentPreferencesRequest#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/GetAccountPaymentPreferencesRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><GetAccountPaymentPreferencesRequest xmlns=\"com.advantage.online.store.accountservice\"><accountId>318035847</accountId><base64Token>Basic «redacted:credentials»</base64Token></GetAccountPaymentPreferencesRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:PaymentPreferences xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:preference><ns2:paymentMethod>20</ns2:paymentMethod><ns2:cardNumber>4886«redacted:cardNumber»</ns2:cardNumber><ns2:",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/order/views/orderPayment-page.html#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/order/views/orderPayment-page.html"
+    },
+    "status": 200,
+    "responseSnippet": "<!-- <section id=\"png\"> <img src=\"../../../dcss/images/mariaDesigns/order/1Identification.png\" /> </section> --> <nav class=\"pages fixed fixedImportant\"> <a translate=\"HOME\" href=\"#/\" ></a> <a translate=\"SHOPPING_CART\" href=\"#/shoppingCart\" ></a> <a class=\"select\" translate=\"ORDER_PAYMENT\"></a> </na",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/AddSafePayMethodRequest#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /accountservice/ws/AddMasterCreditMethodRequest#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /css/images/Shipex.png#0:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/Shipex.png#0:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/Shipex.png#0:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /css/images/Shipex.png#0:cookie._gid)",
+     "body (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AddMasterCreditMethodRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AddMasterCreditMethodRequest xmlns=\"com.advantage.online.store.accountservice\"><cardNumber>4886«redacted:cardNumber»</cardNumber><expirationDate>042029</expirationDate><cvvNumber>«redacted:cvv»</cvvNumber><customerName>Clara Hughes</customerName><accountId>318035847</accountId><base64Token>Basic «redacted:credentials»</base64Token></AddMasterCreditMethodRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AddMasterCreditMethodResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>true</ns2:success><ns2:id>0</ns2:id><ns2:reason>Successful</ns2:reas",
+    "attempts": 1
+   },
+   {
+    "step": "POST /order/api/v1/orders/users/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga (source not available: req:GET /css/images/Shipex.png#0:cookie._ga)",
+     "cookie._ga_56EMNRF2S2 (source not available: req:GET /css/images/Shipex.png#0:cookie._ga_56EMNRF2S2)",
+     "cookie._ga_TBPYED8WSW (source not available: req:GET /css/images/Shipex.png#0:cookie._ga_TBPYED8WSW)",
+     "cookie._gid (source not available: req:GET /css/images/Shipex.png#0:cookie._gid)",
+     "body$.orderPaymentInformation.Transaction_AccountNumber (flagged)",
+     "body$.orderPaymentInformation.Transaction_MasterCredit_CardNumber (flagged)",
+     "body$.orderPaymentInformation.Transaction_MasterCredit_ExpirationDate (flagged)",
+     "body$.orderShippingInformation.Shipping_Address_CountryCode (flagged)",
+     "body$.orderShippingInformation.Shipping_Cost (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/order/api/v1/orders/users/318035847",
+     "body": "{\"orderPaymentInformation\":{\"Transaction_AccountNumber\":\"112987298763\",\"Transaction_Currency\":\"USD\",\"Transaction_CustomerPhone\":2079460000,\"Transaction_MasterCredit_CVVNumber\":\"«redacted:cvv»\",\"Transaction_MasterCredit_CardNumber\":\"4886«redacted:cardNumber»\",\"Transaction_MasterCredit_CustomerName\":\"Clara Hughes\",\"Transaction_MasterCredit_ExpirationDate\":\"042029\",\"Transaction_PaymentMethod\":\"MasterCredit\",\"Transaction_ReferenceNumber\":0,\"Transaction_SafePay_Password\":\"\",\"Transaction_SafePay_UserName\":\"\",\"Transaction_TransactionDate\":\"25112026\",\"Transaction_Type\":\"PAYMENT\"},\"orderShippingInformation\":{\"Shipping_Address_Address\":\"221B Baker Street\",\"Shipping_Address_City\":\"London\",\"Shipping_Address_CountryCode\":98,\"Shipping_Address_CustomerName\":\"Clara Hughes\",\"Shipping_Address_CustomerPhone\":2079460000,\"Shipping_Address_PostalCode\":12345,\"Shipping_Address_State\":\"\",\"Shipping_Cost\":479,\"Shipping_NumberOfProducts\":1,\"Shipping_TrackingNumber\":0},\"purchasedProducts\":[{\"hexColor\":\"C3C3C3\",\"productId\":18,\"quantity\":1,\"hasWarranty\":false}]}"
+    },
+    "status": 200,
+    "responseSnippet": "{\"success\":true,\"code\":\"Ok\",\"reason\":\"order completed successfully\",\"orderNumber\":5892241596,\"paymentConfirmationNumber\":5892070084,\"trackingNumber\":1790591331,\"hasWarranty\":false}",
+    "attempts": 1
+   },
+   {
+    "step": "DELETE /order/api/v1/carts/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "DELETE",
+     "url": "https://advantageonlineshopping.com/order/api/v1/carts/318035847"
+    },
+    "status": 200,
+    "responseSnippet": "{\"userId\":318035847,\"productsInCart\":[]}",
+    "attempts": 1
+   },
+   {
+    "step": "GET /order/api/v1/orders/history/lines/users/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/order/api/v1/orders/history/lines/users/318035847"
+    },
+    "status": 200,
+    "responseSnippet": "{\"UserId\":318035847,\"OrderNumber\":5892241579,\"OrderTime\":1795626078888,\"TotalOrderPrice\":958.0,\"OrderLines\":[{\"UserId\":318035847,\"OrderNumber\":5892241579,\"orderTime\":1795622583781,\"OrderDate\":\"25/11/2026\",\"ProductID\":18,\"ProductImageUrl\":\"3300\",\"ProductName\":\"HP Pro Tablet 608 G1\",\"ProductColorCode\"",
+    "attempts": 1
+   },
+   {
+    "step": "GET /app/account/views/MyOrders-page.html#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "GET",
+     "url": "https://advantageonlineshopping.com/app/account/views/MyOrders-page.html"
+    },
+    "status": 200,
+    "responseSnippet": "<nav class=\"pages fixed fixedImportant\"> <a translate=\"HOME\" href=\"#/\"></a> <a class=\"select\" translate=\"MY_ORDERS\"></a> </nav> <section> <article> <h3 class=\"roboto-regular sticky fixed fixedImportant\" translate=\"MY_ORDERS\"></h3> <div class=\"img order-search-container\"> <orders-search data-ng-show=",
+    "attempts": 1
+   },
+   {
+    "step": "POST /accountservice/ws/AccountLogoutRequest#0",
+    "sent": true,
+    "fallbacks": [
+     "cookie._ga_56EMNRF2S2 (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "request": {
+     "method": "POST",
+     "url": "https://advantageonlineshopping.com/accountservice/ws/AccountLogoutRequest",
+     "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLogoutRequest xmlns=\"com.advantage.online.store.accountservice\"><loginUser>318035847</loginUser><base64Token>Basic «redacted:credentials»</base64Token></AccountLogoutRequest></soap:Body></soap:Envelope>"
+    },
+    "status": 200,
+    "responseSnippet": "<SOAP-ENV:Envelope xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:AccountLogoutResponse xmlns:ns2=\"com.advantage.online.store.accountservice\"><ns2:StatusMessage><ns2:success>true</ns2:success><ns2:userId>318035847</ns2:userId><ns2:reason>Logout Succe",
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "cartLineQuantity",
+    "note": "unsettled: matches only the test's own input or request (input.quantity) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "checkoutButton",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "historyOrderNumber",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "historyProduct",
+    "note": "unsettled: matches only the test's own input or request (input.productName) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "loggedInUser",
+    "note": "unsettled: matches only the test's own input or request (gen:pattern:{\"pre\":\"aospw\",\"suf\":\"\",\"cls\":\"lower\",\"min\":7,\"max\":7}) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "orderNumber",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "orderShipping",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "orderSubtotal",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "orderTotal",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "paidWith",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "productPrice",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "productTitle",
+    "note": "unsettled: matches only the test's own input or request (upper(input.productName)) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server"
+   },
+   {
+    "name": "shippingCost",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   },
+   {
+    "name": "trackingNumber",
+    "note": "unsettled: no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+   }
+  ]
+ }
+]

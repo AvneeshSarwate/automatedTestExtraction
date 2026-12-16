@@ -1,0 +1,52 @@
+[
+ {
+  "flowId": "dual authorisation > {row} {scenario}",
+  "rows": 14,
+  "heldOutRuns": 28,
+  "fields": {
+   "correct": 1770,
+   "wrong": 0,
+   "unpredicted": 30,
+   "missing": 10
+  },
+  "steps": {
+   "correct": 72,
+   "wrong": 0,
+   "unknown": 288,
+   "unmodeled": 0
+  },
+  "novelRuns": 16,
+  "outcomes": {
+   "correct": 48,
+   "wrong": 0,
+   "unpredicted": 18
+  },
+  "wrongCount": 0,
+  "wrong": []
+ },
+ {
+  "flowId": "make a payment > {row} {scenario}",
+  "rows": 14,
+  "heldOutRuns": 28,
+  "fields": {
+   "correct": 1532,
+   "wrong": 0,
+   "unpredicted": 54,
+   "missing": 16
+  },
+  "steps": {
+   "correct": 86,
+   "wrong": 0,
+   "unknown": 256,
+   "unmodeled": 0
+  },
+  "novelRuns": 10,
+  "outcomes": {
+   "correct": 36,
+   "wrong": 0,
+   "unpredicted": 24
+  },
+  "wrongCount": 0,
+  "wrong": []
+ }
+]

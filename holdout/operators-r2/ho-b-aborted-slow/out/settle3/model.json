@@ -1,0 +1,7523 @@
+{
+ "schema": "t2a.model/1",
+ "createdFrom": [
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r01-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r01-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r02-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r02-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r03-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r03-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r04-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r04-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r05-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r05-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r06-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r06-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r07-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r07-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r08-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r08-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r09-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r09-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r10-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r10-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r11-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r11-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r12-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r12-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r13-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r13-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r14-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r14-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r15-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r15-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r16-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r16-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r17-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r17-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r18-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r18-chromium-repeat1",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r19-chromium",
+  "../../apps/ho-b/test-results/quote-and-book-quote-and-book-shipment-r19-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r01-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r01-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r02-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r02-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r03-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r03-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r04-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r04-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r05-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r05-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r06-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r06-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r07-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r07-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r08-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r08-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r09-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r09-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r10-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r10-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r11-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r11-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r12-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r12-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r13-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r13-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r14-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r14-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r15-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r15-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r16-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r16-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r17-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r17-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r18-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r18-chromium-repeat1",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r19-chromium",
+  "../../apps/ho-b/test-results/shipment-documents-track-shipment-and-upload-document-r19-chromium-repeat1"
+ ],
+ "heuristicsVersion": "9+23",
+ "flows": [
+  {
+   "flowId": "quote and book shipment {row}",
+   "runs": [
+    "quote-and-book-quote-and-book-shipment-r01-chromium",
+    "quote-and-book-quote-and-book-shipment-r01-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r02-chromium",
+    "quote-and-book-quote-and-book-shipment-r02-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r03-chromium",
+    "quote-and-book-quote-and-book-shipment-r03-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r04-chromium",
+    "quote-and-book-quote-and-book-shipment-r04-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r05-chromium",
+    "quote-and-book-quote-and-book-shipment-r05-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r06-chromium",
+    "quote-and-book-quote-and-book-shipment-r06-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r07-chromium",
+    "quote-and-book-quote-and-book-shipment-r07-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r08-chromium",
+    "quote-and-book-quote-and-book-shipment-r08-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r09-chromium",
+    "quote-and-book-quote-and-book-shipment-r09-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r10-chromium",
+    "quote-and-book-quote-and-book-shipment-r10-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r11-chromium",
+    "quote-and-book-quote-and-book-shipment-r11-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r12-chromium",
+    "quote-and-book-quote-and-book-shipment-r12-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r13-chromium",
+    "quote-and-book-quote-and-book-shipment-r13-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r14-chromium",
+    "quote-and-book-quote-and-book-shipment-r14-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r15-chromium",
+    "quote-and-book-quote-and-book-shipment-r15-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r16-chromium",
+    "quote-and-book-quote-and-book-shipment-r16-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r17-chromium",
+    "quote-and-book-quote-and-book-shipment-r17-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r18-chromium",
+    "quote-and-book-quote-and-book-shipment-r18-chromium-repeat1",
+    "quote-and-book-quote-and-book-shipment-r19-chromium",
+    "quote-and-book-quote-and-book-shipment-r19-chromium-repeat1"
+   ],
+   "rows": [
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17",
+    "r18",
+    "r19"
+   ],
+   "steps": [
+    {
+     "id": "GET /portal/quotes/new#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/quotes/new",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "quotes"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "quotes"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "new"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "new"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      302
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /login#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/login",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "login"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "login"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.next",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "/portal/quotes/new"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "/portal/quotes/new"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "POST /login#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/login",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "form",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "login"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "login"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "application/x-www-form-urlencoded"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/x-www-form-urlencoded"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_pre",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "f058280dd2b1a7fede290b8fdaa8ab82",
+        "fc88911a9dd170220ce1d08cf2fc0005",
+        "1271a948afee8624e9fe19e9ae13360d",
+        "07a757c18537d9a99c2f947c3771a762"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_pre"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "form._csrf",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "eca81eb0ba01b2065790ef66b03a398d3b52422ec74211493658460ef43e0e1e",
+        "c2bc1324a9f276d39a106c66348b86b60038533764fa9b57d0fb2d65b873c495",
+        "3e172be3b03a50f2ab20b2f5b40f4f4cd8c16e2acae2dd991c4fdef8b2b596b9",
+        "7944c2ca0cc0f27ceaa207c95e556fc14a3a09b47a95fb606075a77a513087a9"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /login#0",
+          "loc": "html.input._csrf"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "form.next",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "/portal/quotes/new"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "/portal/quotes/new"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 7
+       }
+      },
+      {
+       "field": "form.password",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 3,
+       "samples": [
+        "Harbor#2026",
+        "Nw!freight9",
+        "Br0ker$Lee"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "password"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "note": "secret",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.username",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 3,
+       "samples": [
+        "acme.ops",
+        "northwind.ship",
+        "broker.lee"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "username"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      302
+     ],
+     "bodyTemplate": [
+      [
+       "_csrf",
+       "form._csrf"
+      ],
+      [
+       "next",
+       "form.next"
+      ],
+      [
+       "username",
+       "form.username"
+      ],
+      [
+       "password",
+       "form.password"
+      ]
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /select-account#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/select-account",
+     "presentIn": 10,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "select-account"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "select-account"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "query.next",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "/portal/quotes/new"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "/portal/quotes/new"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 9
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 10,
+       "samples": [
+        "841c0acac0b00bff2c330ed1237b07c17560920f45a076c4",
+        "8c9d8554dbc9272f155c819c1f6aac9de7117a2f9731614a",
+        "1da13b9f4f1cc2fdb8ab6220f7f71a1c275e222926f75b9d",
+        "35cf59a84ba3ca893c2e0e225fdf6cc18c82d1d02776ed59"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "POST /login#0",
+         "loc": "location.path[0]"
+        }
+       },
+       "value": "select-account",
+       "domain": [
+        "portal",
+        "select-account"
+       ]
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "POST /session/account#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/session/account",
+     "presentIn": 10,
+     "of": 38,
+     "bodyKind": "form",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "session"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "session"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "account"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "account"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 5
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "application/x-www-form-urlencoded"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/x-www-form-urlencoded"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 10,
+       "samples": [
+        "841c0acac0b00bff2c330ed1237b07c17560920f45a076c4",
+        "8c9d8554dbc9272f155c819c1f6aac9de7117a2f9731614a",
+        "1da13b9f4f1cc2fdb8ab6220f7f71a1c275e222926f75b9d",
+        "35cf59a84ba3ca893c2e0e225fdf6cc18c82d1d02776ed59"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "form._csrf",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 10,
+       "samples": [
+        "jLUtEdDU7aHaSxQ7t0RFwdKXZFUcs_pq",
+        "eS6QLLKTLcljNv6IEWTtrxtAl6pP9aae",
+        "uUya010yq3pp9tfkNpIpSgMKpEJbPawx",
+        "3YNUFC5SPQoDMJocCwvJYDNr2Q0u8L2o"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /select-account#0",
+          "loc": "html.input._csrf"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "form.accountId",
+       "status": "flagged",
+       "runs": 10,
+       "distinct": 2,
+       "samples": [
+        "acct_6431b04a42f5",
+        "acct_2485e00892a2"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "form.next",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "/portal/quotes/new"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "/portal/quotes/new"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 13
+       }
+      }
+     ],
+     "responseStatus": [
+      303
+     ],
+     "bodyTemplate": [
+      [
+       "_csrf",
+       "form._csrf"
+      ],
+      [
+       "next",
+       "form.next"
+      ],
+      [
+       "accountId",
+       "form.accountId"
+      ]
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /select-account#0",
+         "loc": "status"
+        }
+       },
+       "value": "200",
+       "domain": [
+        "200",
+        "∅"
+       ],
+       "missingAs": "∅"
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "GET /portal/quotes/new#1",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/quotes/new",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 8
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "quotes"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "quotes"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 7
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "new"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "new"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /bff/v2/locations#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/locations",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "locations"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "locations"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "query.kind",
+       "status": "flagged",
+       "runs": 38,
+       "distinct": 2,
+       "samples": [
+        "sea",
+        "air"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "query.limit",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "8"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "8"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "query.q",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 11,
+       "samples": [
+        "Rotter",
+        "Hamb",
+        "frankf",
+        "Singa"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "originQuery"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "aab25670-2718-443f-8bc7-ad0c74ecd829",
+        "b9eeff4a-9da1-4c46-8524-8248cd0a5d60",
+        "0f86e816-76ec-4a97-84b6-9bc65062c62e",
+        "ae8c038b-c2b1-4156-beee-ef9b7c828ddd"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "uuid"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.randomUUID (tap-verified)",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "fb83092a3071f68b",
+        "824dfd488defaf9e",
+        "93cf0ae65a0047a9",
+        "2859d59c300b6abf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 3
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /bff/v2/locations#1",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/locations",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "locations"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "locations"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.kind",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 2,
+       "samples": [
+        "sea",
+        "air"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "GET /bff/v2/locations#0",
+          "field": "query.kind"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "operator decision",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.limit",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "8"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "8"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.q",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 12,
+       "samples": [
+        "Shang",
+        "new y",
+        "chicago",
+        "los"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "destQuery"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "aab25670-2718-443f-8bc7-ad0c74ecd829",
+        "b9eeff4a-9da1-4c46-8524-8248cd0a5d60",
+        "0f86e816-76ec-4a97-84b6-9bc65062c62e",
+        "ae8c038b-c2b1-4156-beee-ef9b7c828ddd"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "GET /bff/v2/locations#0",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "47b17e74384fcd89",
+        "9f9f12ce63b5f9c3",
+        "37aafd8162545d9d",
+        "363a57d6405aaae5"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 4
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "POST /bff/v2/quote-requests#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/quote-requests",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "json",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "quote-requests"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "quote-requests"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "application/json"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/json"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.idempotency-key",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "f02bf7f7-65d4-4cab-9f4e-60305bafeb96",
+        "9d196b9f-83bb-4f70-8e11-7b30a04ac3c9",
+        "60d45adf-6d2b-44c0-8af1-fe986682c293",
+        "61ce823a-f8b3-4601-95b6-32790b4f4435"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "uuid"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.randomUUID (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.x-csrf-token",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "iuwszGjK47bh4G_fMlJN_FW7dKubXuL9",
+        "HMObTTmpMGGJsA3-WCRml2Chl4JfH1aL",
+        "Excm_xUORDbMoOu9SfJqB-TZtRrDtPaI",
+        "7kyPYWj1FZnRmq6P4kaFmYRWw-IYbkKt"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/quotes/new#1",
+          "loc": "html.input._csrf"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "aab25670-2718-443f-8bc7-ad0c74ecd829",
+        "b9eeff4a-9da1-4c46-8524-8248cd0a5d60",
+        "0f86e816-76ec-4a97-84b6-9bc65062c62e",
+        "ae8c038b-c2b1-4156-beee-ef9b7c828ddd"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "GET /bff/v2/locations#1",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "7d7d98eded23b5fc",
+        "e0dca6bad23f9883",
+        "6505ba9c20d24e13",
+        "4da730d0845cc941"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 5
+       }
+      },
+      {
+       "field": "body$.cargo.chargeableWeightKg",
+       "status": "flagged",
+       "runs": 10,
+       "distinct": 5,
+       "samples": [
+        "518",
+        "234",
+        "260",
+        "100.5"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "body$.cargo.grossWeightKg",
+       "status": "settled",
+       "runs": 24,
+       "distinct": 12,
+       "samples": [
+        "1850",
+        "420",
+        "120",
+        "3200"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "weightKg"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "note": "optional: present in 24/38 runs",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.cargo.revenueTons",
+       "status": "flagged",
+       "runs": 14,
+       "distinct": 6,
+       "samples": [
+        "6.2",
+        "9.5",
+        "2.4",
+        "4"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "body$.cargo.volumeCbm",
+       "status": "settled",
+       "runs": 24,
+       "distinct": 12,
+       "samples": [
+        "6.2",
+        "3.1",
+        "1.4",
+        "9.5"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "volumeCbm"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "note": "optional: present in 24/38 runs",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.cargoReadyDate",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "2026-11-26"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "dateRule",
+         "args": [
+          {
+           "op": "clock",
+           "format": "ymd"
+          }
+         ],
+         "params": {
+          "rule": "+2d"
+         }
+        },
+        "heuristic": "learned.explain.relative-date",
+        "class": "clock",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.dangerousGoods",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 1,
+       "samples": [
+        "null"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "nullIfEmpty",
+         "args": [
+          {
+           "op": "input",
+           "name": "unNumber"
+          }
+         ]
+        },
+        "heuristic": "learned.explain.value-coercion",
+        "class": "input",
+        "note": "optional: null when empty optional: present in 26/38 runs",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.dangerousGoods.unNumber",
+       "status": "flagged",
+       "runs": 12,
+       "distinct": 3,
+       "samples": [
+        "UN1263",
+        "UN3481",
+        "UN1993"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "body$.destinationLocationId",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 12,
+       "samples": [
+        "loc_102cea752d",
+        "loc_a49a6af71f",
+        "loc_65a990822a",
+        "loc_37a1d8606b"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /bff/v2/locations#1",
+          "loc": "body$.items[0].id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.equipment[0].quantity",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 4,
+       "samples": [
+        "2",
+        "1",
+        "3",
+        "4"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "containerCount"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "note": "optional: present in 14/38 runs",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.equipment[0].type",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 4,
+       "samples": [
+        "40HC",
+        "20GP",
+        "40RF",
+        "40GP"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "containerType"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "note": "optional: present in 14/38 runs",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.incoterm",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 6,
+       "samples": [
+        "FOB",
+        "EXW",
+        "DAP",
+        "CIF"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "incoterm"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.mode",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 3,
+       "samples": [
+        "FCL",
+        "LCL",
+        "AIR"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "mode"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.originLocationId",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 12,
+       "samples": [
+        "loc_6e21d81262",
+        "loc_6f280cff5b",
+        "loc_f18d9f7f84",
+        "loc_41350242b7"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /bff/v2/locations#0",
+          "loc": "body$.items[0].id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      202
+     ],
+     "bodyTemplate": {
+      "mode": {
+       "$t2a": "body$.mode",
+       "type": "string"
+      },
+      "originLocationId": {
+       "$t2a": "body$.originLocationId",
+       "type": "string"
+      },
+      "destinationLocationId": {
+       "$t2a": "body$.destinationLocationId",
+       "type": "string"
+      },
+      "incoterm": {
+       "$t2a": "body$.incoterm",
+       "type": "string"
+      },
+      "cargoReadyDate": {
+       "$t2a": "body$.cargoReadyDate",
+       "type": "string"
+      },
+      "equipment": [
+       {
+        "type": {
+         "$t2a": "body$.equipment[0].type",
+         "type": "string"
+        },
+        "quantity": {
+         "$t2a": "body$.equipment[0].quantity",
+         "type": "number"
+        }
+       }
+      ],
+      "dangerousGoods": {
+       "$t2a": "body$.dangerousGoods",
+       "type": "null"
+      }
+     },
+     "variants": [
+      {
+       "shape": "body$.cargoReadyDate,body$.dangerousGoods,body$.destinationLocationId,body$.equipment[0].quantity,body$.equipment[0].type,body$.incoterm,body$.mode,body$.originLocationId",
+       "bodyTemplate": {
+        "mode": {
+         "$t2a": "body$.mode",
+         "type": "string"
+        },
+        "originLocationId": {
+         "$t2a": "body$.originLocationId",
+         "type": "string"
+        },
+        "destinationLocationId": {
+         "$t2a": "body$.destinationLocationId",
+         "type": "string"
+        },
+        "incoterm": {
+         "$t2a": "body$.incoterm",
+         "type": "string"
+        },
+        "cargoReadyDate": {
+         "$t2a": "body$.cargoReadyDate",
+         "type": "string"
+        },
+        "equipment": [
+         {
+          "type": {
+           "$t2a": "body$.equipment[0].type",
+           "type": "string"
+          },
+          "quantity": {
+           "$t2a": "body$.equipment[0].quantity",
+           "type": "number"
+          }
+         }
+        ],
+        "dangerousGoods": {
+         "$t2a": "body$.dangerousGoods",
+         "type": "null"
+        }
+       },
+       "runs": 10,
+       "when": {
+        "status": "flagged",
+        "reason": "no single feature explains when body shape happens"
+       }
+      },
+      {
+       "shape": "body$.cargo.grossWeightKg,body$.cargo.revenueTons,body$.cargo.volumeCbm,body$.cargoReadyDate,body$.dangerousGoods.unNumber,body$.destinationLocationId,body$.incoterm,body$.mode,body$.originLocationId",
+       "bodyTemplate": {
+        "mode": {
+         "$t2a": "body$.mode",
+         "type": "string"
+        },
+        "originLocationId": {
+         "$t2a": "body$.originLocationId",
+         "type": "string"
+        },
+        "destinationLocationId": {
+         "$t2a": "body$.destinationLocationId",
+         "type": "string"
+        },
+        "incoterm": {
+         "$t2a": "body$.incoterm",
+         "type": "string"
+        },
+        "cargoReadyDate": {
+         "$t2a": "body$.cargoReadyDate",
+         "type": "string"
+        },
+        "cargo": {
+         "grossWeightKg": {
+          "$t2a": "body$.cargo.grossWeightKg",
+          "type": "number"
+         },
+         "volumeCbm": {
+          "$t2a": "body$.cargo.volumeCbm",
+          "type": "number"
+         },
+         "revenueTons": {
+          "$t2a": "body$.cargo.revenueTons",
+          "type": "number"
+         }
+        },
+        "dangerousGoods": {
+         "unNumber": {
+          "$t2a": "body$.dangerousGoods.unNumber",
+          "type": "string"
+         }
+        }
+       },
+       "runs": 4,
+       "when": {
+        "status": "settled",
+        "predicate": {
+         "op": "in",
+         "left": {
+          "op": "input",
+          "name": "cargoValue"
+         },
+         "values": [
+          "3,000",
+          "42,000"
+         ],
+         "domain": [
+          "",
+          "12,750.50",
+          "18500",
+          "250,000",
+          "3,000",
+          "42,000",
+          "7,300.25",
+          "9500"
+         ]
+        }
+       }
+      },
+      {
+       "shape": "body$.cargo.chargeableWeightKg,body$.cargo.grossWeightKg,body$.cargo.volumeCbm,body$.cargoReadyDate,body$.dangerousGoods,body$.destinationLocationId,body$.incoterm,body$.mode,body$.originLocationId",
+       "bodyTemplate": {
+        "mode": {
+         "$t2a": "body$.mode",
+         "type": "string"
+        },
+        "originLocationId": {
+         "$t2a": "body$.originLocationId",
+         "type": "string"
+        },
+        "destinationLocationId": {
+         "$t2a": "body$.destinationLocationId",
+         "type": "string"
+        },
+        "incoterm": {
+         "$t2a": "body$.incoterm",
+         "type": "string"
+        },
+        "cargoReadyDate": {
+         "$t2a": "body$.cargoReadyDate",
+         "type": "string"
+        },
+        "cargo": {
+         "grossWeightKg": {
+          "$t2a": "body$.cargo.grossWeightKg",
+          "type": "number"
+         },
+         "volumeCbm": {
+          "$t2a": "body$.cargo.volumeCbm",
+          "type": "number"
+         },
+         "chargeableWeightKg": {
+          "$t2a": "body$.cargo.chargeableWeightKg",
+          "type": "number"
+         }
+        },
+        "dangerousGoods": {
+         "$t2a": "body$.dangerousGoods",
+         "type": "null"
+        }
+       },
+       "runs": 6,
+       "when": {
+        "status": "flagged",
+        "reason": "no single feature explains when body shape happens"
+       }
+      },
+      {
+       "shape": "body$.cargo.chargeableWeightKg,body$.cargo.grossWeightKg,body$.cargo.volumeCbm,body$.cargoReadyDate,body$.dangerousGoods.unNumber,body$.destinationLocationId,body$.incoterm,body$.mode,body$.originLocationId",
+       "bodyTemplate": {
+        "mode": {
+         "$t2a": "body$.mode",
+         "type": "string"
+        },
+        "originLocationId": {
+         "$t2a": "body$.originLocationId",
+         "type": "string"
+        },
+        "destinationLocationId": {
+         "$t2a": "body$.destinationLocationId",
+         "type": "string"
+        },
+        "incoterm": {
+         "$t2a": "body$.incoterm",
+         "type": "string"
+        },
+        "cargoReadyDate": {
+         "$t2a": "body$.cargoReadyDate",
+         "type": "string"
+        },
+        "cargo": {
+         "grossWeightKg": {
+          "$t2a": "body$.cargo.grossWeightKg",
+          "type": "number"
+         },
+         "volumeCbm": {
+          "$t2a": "body$.cargo.volumeCbm",
+          "type": "number"
+         },
+         "chargeableWeightKg": {
+          "$t2a": "body$.cargo.chargeableWeightKg",
+          "type": "number"
+         }
+        },
+        "dangerousGoods": {
+         "unNumber": {
+          "$t2a": "body$.dangerousGoods.unNumber",
+          "type": "string"
+         }
+        }
+       },
+       "runs": 4,
+       "when": {
+        "status": "settled",
+        "predicate": {
+         "op": "eq",
+         "left": {
+          "op": "input",
+          "name": "expectBooking"
+         },
+         "value": "ON_HOLD",
+         "domain": [
+          "CARD_INVALID",
+          "CONFIRMED",
+          "DECLINED",
+          "ON_HOLD",
+          "PENDING_CREDIT_REVIEW"
+         ]
+        }
+       }
+      },
+      {
+       "shape": "body$.cargo.grossWeightKg,body$.cargo.revenueTons,body$.cargo.volumeCbm,body$.cargoReadyDate,body$.dangerousGoods,body$.destinationLocationId,body$.incoterm,body$.mode,body$.originLocationId",
+       "bodyTemplate": {
+        "mode": {
+         "$t2a": "body$.mode",
+         "type": "string"
+        },
+        "originLocationId": {
+         "$t2a": "body$.originLocationId",
+         "type": "string"
+        },
+        "destinationLocationId": {
+         "$t2a": "body$.destinationLocationId",
+         "type": "string"
+        },
+        "incoterm": {
+         "$t2a": "body$.incoterm",
+         "type": "string"
+        },
+        "cargoReadyDate": {
+         "$t2a": "body$.cargoReadyDate",
+         "type": "string"
+        },
+        "cargo": {
+         "grossWeightKg": {
+          "$t2a": "body$.cargo.grossWeightKg",
+          "type": "number"
+         },
+         "volumeCbm": {
+          "$t2a": "body$.cargo.volumeCbm",
+          "type": "number"
+         },
+         "revenueTons": {
+          "$t2a": "body$.cargo.revenueTons",
+          "type": "number"
+         }
+        },
+        "dangerousGoods": {
+         "$t2a": "body$.dangerousGoods",
+         "type": "null"
+        }
+       },
+       "runs": 10,
+       "when": {
+        "status": "flagged",
+        "reason": "no single feature explains when body shape happens"
+       }
+      },
+      {
+       "shape": "body$.cargoReadyDate,body$.dangerousGoods.unNumber,body$.destinationLocationId,body$.equipment[0].quantity,body$.equipment[0].type,body$.incoterm,body$.mode,body$.originLocationId",
+       "bodyTemplate": {
+        "mode": {
+         "$t2a": "body$.mode",
+         "type": "string"
+        },
+        "originLocationId": {
+         "$t2a": "body$.originLocationId",
+         "type": "string"
+        },
+        "destinationLocationId": {
+         "$t2a": "body$.destinationLocationId",
+         "type": "string"
+        },
+        "incoterm": {
+         "$t2a": "body$.incoterm",
+         "type": "string"
+        },
+        "cargoReadyDate": {
+         "$t2a": "body$.cargoReadyDate",
+         "type": "string"
+        },
+        "equipment": [
+         {
+          "type": {
+           "$t2a": "body$.equipment[0].type",
+           "type": "string"
+          },
+          "quantity": {
+           "$t2a": "body$.equipment[0].quantity",
+           "type": "number"
+          }
+         }
+        ],
+        "dangerousGoods": {
+         "unNumber": {
+          "$t2a": "body$.dangerousGoods.unNumber",
+          "type": "string"
+         }
+        }
+       },
+       "runs": 4,
+       "when": {
+        "status": "flagged",
+        "reason": "no single feature explains when body shape happens"
+       }
+      }
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /bff/v2/quote-requests/{}#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/quote-requests/{}",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 4
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 4
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "quote-requests"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "quote-requests"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 4
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "qr_a7e500ef4d75e399",
+        "qr_36c405f48e4aeade",
+        "qr_900eabf3378ae332",
+        "qr_2250abacaa55dd17"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/quote-requests#0",
+          "loc": "body$.quoteRequestId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "aab25670-2718-443f-8bc7-ad0c74ecd829",
+        "b9eeff4a-9da1-4c46-8524-8248cd0a5d60",
+        "0f86e816-76ec-4a97-84b6-9bc65062c62e",
+        "ae8c038b-c2b1-4156-beee-ef9b7c828ddd"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "POST /bff/v2/quote-requests#0",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 4
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "58c76ba3e43a1af3",
+        "178a12f70bcfda69",
+        "3e8c5e79c0fcd0f2",
+        "96c7dbdbff5811d8"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 6
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     },
+     "poll": {
+      "minCount": 2,
+      "maxCount": 3,
+      "until": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /bff/v2/quote-requests/{}#0",
+         "loc": "body$.status"
+        }
+       },
+       "value": "PRICED"
+      },
+      "heuristic": "core.poll.until"
+     }
+    },
+    {
+     "id": "POST /bff/v2/offers/{}/hold#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/offers/{}/hold",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "json",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 5
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 5
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "offers"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "offers"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "ofr_0d534e3a3304fbb4",
+        "ofr_a69a94dbf0b02d3f",
+        "ofr_2dab3b46d28f10a3",
+        "ofr_89c0a3bee03a60b7"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "pickJson",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "GET /bff/v2/quote-requests/{}#0",
+            "loc": "json"
+           }
+          },
+          {
+           "op": "input",
+           "name": "service"
+          }
+         ],
+         "params": {
+          "arr": "$.offers",
+          "key": "$.service",
+          "field": "$.offerId"
+         }
+        },
+        "heuristic": "learned.explain.keyed-lookup",
+        "class": "correlated",
+        "note": "record looked up by key",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[4]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "hold"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "hold"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "application/json"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/json"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "header.x-csrf-token",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "iuwszGjK47bh4G_fMlJN_FW7dKubXuL9",
+        "HMObTTmpMGGJsA3-WCRml2Chl4JfH1aL",
+        "Excm_xUORDbMoOu9SfJqB-TZtRrDtPaI",
+        "7kyPYWj1FZnRmq6P4kaFmYRWw-IYbkKt"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "POST /bff/v2/quote-requests#0",
+          "field": "header.x-csrf-token"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "aab25670-2718-443f-8bc7-ad0c74ecd829",
+        "b9eeff4a-9da1-4c46-8524-8248cd0a5d60",
+        "0f86e816-76ec-4a97-84b6-9bc65062c62e",
+        "ae8c038b-c2b1-4156-beee-ef9b7c828ddd"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "GET /bff/v2/quote-requests/{}#0",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 5
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "1fd5a88c7d49bfb2",
+        "1eb07a07756a03ef",
+        "b153e66b0fd6edee",
+        "90832fc330b1cd21"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 7
+       }
+      },
+      {
+       "field": "body$.quoteRequestId",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "qr_a7e500ef4d75e399",
+        "qr_36c405f48e4aeade",
+        "qr_900eabf3378ae332",
+        "qr_2250abacaa55dd17"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /bff/v2/quote-requests/{}#0",
+          "loc": "body$.quoteRequestId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 5
+       }
+      }
+     ],
+     "responseStatus": [
+      201
+     ],
+     "bodyTemplate": {
+      "quoteRequestId": {
+       "$t2a": "body$.quoteRequestId",
+       "type": "string"
+      }
+     },
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /portal/bookings/new#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/bookings/new",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 13
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "bookings"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bookings"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "new"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "new"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "query.hold",
+       "status": "flagged",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "hld_d799bf808773d92f",
+        "hld_6e1beb3d56e3461d",
+        "hld_ab027778f796103d",
+        "hld_4d534c8e8cd5efd1"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 8
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /bff/v2/insurance/quote#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/insurance/quote",
+     "presentIn": 14,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 1,
+       "samples": [
+        "insurance"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "insurance"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 1,
+       "samples": [
+        "quote"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "quote"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "query.holdId",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 14,
+       "samples": [
+        "hld_ab027778f796103d",
+        "hld_4d534c8e8cd5efd1",
+        "hld_81f765cd1c8df382",
+        "hld_638148148689cbba"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/bookings/new#0",
+          "loc": "html.input.holdId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "query.insuredValue",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 7,
+       "samples": [
+        "42000",
+        "18500",
+        "12750.50",
+        "9500"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "numfmt",
+         "args": [
+          {
+           "op": "input",
+           "name": "cargoValue"
+          }
+         ],
+         "params": {
+          "dec": 2,
+          "group": "",
+          "point": "."
+         }
+        },
+        "heuristic": "learned.explain.number-format",
+        "class": "transformed",
+        "note": "number re-formatted",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 14,
+       "samples": [
+        "0f86e816-76ec-4a97-84b6-9bc65062c62e",
+        "ae8c038b-c2b1-4156-beee-ef9b7c828ddd",
+        "6ec2d828-f599-427a-9c0e-41a8f2b48c1d",
+        "212a5c88-1c92-41d7-acbe-cedab9313a98"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "POST /bff/v2/offers/{}/hold#0",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 14,
+       "samples": [
+        "a6d1c5892af51031",
+        "0050f83540779790",
+        "e07e177cce826337",
+        "23386d642ce30c7f"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 14,
+       "samples": [
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1",
+        "a18d469f1cb66699dfa4fc22bc181f78f560a4774652606a",
+        "4e9ee5f6a3efe2edb56fee78dd481487512830a6be2f6ada"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 10
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "input",
+        "name": "insurance"
+       },
+       "value": "yes",
+       "domain": [
+        "no",
+        "yes"
+       ]
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "POST /portal/bookings#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/bookings",
+     "presentIn": 34,
+     "of": 38,
+     "bodyKind": "form",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 19
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "bookings"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bookings"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "application/x-www-form-urlencoded"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/x-www-form-urlencoded"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 10
+       }
+      },
+      {
+       "field": "form._csrf",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "iuwszGjK47bh4G_fMlJN_FW7dKubXuL9",
+        "HMObTTmpMGGJsA3-WCRml2Chl4JfH1aL",
+        "Excm_xUORDbMoOu9SfJqB-TZtRrDtPaI",
+        "7kyPYWj1FZnRmq6P4kaFmYRWw-IYbkKt"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/bookings/new#0",
+          "loc": "html.input._csrf"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 8
+       }
+      },
+      {
+       "field": "form.acceptTerms",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "on"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "on"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.cardLast4",
+       "status": "flagged",
+       "runs": 16,
+       "distinct": 3,
+       "samples": [
+        "1111",
+        "4444",
+        "0002"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "form.cargoValue",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 8,
+       "samples": [
+        "",
+        "42,000",
+        "18500",
+        "12,750.50"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "cargoValue"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.clientTz",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "America/New_York"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "America/New_York"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.consigneeName",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 17,
+       "samples": [
+        "Shanghai Hengli Trading Co.",
+        "Brooklyn Paint Supply LLC",
+        "Midwest Robotics Inc.",
+        "Pacific Home Goods"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "consigneeName"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.goodsDescription",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 15,
+       "samples": [
+        "Industrial valves",
+        "Paint, flammable",
+        "Servo motors",
+        "Rattan furniture"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "goodsDescription"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.holdId",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "hld_d799bf808773d92f",
+        "hld_6e1beb3d56e3461d",
+        "hld_ab027778f796103d",
+        "hld_4d534c8e8cd5efd1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/bookings/new#0",
+          "loc": "html.input.holdId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "form.insurance",
+       "status": "settled",
+       "runs": 14,
+       "distinct": 1,
+       "samples": [
+        "on"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "on"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "note": "optional: present in 14/34 runs",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.insuranceQuoteId",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 15,
+       "samples": [
+        "",
+        "insq_c033dee363dd3412",
+        "insq_753661fa5165156f",
+        "insq_260cd2c04d30db3a"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "first",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "GET /bff/v2/insurance/quote#0",
+            "loc": "body$.insuranceQuoteId"
+           }
+          },
+          {
+           "op": "input",
+           "name": "cargoValue"
+          }
+         ]
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "source depends on the path taken",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.paymentToken",
+       "status": "flagged",
+       "runs": 16,
+       "distinct": 16,
+       "samples": [
+        "tok_999c37819cafb03d779b9047",
+        "tok_a526852a71274318bb8104a8",
+        "tok_4c0913aac5013047006af758",
+        "tok_8b5005a0013959e21fc96d36"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "form.poNumber",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 17,
+       "samples": [
+        "PO-88123",
+        "PO-88140",
+        "PO-88152/A",
+        "NW-5521"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "poNumber"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.submissionId",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "sub_e51bb5b50f6aa83428a6",
+        "sub_4921f072a13cc81b2a3b",
+        "sub_47f8c812cddfb73482f9",
+        "sub_187bdd30802df562d8f8"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/bookings/new#0",
+          "loc": "html.input.submissionId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 1
+       }
+      }
+     ],
+     "responseStatus": [
+      303,
+      402
+     ],
+     "bodyTemplate": [
+      [
+       "_csrf",
+       "form._csrf"
+      ],
+      [
+       "submissionId",
+       "form.submissionId"
+      ],
+      [
+       "holdId",
+       "form.holdId"
+      ],
+      [
+       "poNumber",
+       "form.poNumber"
+      ],
+      [
+       "consigneeName",
+       "form.consigneeName"
+      ],
+      [
+       "goodsDescription",
+       "form.goodsDescription"
+      ],
+      [
+       "cargoValue",
+       "form.cargoValue"
+      ],
+      [
+       "insuranceQuoteId",
+       "form.insuranceQuoteId"
+      ],
+      [
+       "clientTz",
+       "form.clientTz"
+      ],
+      [
+       "acceptTerms",
+       "form.acceptTerms"
+      ]
+     ],
+     "variants": [
+      {
+       "shape": "form._csrf,form.acceptTerms,form.cargoValue,form.clientTz,form.consigneeName,form.goodsDescription,form.holdId,form.insuranceQuoteId,form.poNumber,form.submissionId",
+       "bodyTemplate": [
+        [
+         "_csrf",
+         "form._csrf"
+        ],
+        [
+         "submissionId",
+         "form.submissionId"
+        ],
+        [
+         "holdId",
+         "form.holdId"
+        ],
+        [
+         "poNumber",
+         "form.poNumber"
+        ],
+        [
+         "consigneeName",
+         "form.consigneeName"
+        ],
+        [
+         "goodsDescription",
+         "form.goodsDescription"
+        ],
+        [
+         "cargoValue",
+         "form.cargoValue"
+        ],
+        [
+         "insuranceQuoteId",
+         "form.insuranceQuoteId"
+        ],
+        [
+         "clientTz",
+         "form.clientTz"
+        ],
+        [
+         "acceptTerms",
+         "form.acceptTerms"
+        ]
+       ],
+       "runs": 12,
+       "when": {
+        "status": "flagged",
+        "reason": "no single feature explains when body shape happens"
+       }
+      },
+      {
+       "shape": "form._csrf,form.acceptTerms,form.cargoValue,form.clientTz,form.consigneeName,form.goodsDescription,form.holdId,form.insurance,form.insuranceQuoteId,form.poNumber,form.submissionId",
+       "bodyTemplate": [
+        [
+         "_csrf",
+         "form._csrf"
+        ],
+        [
+         "submissionId",
+         "form.submissionId"
+        ],
+        [
+         "holdId",
+         "form.holdId"
+        ],
+        [
+         "poNumber",
+         "form.poNumber"
+        ],
+        [
+         "consigneeName",
+         "form.consigneeName"
+        ],
+        [
+         "goodsDescription",
+         "form.goodsDescription"
+        ],
+        [
+         "insurance",
+         "form.insurance"
+        ],
+        [
+         "cargoValue",
+         "form.cargoValue"
+        ],
+        [
+         "insuranceQuoteId",
+         "form.insuranceQuoteId"
+        ],
+        [
+         "clientTz",
+         "form.clientTz"
+        ],
+        [
+         "acceptTerms",
+         "form.acceptTerms"
+        ]
+       ],
+       "runs": 6,
+       "when": {
+        "status": "settled",
+        "predicate": {
+         "op": "in",
+         "left": {
+          "op": "input",
+          "name": "cargoValue"
+         },
+         "values": [
+          "12,750.50",
+          "250,000",
+          "42,000"
+         ],
+         "domain": [
+          "",
+          "12,750.50",
+          "18500",
+          "250,000",
+          "3,000",
+          "42,000",
+          "7,300.25",
+          "9500"
+         ]
+        }
+       }
+      },
+      {
+       "shape": "form._csrf,form.acceptTerms,form.cardLast4,form.cargoValue,form.clientTz,form.consigneeName,form.goodsDescription,form.holdId,form.insurance,form.insuranceQuoteId,form.paymentToken,form.poNumber,form.submissionId",
+       "bodyTemplate": [
+        [
+         "_csrf",
+         "form._csrf"
+        ],
+        [
+         "submissionId",
+         "form.submissionId"
+        ],
+        [
+         "holdId",
+         "form.holdId"
+        ],
+        [
+         "poNumber",
+         "form.poNumber"
+        ],
+        [
+         "consigneeName",
+         "form.consigneeName"
+        ],
+        [
+         "goodsDescription",
+         "form.goodsDescription"
+        ],
+        [
+         "insurance",
+         "form.insurance"
+        ],
+        [
+         "cargoValue",
+         "form.cargoValue"
+        ],
+        [
+         "insuranceQuoteId",
+         "form.insuranceQuoteId"
+        ],
+        [
+         "paymentToken",
+         "form.paymentToken"
+        ],
+        [
+         "cardLast4",
+         "form.cardLast4"
+        ],
+        [
+         "clientTz",
+         "form.clientTz"
+        ],
+        [
+         "acceptTerms",
+         "form.acceptTerms"
+        ]
+       ],
+       "runs": 8,
+       "when": {
+        "status": "flagged",
+        "reason": "2 different conditions fit equally (input.cardExpiry in [\"05/30\",\"09/29\",\"11/27\",\"12/29\"] | input.cargoValue in [\"18500\",\"3,000\",\"7,300.25\",\"9500\"]) — add grid rows that separate them, or choose one in decisions.json"
+       }
+      },
+      {
+       "shape": "form._csrf,form.acceptTerms,form.cardLast4,form.cargoValue,form.clientTz,form.consigneeName,form.goodsDescription,form.holdId,form.insuranceQuoteId,form.paymentToken,form.poNumber,form.submissionId",
+       "bodyTemplate": [
+        [
+         "_csrf",
+         "form._csrf"
+        ],
+        [
+         "submissionId",
+         "form.submissionId"
+        ],
+        [
+         "holdId",
+         "form.holdId"
+        ],
+        [
+         "poNumber",
+         "form.poNumber"
+        ],
+        [
+         "consigneeName",
+         "form.consigneeName"
+        ],
+        [
+         "goodsDescription",
+         "form.goodsDescription"
+        ],
+        [
+         "cargoValue",
+         "form.cargoValue"
+        ],
+        [
+         "insuranceQuoteId",
+         "form.insuranceQuoteId"
+        ],
+        [
+         "paymentToken",
+         "form.paymentToken"
+        ],
+        [
+         "cardLast4",
+         "form.cardLast4"
+        ],
+        [
+         "clientTz",
+         "form.clientTz"
+        ],
+        [
+         "acceptTerms",
+         "form.acceptTerms"
+        ]
+       ],
+       "runs": 8,
+       "when": {
+        "status": "settled",
+        "predicate": {
+         "op": "in",
+         "left": {
+          "op": "input",
+          "name": "cardExpiry"
+         },
+         "values": [
+          "01/29",
+          "03/30",
+          "08/28",
+          "10/29"
+         ],
+         "domain": [
+          "",
+          "01/29",
+          "03/30",
+          "05/30",
+          "08/28",
+          "09/29",
+          "10/29",
+          "11/27",
+          "12/29"
+         ]
+        }
+       }
+      }
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "in",
+       "left": {
+        "op": "input",
+        "name": "expectBooking"
+       },
+       "values": [
+        "CONFIRMED",
+        "DECLINED",
+        "ON_HOLD",
+        "PENDING_CREDIT_REVIEW"
+       ],
+       "domain": [
+        "CARD_INVALID",
+        "CONFIRMED",
+        "DECLINED",
+        "ON_HOLD",
+        "PENDING_CREDIT_REVIEW"
+       ]
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "GET /portal/bookings/{}#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/bookings/{}",
+     "presentIn": 26,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 22
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 1,
+       "samples": [
+        "bookings"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bookings"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 26,
+       "samples": [
+        "FBK-261124-YFHTE",
+        "FBK-261124-KYW4D",
+        "FBK-261124-JNV25",
+        "FBK-261124-HMVJY"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /portal/bookings#0",
+          "loc": "location.path[2]"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 26,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 11
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "POST /portal/bookings#0",
+         "loc": "status"
+        }
+       },
+       "value": "303",
+       "domain": [
+        "303",
+        "402",
+        "∅"
+       ],
+       "missingAs": "∅"
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "GET /bff/v2/bookings/{}#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/bookings/{}",
+     "presentIn": 26,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 1,
+       "samples": [
+        "bookings"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bookings"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 7
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 26,
+       "samples": [
+        "FBK-261124-YFHTE",
+        "FBK-261124-KYW4D",
+        "FBK-261124-JNV25",
+        "FBK-261124-HMVJY"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/bookings/{}#0",
+          "loc": "html.data.booking-ref"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 4
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 26,
+       "samples": [
+        "aab25670-2718-443f-8bc7-ad0c74ecd829",
+        "b9eeff4a-9da1-4c46-8524-8248cd0a5d60",
+        "0f86e816-76ec-4a97-84b6-9bc65062c62e",
+        "ae8c038b-c2b1-4156-beee-ef9b7c828ddd"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "POST /bff/v2/offers/{}/hold#0",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 26,
+       "samples": [
+        "4047daeb3cfcad2b",
+        "5e85c2abfd45849e",
+        "a50500fff23be36d",
+        "25e07532a959ebfd"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 26,
+       "distinct": 26,
+       "samples": [
+        "df10c6097237e761a995cbf344b13a4d897a630c856aedc3",
+        "5651aea0d9d027855dfd41600e06a5a943a25280cb94b005",
+        "273178ab8515523d4b7be4e44b819a8c99aac4f78254998e",
+        "966fcbfcc4a12684a341ac101851c1d60ae2977e082af3a1"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 13
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /portal/bookings/{}#0",
+         "loc": "status"
+        }
+       },
+       "value": "200",
+       "domain": [
+        "200",
+        "∅"
+       ],
+       "missingAs": "∅"
+      },
+      "heuristic": "core.branch.partition"
+     },
+     "poll": {
+      "minCount": 4,
+      "maxCount": 4,
+      "until": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /bff/v2/bookings/{}#0",
+         "loc": "body$.terminal"
+        }
+       },
+       "value": "true"
+      },
+      "heuristic": "core.poll.until"
+     }
+    }
+   ],
+   "excluded": [
+    {
+     "step": "GET /assets/portal.css#0",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/portal.css#1",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/common.js#0",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/quote.js#0",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/portal.css#2",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/common.js#1",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/booking.js#0",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/portal.css#3",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 34
+    },
+    {
+     "step": "GET /assets/common.js#2",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 34
+    },
+    {
+     "step": "GET /assets/booking-status.js#0",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 26
+    },
+    {
+     "step": "GET http://127.0.0.1:4712/elements/v1/card#0",
+     "origin": "http://127.0.0.1:4712",
+     "reason": "external origin http://127.0.0.1:4712 (not replayed by default) [core.request.external]",
+     "count": 20
+    },
+    {
+     "step": "GET http://127.0.0.1:4712/elements/v1/card.js#0",
+     "origin": "http://127.0.0.1:4712",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 20
+    },
+    {
+     "step": "POST http://127.0.0.1:4712/v1/tokens#0",
+     "origin": "http://127.0.0.1:4712",
+     "reason": "external origin http://127.0.0.1:4712 (not replayed by default) [core.request.external]",
+     "count": 20
+    },
+    {
+     "step": "GET /assets/booking.js#1",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 8
+    },
+    {
+     "step": "GET http://127.0.0.1:4712/elements/v1/card#1",
+     "origin": "http://127.0.0.1:4712",
+     "reason": "external origin http://127.0.0.1:4712 (not replayed by default) [core.request.external]",
+     "count": 8
+    },
+    {
+     "step": "GET http://127.0.0.1:4712/elements/v1/card.js#1",
+     "origin": "http://127.0.0.1:4712",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 8
+    },
+    {
+     "step": "GET /assets/portal.css#4",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 10
+    }
+   ],
+   "outcomes": [
+    {
+     "name": "bookingError",
+     "status": "settled",
+     "source": {
+      "op": "concat",
+      "parts": [
+       {
+        "op": "const",
+        "value": "Payment failed: Your "
+       },
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "POST /portal/bookings#0",
+         "loc": "html.link.path[2]#1"
+        }
+       },
+       {
+        "op": "const",
+        "value": " was declined."
+       }
+      ]
+     },
+     "heuristic": "core.explain.correlate"
+    },
+    {
+     "name": "bookingPo",
+     "status": "settled",
+     "source": {
+      "op": "fn",
+      "fn": "between",
+      "args": [
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /portal/bookings/{}#0",
+         "loc": "raw"
+        }
+       }
+      ],
+      "params": {
+       "before": "booking-po\">",
+       "after": "<"
+      }
+     },
+     "heuristic": "core.explain.correlate"
+    },
+    {
+     "name": "bookingRef",
+     "status": "settled",
+     "source": {
+      "op": "ref",
+      "ref": {
+       "kind": "resp",
+       "step": "GET /bff/v2/bookings/{}#0",
+       "loc": "body$.bookingRef"
+      }
+     },
+     "heuristic": "core.explain.correlate"
+    },
+    {
+     "name": "bookingStatus",
+     "status": "settled",
+     "source": {
+      "op": "ref",
+      "ref": {
+       "kind": "resp",
+       "step": "GET /bff/v2/bookings/{}#0",
+       "loc": "body$.statusLabel"
+      }
+     },
+     "heuristic": "core.explain.correlate"
+    },
+    {
+     "name": "bookingTotal",
+     "status": "settled",
+     "source": {
+      "op": "fn",
+      "fn": "between",
+      "args": [
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /portal/bookings/{}#0",
+         "loc": "raw"
+        }
+       }
+      ],
+      "params": {
+       "before": "king-total\">",
+       "after": "<"
+      }
+     },
+     "heuristic": "core.explain.correlate"
+    },
+    {
+     "name": "carrierRef",
+     "status": "settled",
+     "source": {
+      "op": "ref",
+      "ref": {
+       "kind": "resp",
+       "step": "GET /bff/v2/bookings/{}#0",
+       "loc": "body$.carrierBookingNo"
+      }
+     },
+     "heuristic": "core.explain.correlate"
+    },
+    {
+     "name": "grandTotal",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+    },
+    {
+     "name": "insurancePremium",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+    },
+    {
+     "name": "offerCarrier",
+     "status": "settled",
+     "source": {
+      "op": "fn",
+      "fn": "pickJson",
+      "args": [
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /bff/v2/quote-requests/{}#0",
+         "loc": "json"
+        }
+       },
+       {
+        "op": "input",
+        "name": "service"
+       }
+      ],
+      "params": {
+       "arr": "$.offers",
+       "key": "$.service",
+       "field": "$.carrier"
+      }
+     },
+     "heuristic": "learned.explain.keyed-lookup"
+    },
+    {
+     "name": "offerTotal",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+    },
+    {
+     "name": "paymentError",
+     "status": "settled",
+     "source": {
+      "op": "concat",
+      "parts": [
+       {
+        "op": "const",
+        "value": "Your "
+       },
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /portal/bookings/new#0",
+         "loc": "html.link.path[2]#1"
+        }
+       },
+       {
+        "op": "const",
+        "value": " number is incorrect."
+       }
+      ]
+     },
+     "heuristic": "core.explain.correlate"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "flowId": "track shipment and upload document {row}",
+   "runs": [
+    "shipment-documents-track-shipment-and-upload-document-r01-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r01-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r02-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r02-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r03-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r03-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r04-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r04-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r05-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r05-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r06-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r06-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r07-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r07-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r08-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r08-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r09-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r09-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r10-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r10-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r11-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r11-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r12-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r12-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r13-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r13-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r14-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r14-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r15-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r15-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r16-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r16-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r17-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r17-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r18-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r18-chromium-repeat1",
+    "shipment-documents-track-shipment-and-upload-document-r19-chromium",
+    "shipment-documents-track-shipment-and-upload-document-r19-chromium-repeat1"
+   ],
+   "rows": [
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17",
+    "r18",
+    "r19"
+   ],
+   "steps": [
+    {
+     "id": "GET /portal/shipments#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/shipments",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      302
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /login#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/login",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "login"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "login"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.next",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "/portal/shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "/portal/shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "POST /login#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/login",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "form",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "login"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "login"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "application/x-www-form-urlencoded"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/x-www-form-urlencoded"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_pre",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "a1e224a0e3edb0df6450dae88dd17d88",
+        "d8c64f3a76c241ea99a2b0a7e5516778",
+        "62d6a8c5c3a5cbb3935891173d5d4293",
+        "4f687a7604c0e167ba86579b7d77b14c"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_pre"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "form._csrf",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "d5a62d076a441e20ae68fbcc59b283a9152010c0d433bc5c56e44561738b8362",
+        "d808e369750c05c5f5483411d47739d3bb5520e3be53839c69af099344e69e73",
+        "96058098439dc3174d7ccd1afc5527b2db559f4d385f015fe60409b52d5d6707",
+        "707ee347d3ac7a11a254333bee1bd8a619a983fb93e831eacc94eb5639b47da2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /login#0",
+          "loc": "html.input._csrf"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "form.next",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "/portal/shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "/portal/shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 8
+       }
+      },
+      {
+       "field": "form.password",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 3,
+       "samples": [
+        "Harbor#2026",
+        "Nw!freight9",
+        "Br0ker$Lee"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "password"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "note": "secret",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "form.username",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 3,
+       "samples": [
+        "acme.ops",
+        "northwind.ship",
+        "broker.lee"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "username"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      302
+     ],
+     "bodyTemplate": [
+      [
+       "_csrf",
+       "form._csrf"
+      ],
+      [
+       "next",
+       "form.next"
+      ],
+      [
+       "username",
+       "form.username"
+      ],
+      [
+       "password",
+       "form.password"
+      ]
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /select-account#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/select-account",
+     "presentIn": 10,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "select-account"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "select-account"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "query.next",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "/portal/shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "/portal/shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 10
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 10,
+       "samples": [
+        "5116d6468516939b841ecd8eed6cd1289a3721c746b07b1f",
+        "4bbb17b986d311420bdd18bc1b1b2328ceffeec4402a2d53",
+        "9e5839128220c7edaae3328b50ede974d9b3af19203c1207",
+        "04c847a190901b6f529787f6d8c1ceaea02efa0f6c1e54ac"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "POST /login#0",
+         "loc": "location.path[0]"
+        }
+       },
+       "value": "select-account",
+       "domain": [
+        "portal",
+        "select-account"
+       ]
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "POST /session/account#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/session/account",
+     "presentIn": 10,
+     "of": 38,
+     "bodyKind": "form",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "session"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "session"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "account"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "account"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 5
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "application/x-www-form-urlencoded"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/x-www-form-urlencoded"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 10,
+       "samples": [
+        "5116d6468516939b841ecd8eed6cd1289a3721c746b07b1f",
+        "4bbb17b986d311420bdd18bc1b1b2328ceffeec4402a2d53",
+        "9e5839128220c7edaae3328b50ede974d9b3af19203c1207",
+        "04c847a190901b6f529787f6d8c1ceaea02efa0f6c1e54ac"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "form._csrf",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 10,
+       "samples": [
+        "CPBpXYEC0WxJUROuXYZlyYCV0T7ZqmDa",
+        "FmzcV9iEkVNYY-Us7PzFSXZXUqLjQQpF",
+        "vTtgqtVUV7pDu4UUaxgMTdNaflOSeF6f",
+        "qLzLlrpMncWpXZaHiFIeLjStnif_4ol-"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /select-account#0",
+          "loc": "html.input._csrf"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "form.accountId",
+       "status": "flagged",
+       "runs": 10,
+       "distinct": 2,
+       "samples": [
+        "acct_6431b04a42f5",
+        "acct_2485e00892a2"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "form.next",
+       "status": "settled",
+       "runs": 10,
+       "distinct": 1,
+       "samples": [
+        "/portal/shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "/portal/shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 15
+       }
+      }
+     ],
+     "responseStatus": [
+      303
+     ],
+     "bodyTemplate": [
+      [
+       "_csrf",
+       "form._csrf"
+      ],
+      [
+       "next",
+       "form.next"
+      ],
+      [
+       "accountId",
+       "form.accountId"
+      ]
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /select-account#0",
+         "loc": "status"
+        }
+       },
+       "value": "200",
+       "domain": [
+        "200",
+        "∅"
+       ],
+       "missingAs": "∅"
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "GET /portal/shipments#1",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/shipments",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 8
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 8
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "4bfb962e655bc244f571f0a9788b16477c7c24b2205662cd",
+        "bdea83b0bf50a77e60da40d25fe8b86b594866a6055d17a0",
+        "d2bb5343cec6d7b7a99ee578445660f20b9a40b59a89e74f",
+        "495b25be4415acc157ace7480cb04da9693fe67874da9271"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 0
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /portal/shipments#2",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/shipments",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 15
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 14
+       }
+      },
+      {
+       "field": "query.q",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 8,
+       "samples": [
+        "SHP-ACM-24017",
+        "SHP-ACM-24022",
+        "SHP-ACM-24031",
+        "SHP-NWT-11008"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "shipmentRef"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "query.status",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        ""
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": ""
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "4bfb962e655bc244f571f0a9788b16477c7c24b2205662cd",
+        "bdea83b0bf50a77e60da40d25fe8b86b594866a6055d17a0",
+        "d2bb5343cec6d7b7a99ee578445660f20b9a40b59a89e74f",
+        "495b25be4415acc157ace7480cb04da9693fe67874da9271"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 2
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /portal/shipments/{}#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/portal/shipments/{}",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "portal"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "portal"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 22
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 20
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 8,
+       "samples": [
+        "shp_86667177ac86",
+        "shp_8ae96f545d02",
+        "shp_7ea0c51141cb",
+        "shp_2035becab983"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/shipments#2",
+          "loc": "html.link.path[2]#1"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "4bfb962e655bc244f571f0a9788b16477c7c24b2205662cd",
+        "bdea83b0bf50a77e60da40d25fe8b86b594866a6055d17a0",
+        "d2bb5343cec6d7b7a99ee578445660f20b9a40b59a89e74f",
+        "495b25be4415acc157ace7480cb04da9693fe67874da9271"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 3
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "GET /bff/v2/shipments/{}/milestones#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/shipments/{}/milestones",
+     "presentIn": 38,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 24
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 8,
+       "samples": [
+        "shp_86667177ac86",
+        "shp_8ae96f545d02",
+        "shp_7ea0c51141cb",
+        "shp_2035becab983"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/shipments/{}#0",
+          "loc": "html.data.shipment-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 4
+       }
+      },
+      {
+       "field": "path[4]",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 1,
+       "samples": [
+        "milestones"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "milestones"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "2c0e46b4-d962-4b1c-a63f-ea4f824db4c5",
+        "2842c44e-e09f-49a7-aacd-bda901959f1b",
+        "cd7969c0-2c13-42ae-aa9e-36b54d1c8780",
+        "925dc3e4-4ed8-4aab-bfc1-0e83539bc940"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "uuid"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.randomUUID (tap-verified)",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "22b163465c153b5d",
+        "37468e5d8e7d610d",
+        "dff7e2077fbacfbb",
+        "269aa3e6d96429a4"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 38,
+       "distinct": 38,
+       "samples": [
+        "4bfb962e655bc244f571f0a9788b16477c7c24b2205662cd",
+        "bdea83b0bf50a77e60da40d25fe8b86b594866a6055d17a0",
+        "d2bb5343cec6d7b7a99ee578445660f20b9a40b59a89e74f",
+        "495b25be4415acc157ace7480cb04da9693fe67874da9271"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 5
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "always"
+     }
+    },
+    {
+     "id": "POST /bff/v2/shipments/{}/documents#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/shipments/{}/documents",
+     "presentIn": 34,
+     "of": 38,
+     "bodyKind": "json",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 25
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 8,
+       "samples": [
+        "shp_86667177ac86",
+        "shp_8ae96f545d02",
+        "shp_7ea0c51141cb",
+        "shp_2035becab983"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /bff/v2/shipments/{}/milestones#0",
+          "loc": "body$.shipmentId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[4]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "documents"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "documents"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "application/json"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/json"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.x-csrf-token",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "EWs-qwGI1AZExukoOD9-POb3SgY9CSbA",
+        "ROWMwk-5TpOUGknWC63Iq33ynMVOaIGu",
+        "EzezlRaG8E9cwB5IJjoE2T3d7smyy2LO",
+        "pma58nE2PA1rj3kCvJVTcnmhIV9xJzS9"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "GET /portal/shipments/{}#0",
+          "loc": "html.input._csrf"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 8
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "2c0e46b4-d962-4b1c-a63f-ea4f824db4c5",
+        "2842c44e-e09f-49a7-aacd-bda901959f1b",
+        "cd7969c0-2c13-42ae-aa9e-36b54d1c8780",
+        "925dc3e4-4ed8-4aab-bfc1-0e83539bc940"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "GET /bff/v2/shipments/{}/milestones#0",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "ea5ad50efac44716",
+        "03a5012be6594a7f",
+        "7beecc76713a49f7",
+        "3e01bafc4ab0283e"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "4bfb962e655bc244f571f0a9788b16477c7c24b2205662cd",
+        "bdea83b0bf50a77e60da40d25fe8b86b594866a6055d17a0",
+        "d2bb5343cec6d7b7a99ee578445660f20b9a40b59a89e74f",
+        "495b25be4415acc157ace7480cb04da9693fe67874da9271"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "body$.contentType",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "application/pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/pdf"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "body$.docType",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 4,
+       "samples": [
+        "CI",
+        "POD",
+        "DGD",
+        "PL"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "docType"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.fileName",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 17,
+       "samples": [
+        "commercial-invoice-88123.pdf",
+        "pod-24022-signed.pdf",
+        "dgd-24031.pdf",
+        "packing-list-5521.pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "docFileName"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body$.sha256",
+       "status": "flagged",
+       "runs": 34,
+       "distinct": 17,
+       "samples": [
+        "9489f4466836d8173b5454a132106c9f03dcd8bb59213c5c26078ecb99984a66",
+        "3a21dc982b66f7223053d3ac57b92ed6d6f0626feded0b504af49b6887fde514",
+        "6c0106d765e43dd4339f59ebc7950b24345db4f595999122541cc38fbf4dca05",
+        "95636729be09c5a387e3b6b18619232b2077dedcf8183baec9fff4d44b4a32f5"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      },
+      {
+       "field": "body$.sizeBytes",
+       "status": "flagged",
+       "runs": 34,
+       "distinct": 6,
+       "samples": [
+        "176",
+        "177",
+        "179",
+        "175"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      }
+     ],
+     "responseStatus": [
+      201
+     ],
+     "bodyTemplate": {
+      "docType": {
+       "$t2a": "body$.docType",
+       "type": "string"
+      },
+      "fileName": {
+       "$t2a": "body$.fileName",
+       "type": "string"
+      },
+      "contentType": {
+       "$t2a": "body$.contentType",
+       "type": "string"
+      },
+      "sizeBytes": {
+       "$t2a": "body$.sizeBytes",
+       "type": "number"
+      },
+      "sha256": {
+       "$t2a": "body$.sha256",
+       "type": "string"
+      }
+     },
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "in",
+       "left": {
+        "op": "input",
+        "name": "expectDoc"
+       },
+       "values": [
+        "ACCEPTED",
+        "REJECTED"
+       ],
+       "domain": [
+        "ACCEPTED",
+        "CLIENT_REJECTED",
+        "REJECTED"
+       ]
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "PUT http://127.0.0.1:4712/store/fp-docs/acm/{}/{}/{}#0",
+     "actor": "u1",
+     "method": "PUT",
+     "origin": "http://127.0.0.1:4712",
+     "pathTemplate": "http://127.0.0.1:4712/store/fp-docs/acm/{}/{}/{}",
+     "presentIn": 12,
+     "of": 38,
+     "bodyKind": "other",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "store"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "store"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "fp-docs"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "fp-docs"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "acm"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "acm"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 3,
+       "samples": [
+        "SHP-ACM-24017",
+        "SHP-ACM-24022",
+        "SHP-ACM-24031"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "shipmentRef"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[4]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 12,
+       "samples": [
+        "doc_c42300ffd5e7c156",
+        "doc_3cfebd4e14ce0d7e",
+        "doc_8cc4321ac0196062",
+        "doc_dc3e305452cacae0"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.documentId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[5]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 6,
+       "samples": [
+        "commercial-invoice-88123.pdf",
+        "pod-24022-signed.pdf",
+        "dgd-24031.pdf",
+        "packing-list-88170.pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "docFileName"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.X-Expires",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 10,
+       "samples": [
+        "1795536635",
+        "1795536666",
+        "1795536636",
+        "1795536667"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "between",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "POST /bff/v2/shipments/{}/documents#0",
+            "loc": "body$.upload.url"
+           }
+          }
+         ],
+         "params": {
+          "before": "f?X-Expires=",
+          "after": "&"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "embedded value",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.X-Signature",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 12,
+       "samples": [
+        "e1d5aaa2fbbc5968b3fbdd008ec5350b2cf8af1be18f22014c56128d15616150",
+        "20d48a4b7dfe2455b583572ba940f1426fc0793ce10d935c34cddd94550dbfd2",
+        "137d1604415a73a080cceb65fc1e43c7e19f05ca7c66da9475e573c3f147ae15",
+        "4d4ea5552c120b36a8bf974e7f46394b70a6e9a80bd64b136fc027063b0fbf97"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "between",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "POST /bff/v2/shipments/{}/documents#0",
+            "loc": "body$.upload.url"
+           }
+          }
+         ],
+         "params": {
+          "before": "X-Signature=",
+          "after": ""
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "embedded value",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "application/pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/pdf"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "header.x-checksum-sha256",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 6,
+       "samples": [
+        "lIn0Rmg22Bc7VFShMhBsnwPc2LtZITxcJgeOy5mYSmY=",
+        "OiHcmCtm9yIwU9OsV7ku1tbwYm/t7QtQSvSbaIf95RQ=",
+        "bAEG12XkPdQzn1nrx5ULJDRdtPWVmZEiVBzDj79NygU=",
+        "8pDj1Syrh6xvCduxCNRhkWDq8AqPCyKejhv62dqoG9k="
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.upload.headers[\"x-checksum-sha256\"]"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body",
+       "status": "flagged",
+       "runs": 12,
+       "distinct": 6,
+       "samples": [
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% CI for SHP-ACM-24017 (PO-88123)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% POD for SHP-ACM-24022 (PO-88140)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% DGD for SHP-ACM-24031 (PO-88152/A)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% PL for SHP-ACM-24017 (PO-88170)\ntrailer <</Root 1 0 R>>\n%%EOF\n"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "bodyTemplate": {
+      "$t2a": "body",
+      "type": "text"
+     },
+     "condition": {
+      "status": "flagged",
+      "reason": "11 different conditions fit equally (resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].at in [\"2026-09-30T08:00:00Z\",\"2026-10-28T09:12:00Z\",\"2026-11-18T03:20:00Z\"] | resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].locationName in [\"Hamburg\",\"Rotterdam\",\"Shanghai\"] | resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].locode in [\"CNSHA\",\"DEHAM\",\"NLRTM\"] | resp:GET /bff/v2/shipments/{}/milestones#0:body$.ref in [\"SHP-ACM-24017\",\"SHP-ACM-24022\",\"SHP-ACM-24031\"] | …) — add grid rows that separate them, or choose one in decisions.json"
+     }
+    },
+    {
+     "id": "PUT http://127.0.0.1:4712/store/fp-docs/nwt/{}/{}/{}#0",
+     "actor": "u1",
+     "method": "PUT",
+     "origin": "http://127.0.0.1:4712",
+     "pathTemplate": "http://127.0.0.1:4712/store/fp-docs/nwt/{}/{}/{}",
+     "presentIn": 12,
+     "of": 38,
+     "bodyKind": "other",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "store"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "store"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "fp-docs"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "fp-docs"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "nwt"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "nwt"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 2,
+       "samples": [
+        "SHP-NWT-11008",
+        "SHP-NWT-11012"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "shipmentRef"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[4]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 12,
+       "samples": [
+        "doc_1a97e111e069e7df",
+        "doc_ea097f3d0a53c187",
+        "doc_bd1c981572758980",
+        "doc_4e8874cd59a3c85e"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.documentId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[5]",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 6,
+       "samples": [
+        "packing-list-5521.pdf",
+        "dgd-11012.pdf",
+        "ci-5560.pdf",
+        "ci-5580.pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "docFileName"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.X-Expires",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 10,
+       "samples": [
+        "1795536638",
+        "1795536669",
+        "1795536641",
+        "1795536672"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "between",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "POST /bff/v2/shipments/{}/documents#0",
+            "loc": "body$.upload.url"
+           }
+          }
+         ],
+         "params": {
+          "before": "f?X-Expires=",
+          "after": "&"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "embedded value",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.X-Signature",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 12,
+       "samples": [
+        "a54f645bdf5d9c08dd3a23ebc36a21e0d01e8769e0f0f33c64083385854fd81e",
+        "4a2e371cbecd3e453cc39d0c2ab6c7140bf87895185b132bb936e531b59c0013",
+        "453bc44a5d8731915dd9aa3fd3e63425e877fcec127b5d0c4a74744817932960",
+        "804a573f618156863f4bfc80df75fce12937fdd0013a5ae084b5231d43723c50"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "between",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "POST /bff/v2/shipments/{}/documents#0",
+            "loc": "body$.upload.url"
+           }
+          }
+         ],
+         "params": {
+          "before": "X-Signature=",
+          "after": ""
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "embedded value",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "application/pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/pdf"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "header.x-checksum-sha256",
+       "status": "settled",
+       "runs": 12,
+       "distinct": 6,
+       "samples": [
+        "lWNnKb4JxaOH47axhhkjKyB33tz4GDuuyf/01EtKMvU=",
+        "huNm51wJ1DZCJK88sWAK0COeDJdRp8fLvcJXWG/7vA8=",
+        "Sq++G9PsAomehaviFxmfJAlutZ+OCUBJ+yioIS+gBIE=",
+        "xNLvcWyx6w0VMWXzNFZVidHEARZtblG1vKJTEGX86Vc="
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.upload.headers[\"x-checksum-sha256\"]"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body",
+       "status": "flagged",
+       "runs": 12,
+       "distinct": 6,
+       "samples": [
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% PL for SHP-NWT-11008 (NW-5521)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% DGD for SHP-NWT-11012 (NW-5530)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% CI for SHP-NWT-11012 (NW-5560)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% CI for SHP-NWT-11012 (NW-5580)\ntrailer <</Root 1 0 R>>\n%%EOF\n"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "bodyTemplate": {
+      "$t2a": "body",
+      "type": "text"
+     },
+     "condition": {
+      "status": "flagged",
+      "reason": "no single feature explains when this step happens"
+     }
+    },
+    {
+     "id": "PUT http://127.0.0.1:4712/store/fp-docs/glx/{}/{}/{}#0",
+     "actor": "u1",
+     "method": "PUT",
+     "origin": "http://127.0.0.1:4712",
+     "pathTemplate": "http://127.0.0.1:4712/store/fp-docs/glx/{}/{}/{}",
+     "presentIn": 6,
+     "of": 38,
+     "bodyKind": "other",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 1,
+       "samples": [
+        "store"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "store"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 1,
+       "samples": [
+        "fp-docs"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "fp-docs"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 1,
+       "samples": [
+        "glx"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "glx"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 2,
+       "samples": [
+        "SHP-GLX-30551",
+        "SHP-GLX-30560"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "shipmentRef"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 6
+       }
+      },
+      {
+       "field": "path[4]",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 6,
+       "samples": [
+        "doc_ecf0c95a96bdbb4b",
+        "doc_a38ec9a59fa26b72",
+        "doc_884ae75397dcc6db",
+        "doc_b34d770110221b05"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.documentId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[5]",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 3,
+       "samples": [
+        "ci-gx-0042.pdf",
+        "pod-30560.pdf",
+        "pod-30560-b.pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "docFileName"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.X-Expires",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 4,
+       "samples": [
+        "1795536639",
+        "1795536670",
+        "1795536644",
+        "1795536675"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "between",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "POST /bff/v2/shipments/{}/documents#0",
+            "loc": "body$.upload.url"
+           }
+          }
+         ],
+         "params": {
+          "before": "f?X-Expires=",
+          "after": "&"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "embedded value",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.X-Signature",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 6,
+       "samples": [
+        "b8cf34f8382629c8a6ba90b4c13219ee2b4516581331a45102f3b5f54388ac9a",
+        "61710880a94452815b9b4cd3256f4d87287c4421938b5ecba89604e0b4290cad",
+        "44fa5936a136e3452e6392729e9bcb431b567205583fcf910143b08aba687987",
+        "7ca488bf34235058077f2cb6f34276d17517e3506ae4183a03c7492c8617a3c2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "between",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "POST /bff/v2/shipments/{}/documents#0",
+            "loc": "body$.upload.url"
+           }
+          }
+         ],
+         "params": {
+          "before": "X-Signature=",
+          "after": ""
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "embedded value",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 1,
+       "samples": [
+        "application/pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/pdf"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.x-checksum-sha256",
+       "status": "settled",
+       "runs": 6,
+       "distinct": 3,
+       "samples": [
+        "T2EZ2C3Y6+e9NSJVX+RXV+lnrJ/ogYcfhVuIOZE38Hs=",
+        "Iq3G05ks3Z95F38wFDVw63p/pEYjc9E5HufdxtLJmGA=",
+        "LTLotDuIZOaY0G47AMZwkJ0COSXBooWiIsMeFqx5mro="
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.upload.headers[\"x-checksum-sha256\"]"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body",
+       "status": "flagged",
+       "runs": 6,
+       "distinct": 3,
+       "samples": [
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% CI for SHP-GLX-30551 (GX-2026-0042)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% POD for SHP-GLX-30560 (GX-2026-0051)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% POD for SHP-GLX-30560 (GX-2026-0060)\ntrailer <</Root 1 0 R>>\n%%EOF\n"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "bodyTemplate": {
+      "$t2a": "body",
+      "type": "text"
+     },
+     "condition": {
+      "status": "flagged",
+      "reason": "11 different conditions fit equally (resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].at in [\"2026-09-01T06:00:00Z\",\"2026-11-02T10:00:00Z\"] | resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].locationName in [\"Antwerp\",\"Nhava Sheva (Mumbai)\"] | resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].locode in [\"BEANR\",\"INNSA\"] | resp:GET /bff/v2/shipments/{}/milestones#0:body$.ref in [\"SHP-GLX-30551\",\"SHP-GLX-30560\"] | …) — add grid rows that separate them, or choose one in decisions.json"
+     }
+    },
+    {
+     "id": "PUT http://127.0.0.1:4712/store/fp-docs/ini/{}/{}/{}#0",
+     "actor": "u1",
+     "method": "PUT",
+     "origin": "http://127.0.0.1:4712",
+     "pathTemplate": "http://127.0.0.1:4712/store/fp-docs/ini/{}/{}/{}",
+     "presentIn": 4,
+     "of": 38,
+     "bodyKind": "other",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        "store"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "store"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        "fp-docs"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "fp-docs"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        "ini"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "ini"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        "SHP-INI-77002"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "shipmentRef"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 7
+       }
+      },
+      {
+       "field": "path[4]",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 4,
+       "samples": [
+        "doc_0768efa63d780202",
+        "doc_5d1d139c05e17b15",
+        "doc_90ae0279a23759a2",
+        "doc_f9da1d0367772773"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.documentId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[5]",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 2,
+       "samples": [
+        "dgd-77002.pdf",
+        "pod-77002.pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "input",
+         "name": "docFileName"
+        },
+        "heuristic": "core.explain.input",
+        "class": "input",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.X-Expires",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 2,
+       "samples": [
+        "1795536640",
+        "1795536671"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "between",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "POST /bff/v2/shipments/{}/documents#0",
+            "loc": "body$.upload.url"
+           }
+          }
+         ],
+         "params": {
+          "before": "f?X-Expires=",
+          "after": "&"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "embedded value",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "query.X-Signature",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 4,
+       "samples": [
+        "643469c730be85ff992dfee8145a8590cb5789548cad60cc1afe3d7b0d3562d1",
+        "066f50aeb34fe91fc9f240dc176f96833681a7b26d0df88dad6fae981137189b",
+        "9c1d632b2dc48a7aeb6d56a0b3494ee3b571fab7ca7bee1c33f5ce9d055589bb",
+        "646848361ee60a04b4e2de22110a8f3d4547d66779893501dfef6e3a85379e64"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "fn",
+         "fn": "between",
+         "args": [
+          {
+           "op": "ref",
+           "ref": {
+            "kind": "resp",
+            "step": "POST /bff/v2/shipments/{}/documents#0",
+            "loc": "body$.upload.url"
+           }
+          }
+         ],
+         "params": {
+          "before": "X-Signature=",
+          "after": ""
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "note": "embedded value",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        "application/pdf"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/pdf"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.x-checksum-sha256",
+       "status": "settled",
+       "runs": 4,
+       "distinct": 2,
+       "samples": [
+        "wMWNuP7QZomGSggFZ6t+XMmbRavwM67QwvRu3cUcG/M=",
+        "FgPsIUl5cSyiSyNrY7Ri1ehnOPQiCuJxf7pm3bLMqhM="
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.upload.headers[\"x-checksum-sha256\"]"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "body",
+       "status": "flagged",
+       "runs": 4,
+       "distinct": 2,
+       "samples": [
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% DGD for SHP-INI-77002 (INI-7781)\ntrailer <</Root 1 0 R>>\n%%EOF\n",
+        "%PDF-1.4\n%����\n1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj\n2 0 obj <</Type /Pages /Kids [] /Count 0>> endobj\n% POD for SHP-INI-77002 (INI-7790)\ntrailer <</Root 1 0 R>>\n%%EOF\n"
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "bodyTemplate": {
+      "$t2a": "body",
+      "type": "text"
+     },
+     "condition": {
+      "status": "flagged",
+      "reason": "13 different conditions fit equally (resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].at == \"2026-11-20T08:45:00Z\" | resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].locationName == \"Jebel Ali (Dubai)\" | resp:GET /bff/v2/shipments/{}/milestones#0:body$.milestones[0].locode == \"AEJEA\" | resp:GET /bff/v2/shipments/{}/milestones#0:body$.ref == \"SHP-INI-77002\" | …) — add grid rows that separate them, or choose one in decisions.json"
+     }
+    },
+    {
+     "id": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+     "actor": "u1",
+     "method": "POST",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/shipments/{}/documents/{}/finalize",
+     "presentIn": 34,
+     "of": 38,
+     "bodyKind": "json",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "shipments"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "shipments"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 26
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 8,
+       "samples": [
+        "shp_86667177ac86",
+        "shp_8ae96f545d02",
+        "shp_7ea0c51141cb",
+        "shp_2035becab983"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "field": "path[3]"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 7
+       }
+      },
+      {
+       "field": "path[4]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "documents"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "documents"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "path[5]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "doc_c42300ffd5e7c156",
+        "doc_3cfebd4e14ce0d7e",
+        "doc_8cc4321ac0196062",
+        "doc_dc3e305452cacae0"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "loc": "body$.documentId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "path[6]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "finalize"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "finalize"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "header.content-type",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "application/json"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "application/json"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 1
+       }
+      },
+      {
+       "field": "header.origin",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "http://localhost:4711"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "baseUrl",
+         "origin": "http://localhost:4711"
+        },
+        "heuristic": "core.explain.baseurl",
+        "class": "constant",
+        "note": "app origin substituted",
+        "alternatives": 2
+       }
+      },
+      {
+       "field": "header.x-csrf-token",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "EWs-qwGI1AZExukoOD9-POb3SgY9CSbA",
+        "ROWMwk-5TpOUGknWC63Iq33ynMVOaIGu",
+        "EzezlRaG8E9cwB5IJjoE2T3d7smyy2LO",
+        "pma58nE2PA1rj3kCvJVTcnmhIV9xJzS9"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "field": "header.x-csrf-token"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 9
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "2c0e46b4-d962-4b1c-a63f-ea4f824db4c5",
+        "2842c44e-e09f-49a7-aacd-bda901959f1b",
+        "cd7969c0-2c13-42ae-aa9e-36b54d1c8780",
+        "925dc3e4-4ed8-4aab-bfc1-0e83539bc940"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "POST /bff/v2/shipments/{}/documents#0",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "8ea88a0c0ccfe727",
+        "1ff3ca44edf99915",
+        "704fe605d1083082",
+        "20ca37e85003c4b7"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "4bfb962e655bc244f571f0a9788b16477c7c24b2205662cd",
+        "bdea83b0bf50a77e60da40d25fe8b86b594866a6055d17a0",
+        "d2bb5343cec6d7b7a99ee578445660f20b9a40b59a89e74f",
+        "495b25be4415acc157ace7480cb04da9693fe67874da9271"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 7
+       }
+      },
+      {
+       "field": "body$.etag",
+       "status": "flagged",
+       "runs": 34,
+       "distinct": 17,
+       "samples": [
+        "\"a0a4c97caca18980ea9fe998033c3bc8\"",
+        "\"bd4a954cf4d933182dace240340c4689\"",
+        "\"7ebede0df348e488efc5c646094b587f\"",
+        "\"aee9cf8518f0bba0c5e1108874eab92c\""
+       ],
+       "reason": "no heuristic explains it (unexplained)"
+      }
+     ],
+     "responseStatus": [
+      202
+     ],
+     "bodyTemplate": {
+      "etag": {
+       "$t2a": "body$.etag",
+       "type": "string"
+      }
+     },
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "POST /bff/v2/shipments/{}/documents#0",
+         "loc": "status"
+        }
+       },
+       "value": "201",
+       "domain": [
+        "201",
+        "∅"
+       ],
+       "missingAs": "∅"
+      },
+      "heuristic": "core.branch.partition"
+     }
+    },
+    {
+     "id": "GET /bff/v2/documents/{}#0",
+     "actor": "u1",
+     "method": "GET",
+     "origin": "http://localhost:4711",
+     "pathTemplate": "/bff/v2/documents/{}",
+     "presentIn": 34,
+     "of": 38,
+     "bodyKind": "none",
+     "fields": [
+      {
+       "field": "path[0]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "bff"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "bff"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "path[1]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "v2"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "v2"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "path[2]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 1,
+       "samples": [
+        "documents"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "const",
+         "value": "documents"
+        },
+        "heuristic": "core.explain.constant",
+        "class": "constant",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "path[3]",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "doc_c42300ffd5e7c156",
+        "doc_3cfebd4e14ce0d7e",
+        "doc_8cc4321ac0196062",
+        "doc_dc3e305452cacae0"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "resp",
+          "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+          "loc": "body$.documentId"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 3
+       }
+      },
+      {
+       "field": "header.x-device-id",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "2c0e46b4-d962-4b1c-a63f-ea4f824db4c5",
+        "2842c44e-e09f-49a7-aacd-bda901959f1b",
+        "cd7969c0-2c13-42ae-aa9e-36b54d1c8780",
+        "925dc3e4-4ed8-4aab-bfc1-0e83539bc940"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "ref",
+         "ref": {
+          "kind": "req",
+          "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+          "field": "header.x-device-id"
+         }
+        },
+        "heuristic": "core.explain.correlate",
+        "class": "correlated",
+        "alternatives": 4
+       }
+      },
+      {
+       "field": "header.x-request-id",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "3f050409464254eb",
+        "1881e87e12db5945",
+        "c4e30d6ea1ea2899",
+        "5cf2e17b703d2e64"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "gen",
+         "kind": "hex:8"
+        },
+        "heuristic": "core.explain.generated",
+        "class": "generated",
+        "note": "crypto.getRandomValues (tap-verified)",
+        "alternatives": 0
+       }
+      },
+      {
+       "field": "cookie.fp_sess",
+       "status": "settled",
+       "runs": 34,
+       "distinct": 34,
+       "samples": [
+        "4bfb962e655bc244f571f0a9788b16477c7c24b2205662cd",
+        "bdea83b0bf50a77e60da40d25fe8b86b594866a6055d17a0",
+        "d2bb5343cec6d7b7a99ee578445660f20b9a40b59a89e74f",
+        "495b25be4415acc157ace7480cb04da9693fe67874da9271"
+       ],
+       "explanation": {
+        "expr": {
+         "op": "cookieJar",
+         "name": "fp_sess"
+        },
+        "heuristic": "core.explain.cookiejar",
+        "class": "cookie",
+        "alternatives": 8
+       }
+      }
+     ],
+     "responseStatus": [
+      200
+     ],
+     "condition": {
+      "status": "settled",
+      "predicate": {
+       "op": "eq",
+       "left": {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+         "loc": "status"
+        }
+       },
+       "value": "202",
+       "domain": [
+        "202",
+        "∅"
+       ],
+       "missingAs": "∅"
+      },
+      "heuristic": "core.branch.partition"
+     },
+     "poll": {
+      "minCount": 2,
+      "maxCount": 3,
+      "heuristic": "unsettled"
+     }
+    }
+   ],
+   "excluded": [
+    {
+     "step": "GET /assets/portal.css#0",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/portal.css#1",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/common.js#0",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/portal.css#2",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/common.js#1",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/portal.css#3",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/common.js#2",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/shipment.js#0",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (script) [core.request.static]",
+     "count": 38
+    },
+    {
+     "step": "GET /assets/portal.css#4",
+     "origin": "http://localhost:4711",
+     "reason": "static asset (stylesheet) [core.request.static]",
+     "count": 10
+    }
+   ],
+   "outcomes": [
+    {
+     "name": "documentError",
+     "status": "flagged",
+     "reason": "constant UI text \"Only PDF files are accepted.\" — not traced to any response (a fixed label: assert it in the UI test, or trace it by capturing the response that carries it) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+    },
+    {
+     "name": "documentMessage",
+     "status": "settled",
+     "source": {
+      "op": "first",
+      "args": [
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /bff/v2/documents/{}#0",
+         "loc": "body$.reason"
+        }
+       },
+       {
+        "op": "const",
+        "value": ""
+       }
+      ]
+     },
+     "heuristic": "core.explain.correlate"
+    },
+    {
+     "name": "documentStatus",
+     "status": "settled",
+     "source": {
+      "op": "fn",
+      "fn": "sentenceCase",
+      "args": [
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /bff/v2/documents/{}#0",
+         "loc": "body$.status"
+        }
+       }
+      ]
+     },
+     "heuristic": "core.explain.correlate"
+    },
+    {
+     "name": "lastMilestone",
+     "status": "flagged",
+     "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only"
+    },
+    {
+     "name": "shipmentStatus",
+     "status": "settled",
+     "source": {
+      "op": "fn",
+      "fn": "sentenceCase",
+      "args": [
+       {
+        "op": "ref",
+        "ref": {
+         "kind": "resp",
+         "step": "GET /bff/v2/shipments/{}/milestones#0",
+         "loc": "body$.status"
+        }
+       }
+      ]
+     },
+     "heuristic": "core.explain.correlate"
+    }
+   ],
+   "warnings": []
+  }
+ ]
+}

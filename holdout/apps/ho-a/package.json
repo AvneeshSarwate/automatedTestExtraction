@@ -1,0 +1,7 @@
+{
+  "name": "harbor-clinic-scheduling",
+  "version": "2.14.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs", "test": "playwright test" }
+}

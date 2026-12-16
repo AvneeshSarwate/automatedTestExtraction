@@ -1,0 +1,41 @@
+{
+ "id": "learned.explain.first-available",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|PATCH /api/v1/appointments/{}#0|body$.slotId",
+   "before": "flagged",
+   "after": "settled: pickFirstAvailable(resp:GET /api/v1/slots#1:json, input.newTimeOfDay; {\"arr\":\"$.slots\",\"key\":\"$.period\",\"flag\":\"$.available\",\"field\":\"$.slotId\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "existing patient: book then reschedule or cancel > {changeAction} — {row}|POST /api/v1/slot-holds#0|body$.slotId",
+   "before": "flagged",
+   "after": "settled: pickFirstAvailable(resp:GET /api/v1/slots#0:json, input.timeOfDay; {\"arr\":\"$.slots\",\"key\":\"$.period\",\"flag\":\"$.available\",\"field\":\"$.slotId\"})"
+  },
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|POST /api/v1/slot-holds#0|body$.slotId",
+   "before": "flagged",
+   "after": "settled: pickFirstAvailable(resp:GET /api/v1/slots#0:json, input.timeOfDay; {\"arr\":\"$.slots\",\"key\":\"$.period\",\"flag\":\"$.available\",\"field\":\"$.slotId\"})"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "learned.explain.category-map",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|GET /bff/v2/locations#0|query.kind",
+   "before": "flagged",
+   "after": "settled: mapInput(input.mode; {\"map\":\"{\\\"AIR\\\":\\\"air\\\",\\\"FCL\\\":\\\"sea\\\",\\\"LCL\\\":\\\"sea\\\"}\"})"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [
+  {
+   "case": "dev-a",
+   "id": "certificate of insurance > issue COI {row}|POST /api/auth/login#0|body$.username",
+   "before": "settled: input.username",
+   "after": "settled: mapInput(input.agency; {\"map\":\"{\\\"A100\\\":\\\"jmorgan\\\",\\\"A220\\\":\\\"jmorgan\\\",\\\"A310\\\":\\\"pkhan\\\"}\"})"
+  },
+  {
+   "case": "dev-a",
+   "id": "quote and bind > new business {row}|POST /api/auth/login#0|body$.username",
+   "before": "settled: input.username",
+   "after": "settled: mapInput(input.agency; {\"map\":\"{\\\"A100\\\":\\\"jmorgan\\\",\\\"A220\\\":\\\"jmorgan\\\",\\\"A310\\\":\\\"pkhan\\\"}\"})"
+  }
+ ],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ }
+}

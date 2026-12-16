@@ -1,0 +1,7566 @@
+[
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r01-bcx-primary-followup",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#1: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: body$.changeReason (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 5
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "actual": "",
+    "ok": false,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r02-aetna-specialist-newpt",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: copied recorded UI values for unsettled fields: body$.reasonCode (flagged)",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 5
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reasonCode (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "expected": "$50.00",
+    "actual": "$50.00",
+    "ok": true
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r03-selfpay-annual",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#1: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: body$.changeReason (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "actual": "",
+    "ok": false,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r04-uhc-invalid-member-pt",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: copied recorded UI values for unsettled fields: body$.reasonCode (flagged)",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 5
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reasonCode (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "expected": "Waived",
+    "actual": "Waived",
+    "ok": true
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r05-medicare-procedure",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#1: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: body$.changeReason (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 5
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "actual": "",
+    "ok": false,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r06-bcx-preventive-lowercase-member",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: poll did not reach resp:GET /api/v1/appointments/apt_NPxrvsMEnEXL#0:header.etag == \"W/\\\"apt_NPxrvsMEnEXL.2\\\"\" after 10 attempts",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: status 401, UI got 200",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: poll did not reach resp:GET /api/v1/appointments/apt_VSmGPHJRxqiN#0:header.etag == \"W/\\\"apt_VSmGPHJRxqiN.2\\\"\" after 12 attempts",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: status 401, UI got 200",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#1: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.content-type (flagged), header.if-match (flagged), header.origin (flagged), header.x-client-version (flagged), header.x-csrf-token (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged), body$.slotId (flagged), body$.changeReason (flagged)",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: status 401, UI got 200",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.content-type (flagged), header.if-match (flagged), header.origin (flagged), header.x-client-version (flagged), header.x-csrf-token (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged), body$.slotId (flagged), body$.changeReason (flagged)",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: status 401, UI got 200",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 10
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 12
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.content-type (flagged)",
+     "header.if-match (flagged)",
+     "header.origin (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-csrf-token (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)",
+     "body$.slotId (flagged)",
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.content-type (flagged)",
+     "header.if-match (flagged)",
+     "header.origin (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-csrf-token (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)",
+     "body$.slotId (flagged)",
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "actual": "",
+    "ok": false,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r07-selfpay-pt-no-email",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: copied recorded UI values for unsettled fields: body$.reasonCode (flagged)",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reasonCode (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "expected": "$25.00",
+    "actual": "$25.00",
+    "ok": true
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r08-aetna-invalid-member-newpt",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#1: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: body$.changeReason (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 5
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "actual": "",
+    "ok": false,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r09-uhc-primary-followup",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#1: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: body$.changeReason (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 6
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "actual": "",
+    "ok": false,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r10-bcx-specialist-followup",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: copied recorded UI values for unsettled fields: body$.reasonCode (flagged)",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 5
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reasonCode (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "expected": "Waived",
+    "actual": "Waived",
+    "ok": true
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r11-medicare-newpt-internal",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#1: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: body$.changeReason (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "actual": "",
+    "ok": false,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r12-selfpay-specialist-followup",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: copied recorded UI values for unsettled fields: body$.reasonCode (flagged)",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 6
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reasonCode (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "expected": "$25.00",
+    "actual": "$25.00",
+    "ok": true
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r13-aetna-lowercase-member-illness-cancel",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: poll did not reach resp:GET /api/v1/appointments/apt_yPPPOgCcTMrG#0:header.etag == \"W/\\\"apt_yPPPOgCcTMrG.2\\\"\" after 10 attempts",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: status 401, UI got 200",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), path[4] (flagged), header.content-type (flagged), header.if-match (flagged), header.origin (flagged), header.x-client-version (flagged), header.x-csrf-token (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged), body$.reasonCode (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: status 401, UI got 200",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: copied recorded UI values for unsettled fields: body$.reasonCode (flagged)",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 5
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 10
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "path[4] (flagged)",
+     "header.content-type (flagged)",
+     "header.if-match (flagged)",
+     "header.origin (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-csrf-token (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)",
+     "body$.reasonCode (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reasonCode (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "expected": "Waived",
+    "actual": "Waived",
+    "ok": true
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rowId": "r14-bcx-mixedcase-email-reschedule",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)",
+   "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#1: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0: unsettled branch — followed the UI run of this row",
+   "POST /api/v1/appointments/{}/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: unsettled branch — followed the UI run of this row",
+   "PATCH /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: body$.changeReason (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 6
+   },
+   {
+    "step": "GET /api/v1/availability#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/apt_yPPPOgCcTMrG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/slots#1",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments/apt_yPPPOgCcTMrG/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /api/v1/appointments/{}/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_NPxrvsMEnEXL#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/apt_VSmGPHJRxqiN#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "PATCH /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.changeReason (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "appointmentStatus",
+    "note": "unsettled: constant UI text \"Cancelled\" — not traced to any response (assert it via a response field override)"
+   },
+   {
+    "name": "bookingStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "cancellationFee",
+    "actual": "Waived",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   },
+   {
+    "name": "changeResult",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "rescheduledBadge",
+    "note": "unsettled: constant UI text \"Rescheduled\" — not traced to any response (assert it via a response field override)"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r01-bcx-primary-followup",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$25.00 copay",
+    "actual": "$25.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r02-aetna-specialist-newpt",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$40.00 copay",
+    "actual": "$40.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r03-selfpay-annual",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$220.00 (self-pay)",
+    "actual": "$220.00 (self-pay)",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "actual": "HC-9JLQLA",
+    "ok": true,
+    "note": "UI value varies across repeats (run-specific); checked non-empty"
+   },
+   {
+    "name": "patientMrn",
+    "actual": "HC1048007",
+    "ok": true,
+    "note": "UI value varies across repeats (run-specific); checked non-empty"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r04-uhc-invalid-member-pt",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "To be determined",
+    "actual": "To be determined",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Insurance review",
+    "actual": "Insurance review",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r05-medicare-procedure",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$20.00 copay",
+    "actual": "$20.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r06-bcx-preventive-lowercase-member",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$0.00 copay",
+    "actual": "$0.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r07-selfpay-pt-no-email",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$95.00 (self-pay)",
+    "actual": "$95.00 (self-pay)",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r08-aetna-invalid-member-newpt",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "To be determined",
+    "actual": "To be determined",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Insurance review",
+    "actual": "Insurance review",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r09-uhc-primary-followup",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$30.00 copay",
+    "actual": "$30.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r10-bcx-specialist-followup",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: status 401, UI got 200",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), path[4] (flagged), query.scope (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: status 401, UI got 200",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: status 401, UI got 200",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "path[4] (flagged)",
+     "query.scope (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$50.00 copay",
+    "actual": "$50.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r11-medicare-newpt-internal",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: status 401, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), path[4] (flagged), query.scope (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: status 401, UI got 200",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), path[2] (flagged), path[3] (flagged), header.x-client-version (flagged), header.x-request-id (flagged), cookie.hc_sid (flagged)",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: status 401, UI got 200",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "path[4] (flagged)",
+     "query.scope (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "path[2] (flagged)",
+     "path[3] (flagged)",
+     "header.x-client-version (flagged)",
+     "header.x-request-id (flagged)",
+     "cookie.hc_sid (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$0.00 copay",
+    "actual": "$0.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r12-selfpay-specialist-followup",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.reminderChannel (flagged)"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$95.00 (self-pay)",
+    "actual": "$95.00 (self-pay)",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "actual": "HC-W4BRTT",
+    "ok": true,
+    "note": "UI value varies across repeats (run-specific); checked non-empty"
+   },
+   {
+    "name": "patientMrn",
+    "actual": "HC1048008",
+    "ok": true,
+    "note": "UI value varies across repeats (run-specific); checked non-empty"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r13-aetna-lowercase-member-illness-cancel",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$40.00 copay",
+    "actual": "$40.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rowId": "r14-bcx-mixedcase-email-reschedule",
+  "verdict": "FAIL",
+  "reasons": [
+   "POST /api/v1/patients#0: copied recorded UI values for unsettled fields: body$.sex (flagged), body$.coverage.type (flagged)",
+   "POST /api/v1/patients#0: status 422, UI got 201",
+   "GET /api/v1/patients/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)",
+   "GET /api/v1/patients/{}#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}/appointments#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)",
+   "GET /api/v1/patients/{}/appointments#0: status 404, UI got 200",
+   "GET /api/v1/patients/pat_WPQCYRcvnG#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/pat_WWPzmoXbNn#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: unsettled branch — followed the UI run of this row",
+   "GET /api/v1/patients/{}#1: status 404, UI got 200",
+   "GET /api/v1/slots#0: copied recorded UI values for unsettled fields: query.date (flagged)",
+   "POST /api/v1/appointments#0: copied recorded UI values for unsettled fields: body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id), body$.reminderChannel (flagged)",
+   "POST /api/v1/appointments#0: status 422, UI got 201",
+   "GET /api/v1/appointments/{}#0: poll did not reach !(resp:GET /api/v1/appointments/{}#0:body$.status in [\"pending_eligibility\"]) after 12 attempts",
+   "GET /api/v1/appointments/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)",
+   "GET /api/v1/appointments/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/session#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     401
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/auth/login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/insurance-plans#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/patients#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sex (flagged)",
+     "body$.coverage.type (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/patients#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn/appointments#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /api/v1/patients/{}#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WPQCYRcvnG#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/pat_WWPzmoXbNn#1",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /api/v1/patients/{}#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/practitioners#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/visit-types#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/availability#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/slots#0",
+    "sent": true,
+    "fallbacks": [
+     "query.date (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/slot-holds#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /api/v1/appointments#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.patientId (source not available: resp:POST /api/v1/patients#0:body$.id)",
+     "body$.reminderChannel (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /api/v1/appointments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /api/v1/appointments#0:body$.id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "amountDue",
+    "expected": "$25.00 copay",
+    "actual": "$25.00 copay",
+    "ok": true
+   },
+   {
+    "name": "appointmentStatus",
+    "expected": "Confirmed",
+    "actual": "Confirmed",
+    "ok": true
+   },
+   {
+    "name": "confirmationCode",
+    "ok": false,
+    "note": "could not evaluate resp:GET /api/v1/appointments/{}#0:body$.confirmationCode"
+   },
+   {
+    "name": "patientMrn",
+    "ok": false,
+    "note": "could not evaluate resp:POST /api/v1/patients#0:body$.mrn"
+   }
+  ]
+ }
+]

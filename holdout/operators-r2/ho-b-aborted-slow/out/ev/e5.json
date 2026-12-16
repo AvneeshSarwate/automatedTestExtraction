@@ -1,0 +1,5945 @@
+{
+ "item": "quote and book shipment {row}|GET /portal/bookings/new#0|query.hold",
+ "flowId": "quote and book shipment {row}",
+ "stepId": "GET /portal/bookings/new#0",
+ "field": "query.hold",
+ "runs": [
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r01-chromium",
+   "rowId": "r01",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r01"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Rotter"
+    },
+    "originLocode": {
+     "value": "NLRTM"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "PO-88123"
+    },
+    "consigneeName": {
+     "value": "Shanghai Hengli Trading Co."
+    },
+    "goodsDescription": {
+     "value": "Industrial valves"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "commercial-invoice-88123.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_71cf6950b86d1d9d",
+   "value": "hld_71cf6950b86d1d9d",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "0ef0090c5baa1b71da485423c0385167c35fccea25e2e374"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_616164d08fb2d9d8\",\"offerId\":\"ofr_e5d24e0c36281cd7\",\"service\":\"STANDARD\",\"holdId\":\"hld_71cf6950b86d1d9d\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "9aa6c24e-86fd-40bd-8c9e-04b4d71b0246",
+     "t": 1795508701613
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "9aa6c24e-86fd-40bd-8c9e-04b4d71b0246",
+     "t": 1795508701613
+    },
+    {
+     "kind": "gen.random",
+     "hex": "fc2c8f5b76020b1d",
+     "b64": "/CyPW3YCCx0=",
+     "t": 1795508701914
+    },
+    {
+     "kind": "gen.random",
+     "hex": "511093a5a3a25dd3",
+     "b64": "URCTpaOiXdM=",
+     "t": 1795508702242
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "fda4adc0-b14b-4efd-967b-ad55a6c160b0",
+     "t": 1795508702332
+    },
+    {
+     "kind": "gen.random",
+     "hex": "96dc5fad61acd9bf",
+     "b64": "ltxfrWGs2b8=",
+     "t": 1795508702332
+    },
+    {
+     "kind": "gen.random",
+     "hex": "754dc8b4626bc0de",
+     "b64": "dU3ItGJrwN4=",
+     "t": 1795508702850
+    },
+    {
+     "kind": "gen.random",
+     "hex": "d5032e339679fb6d",
+     "b64": "1QMuM5Z5+20=",
+     "t": 1795508703354
+    },
+    {
+     "kind": "gen.random",
+     "hex": "0467a27123539b44",
+     "b64": "BGeicSNTm0Q=",
+     "t": 1795508703665
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_616164d08fb2d9d8\",\"offerId\":\"ofr_e5d24e0c36281cd7\",\"service\":\"STANDARD\",\"holdId\":\"hld_71cf6950b86d1d9d\"}",
+     "t": 1795508703680
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r01-chromium-repeat1",
+   "rowId": "r01",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r01"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Rotter"
+    },
+    "originLocode": {
+     "value": "NLRTM"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "PO-88123"
+    },
+    "consigneeName": {
+     "value": "Shanghai Hengli Trading Co."
+    },
+    "goodsDescription": {
+     "value": "Industrial valves"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "commercial-invoice-88123.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_d7ba78520801627d",
+   "value": "hld_d7ba78520801627d",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "f599dd59b6e5888d3eeec479723a122588a58fb4129b3319"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_0ba0b92a8d4307eb\",\"offerId\":\"ofr_4a248ca2c2b5d6e4\",\"service\":\"STANDARD\",\"holdId\":\"hld_d7ba78520801627d\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "e41c6d11-7dbc-47e4-bc13-0caa157fa519",
+     "t": 1795508726089
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "e41c6d11-7dbc-47e4-bc13-0caa157fa519",
+     "t": 1795508726090
+    },
+    {
+     "kind": "gen.random",
+     "hex": "dd02bcb20636ce11",
+     "b64": "3QK8sgY2zhE=",
+     "t": 1795508726386
+    },
+    {
+     "kind": "gen.random",
+     "hex": "2b739887b2362959",
+     "b64": "K3OYh7I2KVk=",
+     "t": 1795508726717
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "86158949-f43a-4249-b086-cb5721fc7bba",
+     "t": 1795508726834
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c70a52eb2fd22dcd",
+     "b64": "xwpS6y/SLc0=",
+     "t": 1795508726834
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6a6a911ccec857f2",
+     "b64": "amqRHM7IV/I=",
+     "t": 1795508727348
+    },
+    {
+     "kind": "gen.random",
+     "hex": "4a0842639eae67ca",
+     "b64": "SghCY56uZ8o=",
+     "t": 1795508727853
+    },
+    {
+     "kind": "gen.random",
+     "hex": "50824ab871d7ea0f",
+     "b64": "UIJKuHHX6g8=",
+     "t": 1795508728355
+    },
+    {
+     "kind": "gen.random",
+     "hex": "00318bfe9261d55f",
+     "b64": "ADGL/pJh1V8=",
+     "t": 1795508728664
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_0ba0b92a8d4307eb\",\"offerId\":\"ofr_4a248ca2c2b5d6e4\",\"service\":\"STANDARD\",\"holdId\":\"hld_d7ba78520801627d\"}",
+     "t": 1795508728680
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r02-chromium",
+   "rowId": "r02",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r02"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Hamb"
+    },
+    "originLocode": {
+     "value": "DEHAM"
+    },
+    "destQuery": {
+     "value": "new y"
+    },
+    "destLocode": {
+     "value": "USNYC"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1850"
+    },
+    "volumeCbm": {
+     "value": "6.2"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1263"
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "PO-88140"
+    },
+    "consigneeName": {
+     "value": "Brooklyn Paint Supply LLC"
+    },
+    "goodsDescription": {
+     "value": "Paint, flammable"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "42,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24022"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-24022-signed.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_a3a386c713ba80f6",
+   "value": "hld_a3a386c713ba80f6",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "00ce06a1ec43ecc5affaf3a5941f5397da36e716a6fa71dc"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_999dfc9b1e084f24\",\"offerId\":\"ofr_d4400829dcaa56d7\",\"service\":\"ECONOMY\",\"holdId\":\"hld_a3a386c713ba80f6\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "81356a1a-0a83-48a8-81a0-e70346034117",
+     "t": 1795508701613
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "81356a1a-0a83-48a8-81a0-e70346034117",
+     "t": 1795508701613
+    },
+    {
+     "kind": "gen.random",
+     "hex": "2d7c6f033d611f1b",
+     "b64": "LXxvAz1hHxs=",
+     "t": 1795508701918
+    },
+    {
+     "kind": "gen.random",
+     "hex": "b9fa4d0953be717c",
+     "b64": "ufpNCVO+cXw=",
+     "t": 1795508702242
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "04034b51-b954-4115-92b2-16a8cc1fecbc",
+     "t": 1795508702399
+    },
+    {
+     "kind": "gen.random",
+     "hex": "fceb0d3a9ff8e5d8",
+     "b64": "/OsNOp/45dg=",
+     "t": 1795508702399
+    },
+    {
+     "kind": "gen.random",
+     "hex": "e17c861e0616cd6e",
+     "b64": "4XyGHgYWzW4=",
+     "t": 1795508702916
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7ce8538d542bf6cd",
+     "b64": "fOhTjVQr9s0=",
+     "t": 1795508703420
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f3e09cbe0219230c",
+     "b64": "8+CcvgIZIww=",
+     "t": 1795508703732
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_999dfc9b1e084f24\",\"offerId\":\"ofr_d4400829dcaa56d7\",\"service\":\"ECONOMY\",\"holdId\":\"hld_a3a386c713ba80f6\"}",
+     "t": 1795508703747
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r02-chromium-repeat1",
+   "rowId": "r02",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r02"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Hamb"
+    },
+    "originLocode": {
+     "value": "DEHAM"
+    },
+    "destQuery": {
+     "value": "new y"
+    },
+    "destLocode": {
+     "value": "USNYC"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1850"
+    },
+    "volumeCbm": {
+     "value": "6.2"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1263"
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "PO-88140"
+    },
+    "consigneeName": {
+     "value": "Brooklyn Paint Supply LLC"
+    },
+    "goodsDescription": {
+     "value": "Paint, flammable"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "42,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24022"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-24022-signed.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_72d306b47014bd87",
+   "value": "hld_72d306b47014bd87",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "0982d01ec8b3a869271c9b9dc820a323108db66659f1c0e3"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_67e29545c453f8d5\",\"offerId\":\"ofr_04a84b8cd91fd70a\",\"service\":\"ECONOMY\",\"holdId\":\"hld_72d306b47014bd87\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "5bc4e3bd-b5c1-45ed-8954-24ae0efbe1a5",
+     "t": 1795508726698
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "5bc4e3bd-b5c1-45ed-8954-24ae0efbe1a5",
+     "t": 1795508726698
+    },
+    {
+     "kind": "gen.random",
+     "hex": "454cda069c2c7cc4",
+     "b64": "RUzaBpwsfMQ=",
+     "t": 1795508726999
+    },
+    {
+     "kind": "gen.random",
+     "hex": "02543445ca3bcc4f",
+     "b64": "AlQ0Rco7zE8=",
+     "t": 1795508727315
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "4f6399b5-06ba-4f32-abeb-f3409e9ce83c",
+     "t": 1795508727456
+    },
+    {
+     "kind": "gen.random",
+     "hex": "4678aeb2290fc80d",
+     "b64": "RniusikPyA0=",
+     "t": 1795508727457
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f2fc893b3c71e70c",
+     "b64": "8vyJOzxx5ww=",
+     "t": 1795508727972
+    },
+    {
+     "kind": "gen.random",
+     "hex": "be72bf76e7087801",
+     "b64": "vnK/ducIeAE=",
+     "t": 1795508728474
+    },
+    {
+     "kind": "gen.random",
+     "hex": "519349532e951ee2",
+     "b64": "UZNJUy6VHuI=",
+     "t": 1795508728977
+    },
+    {
+     "kind": "gen.random",
+     "hex": "755f7ad5c9fd1788",
+     "b64": "dV961cn9F4g=",
+     "t": 1795508729306
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_67e29545c453f8d5\",\"offerId\":\"ofr_04a84b8cd91fd70a\",\"service\":\"ECONOMY\",\"holdId\":\"hld_72d306b47014bd87\"}",
+     "t": 1795508729319
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r03-chromium",
+   "rowId": "r03",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r03"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "frankf"
+    },
+    "originLocode": {
+     "value": "DEFRA"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "420"
+    },
+    "volumeCbm": {
+     "value": "3.1"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88152/A"
+    },
+    "consigneeName": {
+     "value": "Midwest Robotics Inc."
+    },
+    "goodsDescription": {
+     "value": "Servo motors"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24031"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-24031.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_66590bb299e38443",
+   "value": "hld_66590bb299e38443",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "cdf4eedf0de301af793ae500ea2774fabbc498d0a650066f"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_abf51d0fb376e455\",\"offerId\":\"ofr_d191e6f286242d43\",\"service\":\"EXPRESS\",\"holdId\":\"hld_66590bb299e38443\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "a347ae0f-5e6c-4097-947f-50893788650b",
+     "t": 1795508701616
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "a347ae0f-5e6c-4097-947f-50893788650b",
+     "t": 1795508701617
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ac18f9f29db3dc6b",
+     "b64": "rBj58p2z3Gs=",
+     "t": 1795508701921
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6e228f7799fa10b8",
+     "b64": "biKPd5n6ELg=",
+     "t": 1795508702216
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "21f39c55-4086-4206-bf7f-80c82423cc8a",
+     "t": 1795508702324
+    },
+    {
+     "kind": "gen.random",
+     "hex": "a679754a24d2493a",
+     "b64": "pnl1SiTSSTo=",
+     "t": 1795508702324
+    },
+    {
+     "kind": "gen.random",
+     "hex": "9bcbd0f469ef2cd7",
+     "b64": "m8vQ9GnvLNc=",
+     "t": 1795508702840
+    },
+    {
+     "kind": "gen.random",
+     "hex": "cccda10274a1fb51",
+     "b64": "zM2hAnSh+1E=",
+     "t": 1795508703344
+    },
+    {
+     "kind": "gen.random",
+     "hex": "e0116b3040b22353",
+     "b64": "4BFrMECyI1M=",
+     "t": 1795508703848
+    },
+    {
+     "kind": "gen.random",
+     "hex": "b1093b5df472d356",
+     "b64": "sQk7XfRy01Y=",
+     "t": 1795508704157
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_abf51d0fb376e455\",\"offerId\":\"ofr_d191e6f286242d43\",\"service\":\"EXPRESS\",\"holdId\":\"hld_66590bb299e38443\"}",
+     "t": 1795508704172
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r03-chromium-repeat1",
+   "rowId": "r03",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r03"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "frankf"
+    },
+    "originLocode": {
+     "value": "DEFRA"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "420"
+    },
+    "volumeCbm": {
+     "value": "3.1"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88152/A"
+    },
+    "consigneeName": {
+     "value": "Midwest Robotics Inc."
+    },
+    "goodsDescription": {
+     "value": "Servo motors"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24031"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-24031.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_7658e203447620fb",
+   "value": "hld_7658e203447620fb",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "a4869225f2d9f5efbc1b39c6764596c49743ad87d6afcad7"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_1cf7bdf59bdb2d62\",\"offerId\":\"ofr_765d7a9e730fabda\",\"service\":\"EXPRESS\",\"holdId\":\"hld_7658e203447620fb\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "e0bafb95-0172-42a7-a078-1fd8afd1292e",
+     "t": 1795508726698
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "e0bafb95-0172-42a7-a078-1fd8afd1292e",
+     "t": 1795508726698
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ec0b3c9625bdd5fc",
+     "b64": "7As8liW91fw=",
+     "t": 1795508726997
+    },
+    {
+     "kind": "gen.random",
+     "hex": "543a86dc911c651d",
+     "b64": "VDqG3JEcZR0=",
+     "t": 1795508727336
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "79fa5a4f-d0b8-48d0-980c-f0b6f6eb3ba7",
+     "t": 1795508727424
+    },
+    {
+     "kind": "gen.random",
+     "hex": "a3da1f8a59a61b77",
+     "b64": "o9ofilmmG3c=",
+     "t": 1795508727424
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6e48d27aeced84c6",
+     "b64": "bkjSeuzthMY=",
+     "t": 1795508727941
+    },
+    {
+     "kind": "gen.random",
+     "hex": "760b1ff0c32b0118",
+     "b64": "dgsf8MMrARg=",
+     "t": 1795508728445
+    },
+    {
+     "kind": "gen.random",
+     "hex": "0361897658c0c8f1",
+     "b64": "A2GJdljAyPE=",
+     "t": 1795508728948
+    },
+    {
+     "kind": "gen.random",
+     "hex": "393f80b58dbeec9e",
+     "b64": "OT+AtY2+7J4=",
+     "t": 1795508729257
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_1cf7bdf59bdb2d62\",\"offerId\":\"ofr_765d7a9e730fabda\",\"service\":\"EXPRESS\",\"holdId\":\"hld_7658e203447620fb\"}",
+     "t": 1795508729271
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r04-chromium",
+   "rowId": "r04",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r04"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "los"
+    },
+    "destLocode": {
+     "value": "USLAX"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5521"
+    },
+    "consigneeName": {
+     "value": "Pacific Home Goods"
+    },
+    "goodsDescription": {
+     "value": "Rattan furniture"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "18500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6a7e0e79b018d08c9d1bb20be79999a7778399f7ee17258b3a0d36d4b4a7bec5",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "12/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-5521.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_0ef174478add58a5",
+   "value": "hld_0ef174478add58a5",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "84257231ca97540997b113da3d07024cf79dcec6db5b1c99"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_b93d082ad0b62f34\",\"offerId\":\"ofr_42b126151381de9a\",\"service\":\"STANDARD\",\"holdId\":\"hld_0ef174478add58a5\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "018a3e8b-cb02-48dd-a8bc-bc0bcc797789",
+     "t": 1795508701613
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "018a3e8b-cb02-48dd-a8bc-bc0bcc797789",
+     "t": 1795508701613
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c3ab47c4914cdb16",
+     "b64": "w6tHxJFM2xY=",
+     "t": 1795508701917
+    },
+    {
+     "kind": "gen.random",
+     "hex": "0524630082a4eda0",
+     "b64": "BSRjAIKk7aA=",
+     "t": 1795508702242
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6f9b07ac-6561-4eca-b139-27a94915887b",
+     "t": 1795508702347
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6b4cece246f7529c",
+     "b64": "a0zs4kb3Upw=",
+     "t": 1795508702347
+    },
+    {
+     "kind": "gen.random",
+     "hex": "b2cd422739c4b4cf",
+     "b64": "ss1CJznEtM8=",
+     "t": 1795508702864
+    },
+    {
+     "kind": "gen.random",
+     "hex": "5c9e9782e4d5e729",
+     "b64": "XJ6XguTV5yk=",
+     "t": 1795508703368
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7152f27f8f4a1c48",
+     "b64": "cVLyf49KHEg=",
+     "t": 1795508703873
+    },
+    {
+     "kind": "gen.random",
+     "hex": "800cae8fe2adaa4b",
+     "b64": "gAyuj+Ktqks=",
+     "t": 1795508704182
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_b93d082ad0b62f34\",\"offerId\":\"ofr_42b126151381de9a\",\"service\":\"STANDARD\",\"holdId\":\"hld_0ef174478add58a5\"}",
+     "t": 1795508704195
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "504fd8a8-b6e8-494b-9c78-ef25fb2ccec7",
+     "t": 1795508704211
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "504fd8a8-b6e8-494b-9c78-ef25fb2ccec7",
+     "t": 1795508704211
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "f1c97c4b-10bf-4b08-a21f-01b1d5ad1973",
+     "t": 1795508704211
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508704212
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r04-chromium-repeat1",
+   "rowId": "r04",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r04"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "los"
+    },
+    "destLocode": {
+     "value": "USLAX"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5521"
+    },
+    "consigneeName": {
+     "value": "Pacific Home Goods"
+    },
+    "goodsDescription": {
+     "value": "Rattan furniture"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "18500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6a7e0e79b018d08c9d1bb20be79999a7778399f7ee17258b3a0d36d4b4a7bec5",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "12/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-5521.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_9173bf0db395635e",
+   "value": "hld_9173bf0db395635e",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "7a2e04e73eb10ec61ade2e1ccf645fface51cb1536af711d"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_298063cb8ec50354\",\"offerId\":\"ofr_3c17226674f7c786\",\"service\":\"STANDARD\",\"holdId\":\"hld_9173bf0db395635e\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "caa3486a-cbf0-4026-82a9-898708b48769",
+     "t": 1795508727203
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "caa3486a-cbf0-4026-82a9-898708b48769",
+     "t": 1795508727204
+    },
+    {
+     "kind": "gen.random",
+     "hex": "17c6474c1edfffa9",
+     "b64": "F8ZHTB7f/6k=",
+     "t": 1795508727490
+    },
+    {
+     "kind": "gen.random",
+     "hex": "95d7bfd8b6ff24ca",
+     "b64": "lde/2Lb/JMo=",
+     "t": 1795508727807
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "8999cca2-cdd2-4fb8-af07-5009e3d3be27",
+     "t": 1795508727914
+    },
+    {
+     "kind": "gen.random",
+     "hex": "e9efaf7918b965db",
+     "b64": "6e+veRi5Zds=",
+     "t": 1795508727914
+    },
+    {
+     "kind": "gen.random",
+     "hex": "1754d9b2f078c2ff",
+     "b64": "F1TZsvB4wv8=",
+     "t": 1795508728429
+    },
+    {
+     "kind": "gen.random",
+     "hex": "35aa56be2850d4e5",
+     "b64": "NapWvihQ1OU=",
+     "t": 1795508728934
+    },
+    {
+     "kind": "gen.random",
+     "hex": "b982cab6cdb52668",
+     "b64": "uYLKts21Jmg=",
+     "t": 1795508729247
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_298063cb8ec50354\",\"offerId\":\"ofr_3c17226674f7c786\",\"service\":\"STANDARD\",\"holdId\":\"hld_9173bf0db395635e\"}",
+     "t": 1795508729260
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "326627a1-c920-44e7-b33d-e68b16e0e354",
+     "t": 1795508729278
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "326627a1-c920-44e7-b33d-e68b16e0e354",
+     "t": 1795508729278
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ec073021-dedc-4e70-ae80-8b9e145381fc",
+     "t": 1795508729278
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508729279
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r05-chromium",
+   "rowId": "r05",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r05"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "FRA"
+    },
+    "destLocode": {
+     "value": "DEFRA"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "120"
+    },
+    "volumeCbm": {
+     "value": "1.4"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "UN3481"
+    },
+    "incoterm": {
+     "value": "FCA"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5530"
+    },
+    "consigneeName": {
+     "value": "Rhein Elektronik GmbH"
+    },
+    "goodsDescription": {
+     "value": "Lithium ion batteries packed with equipment"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "2f725bbd1f405a1ed0336abaf85ddfeb6902a9984a76fd877c3b5cc3b5085a82",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "08/28"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "8d23cf6c86e834a7aa6eded54c26ce2bb2e74903538c61bdd5d2197997ab2f72",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "ON_HOLD"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-11012.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_bd998fb9ba235a74",
+   "value": "hld_bd998fb9ba235a74",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "41048ba991480d63ceecc5772be47a7b74f6576460bc7827"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_8969d8a5ebafcce8\",\"offerId\":\"ofr_1e3a8c89da2068d6\",\"service\":\"EXPRESS\",\"holdId\":\"hld_bd998fb9ba235a74\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "a5366e4d-f6ac-4108-85c7-b9d7207dc16a",
+     "t": 1795508706431
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "a5366e4d-f6ac-4108-85c7-b9d7207dc16a",
+     "t": 1795508706431
+    },
+    {
+     "kind": "gen.random",
+     "hex": "e505335099017438",
+     "b64": "5QUzUJkBdDg=",
+     "t": 1795508706724
+    },
+    {
+     "kind": "gen.random",
+     "hex": "9c127c7545ffafce",
+     "b64": "nBJ8dUX/r84=",
+     "t": 1795508707056
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "3749aefb-89f1-4ca2-95c0-3e82cad02a59",
+     "t": 1795508707194
+    },
+    {
+     "kind": "gen.random",
+     "hex": "b74ae8a3c4c9f5b9",
+     "b64": "t0roo8TJ9bk=",
+     "t": 1795508707194
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7bab3e44cae0a1bf",
+     "b64": "e6s+RMrgob8=",
+     "t": 1795508707710
+    },
+    {
+     "kind": "gen.random",
+     "hex": "05430230b826c6d3",
+     "b64": "BUMCMLgmxtM=",
+     "t": 1795508708215
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ead0807bf08bd257",
+     "b64": "6tCAe/CL0lc=",
+     "t": 1795508708719
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7eece38d1662bf6e",
+     "b64": "fuzjjRZiv24=",
+     "t": 1795508709026
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_8969d8a5ebafcce8\",\"offerId\":\"ofr_1e3a8c89da2068d6\",\"service\":\"EXPRESS\",\"holdId\":\"hld_bd998fb9ba235a74\"}",
+     "t": 1795508709040
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b0182a0e-4f3d-432b-a058-887e32962a75",
+     "t": 1795508709057
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "b0182a0e-4f3d-432b-a058-887e32962a75",
+     "t": 1795508709057
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "3e86df81-6a5f-41c5-8c1f-4a7cb2908f16",
+     "t": 1795508709057
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508709057
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r05-chromium-repeat1",
+   "rowId": "r05",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r05"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "FRA"
+    },
+    "destLocode": {
+     "value": "DEFRA"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "120"
+    },
+    "volumeCbm": {
+     "value": "1.4"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "UN3481"
+    },
+    "incoterm": {
+     "value": "FCA"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5530"
+    },
+    "consigneeName": {
+     "value": "Rhein Elektronik GmbH"
+    },
+    "goodsDescription": {
+     "value": "Lithium ion batteries packed with equipment"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "2f725bbd1f405a1ed0336abaf85ddfeb6902a9984a76fd877c3b5cc3b5085a82",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "08/28"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "8d23cf6c86e834a7aa6eded54c26ce2bb2e74903538c61bdd5d2197997ab2f72",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "ON_HOLD"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-11012.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_163c289383eff6dd",
+   "value": "hld_163c289383eff6dd",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "1f0c78259028a3f5f09e53ae0c62d2d1935cb6df6b786712"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_d5dec83fcdc4b163\",\"offerId\":\"ofr_fd63e81ac0b59f6d\",\"service\":\"EXPRESS\",\"holdId\":\"hld_163c289383eff6dd\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "c9ae9f90-db7d-40f2-a9dc-d4c596ba821d",
+     "t": 1795508730877
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "c9ae9f90-db7d-40f2-a9dc-d4c596ba821d",
+     "t": 1795508730878
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c42d295396546684",
+     "b64": "xC0pU5ZUZoQ=",
+     "t": 1795508731160
+    },
+    {
+     "kind": "gen.random",
+     "hex": "0acdd898cb199d40",
+     "b64": "Cs3YmMsZnUA=",
+     "t": 1795508731479
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b791f07a-8cab-4540-8085-46527c0fa53c",
+     "t": 1795508731622
+    },
+    {
+     "kind": "gen.random",
+     "hex": "9cc5640a4c22fcdb",
+     "b64": "nMVkCkwi/Ns=",
+     "t": 1795508731622
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6cdfcd355dddaf31",
+     "b64": "bN/NNV3drzE=",
+     "t": 1795508732138
+    },
+    {
+     "kind": "gen.random",
+     "hex": "8544f148a7c9feb5",
+     "b64": "hUTxSKfJ/rU=",
+     "t": 1795508732643
+    },
+    {
+     "kind": "gen.random",
+     "hex": "0ce258e887b8ca72",
+     "b64": "DOJY6Ie4ynI=",
+     "t": 1795508732954
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_d5dec83fcdc4b163\",\"offerId\":\"ofr_fd63e81ac0b59f6d\",\"service\":\"EXPRESS\",\"holdId\":\"hld_163c289383eff6dd\"}",
+     "t": 1795508732969
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "c1964141-3352-44a8-a1ee-2acd8dd4884c",
+     "t": 1795508732987
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "c1964141-3352-44a8-a1ee-2acd8dd4884c",
+     "t": 1795508732987
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "cc3d2d16-7124-4213-b9d7-da790c55fa02",
+     "t": 1795508732987
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508732988
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r06-chromium",
+   "rowId": "r06",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r06"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "felix"
+    },
+    "destLocode": {
+     "value": "GBFXT"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "3200"
+    },
+    "volumeCbm": {
+     "value": "9.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5544"
+    },
+    "consigneeName": {
+     "value": "Felix Imports Ltd"
+    },
+    "goodsDescription": {
+     "value": "Ceramic tiles"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "03/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "91a73fd806ab2c005c13b4dc19130a884e909dea3f72d46e30266fe1a1f588d8",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "invoice-scan.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_83c4271b68dc8e71",
+   "value": "hld_83c4271b68dc8e71",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "46cf0cf6ac721a99a7ab2869c72bc5399a5309d65b2975af"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_46613f0ec15c8d8f\",\"offerId\":\"ofr_d304e6f3d720a4a4\",\"service\":\"STANDARD\",\"holdId\":\"hld_83c4271b68dc8e71\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "34b3cc7d-95e9-4d69-953d-6d619890798a",
+     "t": 1795508706436
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "34b3cc7d-95e9-4d69-953d-6d619890798a",
+     "t": 1795508706436
+    },
+    {
+     "kind": "gen.random",
+     "hex": "d457c4acda71922b",
+     "b64": "1FfErNpxkis=",
+     "t": 1795508706720
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7775ffa0205f1620",
+     "b64": "d3X/oCBfFiA=",
+     "t": 1795508707041
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b806fd79-0816-46c5-b15e-055bbbb9325a",
+     "t": 1795508707162
+    },
+    {
+     "kind": "gen.random",
+     "hex": "8154356240fa9a08",
+     "b64": "gVQ1YkD6mgg=",
+     "t": 1795508707162
+    },
+    {
+     "kind": "gen.random",
+     "hex": "32f1c748a399bc55",
+     "b64": "MvHHSKOZvFU=",
+     "t": 1795508707677
+    },
+    {
+     "kind": "gen.random",
+     "hex": "cbb38098bb9297c6",
+     "b64": "y7OAmLuSl8Y=",
+     "t": 1795508708182
+    },
+    {
+     "kind": "gen.random",
+     "hex": "267ab8cf555560af",
+     "b64": "Jnq4z1VVYK8=",
+     "t": 1795508708494
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_46613f0ec15c8d8f\",\"offerId\":\"ofr_d304e6f3d720a4a4\",\"service\":\"STANDARD\",\"holdId\":\"hld_83c4271b68dc8e71\"}",
+     "t": 1795508708508
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "95f47399-3686-4b0f-82f9-307098a1f2ef",
+     "t": 1795508708528
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "95f47399-3686-4b0f-82f9-307098a1f2ef",
+     "t": 1795508708528
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "552589bd-13a1-4093-b5d9-d18323d1eff1",
+     "t": 1795508708528
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508708528
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r06-chromium-repeat1",
+   "rowId": "r06",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r06"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "felix"
+    },
+    "destLocode": {
+     "value": "GBFXT"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "3200"
+    },
+    "volumeCbm": {
+     "value": "9.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5544"
+    },
+    "consigneeName": {
+     "value": "Felix Imports Ltd"
+    },
+    "goodsDescription": {
+     "value": "Ceramic tiles"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "7b73bfa83041c25822db487e974b25e7713e5a238332a0a804c41739439d415a",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "03/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "91a73fd806ab2c005c13b4dc19130a884e909dea3f72d46e30266fe1a1f588d8",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "invoice-scan.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_d77f70b303a9c119",
+   "value": "hld_d77f70b303a9c119",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "d12a8c3a67b5b838a621a0ef5b00572541c899833db334c3"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_808296afb68d8a1a\",\"offerId\":\"ofr_0750f73ad0bdad03\",\"service\":\"STANDARD\",\"holdId\":\"hld_d77f70b303a9c119\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "0790be5b-286c-4aa3-9801-d7a8ab79a7ab",
+     "t": 1795508731989
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "0790be5b-286c-4aa3-9801-d7a8ab79a7ab",
+     "t": 1795508731990
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7b6d052ec2bf9fdd",
+     "b64": "e20FLsK/n90=",
+     "t": 1795508732274
+    },
+    {
+     "kind": "gen.random",
+     "hex": "a519bdc535986eda",
+     "b64": "pRm9xTWYbto=",
+     "t": 1795508732575
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "c58eb912-71d2-4b4b-9297-6fc7c6267959",
+     "t": 1795508732684
+    },
+    {
+     "kind": "gen.random",
+     "hex": "46062589897e3836",
+     "b64": "RgYliYl+ODY=",
+     "t": 1795508732684
+    },
+    {
+     "kind": "gen.random",
+     "hex": "8d1e13306a41106e",
+     "b64": "jR4TMGpBEG4=",
+     "t": 1795508733198
+    },
+    {
+     "kind": "gen.random",
+     "hex": "065b64c5db7ab8e1",
+     "b64": "Bltkxdt6uOE=",
+     "t": 1795508733703
+    },
+    {
+     "kind": "gen.random",
+     "hex": "1a03998476b7b6bc",
+     "b64": "GgOZhHa3trw=",
+     "t": 1795508734207
+    },
+    {
+     "kind": "gen.random",
+     "hex": "bf71aa53980a65fb",
+     "b64": "v3GqU5gKZfs=",
+     "t": 1795508734530
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_808296afb68d8a1a\",\"offerId\":\"ofr_0750f73ad0bdad03\",\"service\":\"STANDARD\",\"holdId\":\"hld_d77f70b303a9c119\"}",
+     "t": 1795508734546
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "5e364d03-66ba-4f3f-9b61-d4ad34522eae",
+     "t": 1795508734562
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "5e364d03-66ba-4f3f-9b61-d4ad34522eae",
+     "t": 1795508734562
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "509c2c34-0ea5-4160-8611-95238e486855",
+     "t": 1795508734562
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508734562
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r07-chromium",
+   "rowId": "r07",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r07"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "antw"
+    },
+    "originLocode": {
+     "value": "BEANR"
+    },
+    "destQuery": {
+     "value": "santos"
+    },
+    "destLocode": {
+     "value": "BRSSZ"
+    },
+    "containerType": {
+     "value": "40RF"
+    },
+    "containerCount": {
+     "value": "3"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "GX-2026-0042"
+    },
+    "consigneeName": {
+     "value": "Frigorifico Santos SA"
+    },
+    "goodsDescription": {
+     "value": "Frozen poultry"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "PENDING_CREDIT_REVIEW"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30551"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-gx-0042.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_e3e324e2790df13b",
+   "value": "hld_e3e324e2790df13b",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "f513b45c38d6f843826892efc8fc9765bb8c3f71de631f9a"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_f06e13ddfa9270a9\",\"offerId\":\"ofr_dc233104a4cceeca\",\"service\":\"STANDARD\",\"holdId\":\"hld_e3e324e2790df13b\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "2e606fb3-6d31-4121-83fb-242bba8dea36",
+     "t": 1795508707335
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "2e606fb3-6d31-4121-83fb-242bba8dea36",
+     "t": 1795508707335
+    },
+    {
+     "kind": "gen.random",
+     "hex": "1d3019cea595b3fc",
+     "b64": "HTAZzqWVs/w=",
+     "t": 1795508707621
+    },
+    {
+     "kind": "gen.random",
+     "hex": "96a8c25f92721541",
+     "b64": "lqjCX5JyFUE=",
+     "t": 1795508707920
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "012cac6c-8fb0-472e-85f4-fa1187017392",
+     "t": 1795508708028
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6f77ad97bc48e068",
+     "b64": "b3etl7xI4Gg=",
+     "t": 1795508708028
+    },
+    {
+     "kind": "gen.random",
+     "hex": "01c7c81e376d532f",
+     "b64": "AcfIHjdtUy8=",
+     "t": 1795508708544
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f835d800ad3f3512",
+     "b64": "+DXYAK0/NRI=",
+     "t": 1795508709048
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ca5055580c58a648",
+     "b64": "ylBVWAxYpkg=",
+     "t": 1795508709552
+    },
+    {
+     "kind": "gen.random",
+     "hex": "5bbf654fdee50e5a",
+     "b64": "W79lT97lDlo=",
+     "t": 1795508709862
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_f06e13ddfa9270a9\",\"offerId\":\"ofr_dc233104a4cceeca\",\"service\":\"STANDARD\",\"holdId\":\"hld_e3e324e2790df13b\"}",
+     "t": 1795508709876
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r07-chromium-repeat1",
+   "rowId": "r07",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r07"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "antw"
+    },
+    "originLocode": {
+     "value": "BEANR"
+    },
+    "destQuery": {
+     "value": "santos"
+    },
+    "destLocode": {
+     "value": "BRSSZ"
+    },
+    "containerType": {
+     "value": "40RF"
+    },
+    "containerCount": {
+     "value": "3"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "GX-2026-0042"
+    },
+    "consigneeName": {
+     "value": "Frigorifico Santos SA"
+    },
+    "goodsDescription": {
+     "value": "Frozen poultry"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "PENDING_CREDIT_REVIEW"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30551"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-gx-0042.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_4ae98b87998c3f0a",
+   "value": "hld_4ae98b87998c3f0a",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "c84d83b68c7bac1d8cbfbbcf494cb87c03efdb62ee3f65b4"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_9c02caf0545165da\",\"offerId\":\"ofr_4bd6cbe86acde2e0\",\"service\":\"STANDARD\",\"holdId\":\"hld_4ae98b87998c3f0a\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "6030615d-2c23-4aaa-8db8-f74b089e5862",
+     "t": 1795508732469
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "6030615d-2c23-4aaa-8db8-f74b089e5862",
+     "t": 1795508732470
+    },
+    {
+     "kind": "gen.random",
+     "hex": "4aa64522aa530ce8",
+     "b64": "SqZFIqpTDOg=",
+     "t": 1795508732769
+    },
+    {
+     "kind": "gen.random",
+     "hex": "8f668f57d0321944",
+     "b64": "j2aPV9AyGUQ=",
+     "t": 1795508733090
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "c62695c1-1cc2-482c-a0ea-91d0a358b3fc",
+     "t": 1795508733196
+    },
+    {
+     "kind": "gen.random",
+     "hex": "5f3745f7b46b5c6f",
+     "b64": "XzdF97RrXG8=",
+     "t": 1795508733197
+    },
+    {
+     "kind": "gen.random",
+     "hex": "8e1435f8ba1c091b",
+     "b64": "jhQ1+LocCRs=",
+     "t": 1795508733714
+    },
+    {
+     "kind": "gen.random",
+     "hex": "fe58b2863a024f25",
+     "b64": "/liyhjoCTyU=",
+     "t": 1795508734218
+    },
+    {
+     "kind": "gen.random",
+     "hex": "af70b2620d94cb2e",
+     "b64": "r3CyYg2Uyy4=",
+     "t": 1795508734722
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c1b1b6baba0e7145",
+     "b64": "wbG2uroOcUU=",
+     "t": 1795508735031
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_9c02caf0545165da\",\"offerId\":\"ofr_4bd6cbe86acde2e0\",\"service\":\"STANDARD\",\"holdId\":\"hld_4ae98b87998c3f0a\"}",
+     "t": 1795508735045
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r08-chromium",
+   "rowId": "r08",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r08"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "mumbai"
+    },
+    "originLocode": {
+     "value": "INNSA"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "900"
+    },
+    "volumeCbm": {
+     "value": "2.4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "GX-2026-0051"
+    },
+    "consigneeName": {
+     "value": "Holland Textiles BV"
+    },
+    "goodsDescription": {
+     "value": "Cotton garments"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "12,750.50"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30560"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-30560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_c17a360506a83a35",
+   "value": "hld_c17a360506a83a35",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "06b1990241c2a8b7948c3b3ff8720371ca2d5d1f3401e04c"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_a4e7f4a331895727\",\"offerId\":\"ofr_38350da51e387fd9\",\"service\":\"ECONOMY\",\"holdId\":\"hld_c17a360506a83a35\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "a09a24a5-d33e-4884-ad6b-1bad715d9741",
+     "t": 1795508707840
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "a09a24a5-d33e-4884-ad6b-1bad715d9741",
+     "t": 1795508707841
+    },
+    {
+     "kind": "gen.random",
+     "hex": "aa31e795bbca0d40",
+     "b64": "qjHnlbvKDUA=",
+     "t": 1795508708126
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f841f50386a689ea",
+     "b64": "+EH1A4amieo=",
+     "t": 1795508708446
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "35fb9c9f-802d-4e45-bd29-3030558d34fc",
+     "t": 1795508708552
+    },
+    {
+     "kind": "gen.random",
+     "hex": "86ebbd8b4181407c",
+     "b64": "huu9i0GBQHw=",
+     "t": 1795508708552
+    },
+    {
+     "kind": "gen.random",
+     "hex": "39362add46c44237",
+     "b64": "OTYq3UbEQjc=",
+     "t": 1795508709069
+    },
+    {
+     "kind": "gen.random",
+     "hex": "71eb5e9a660248f4",
+     "b64": "cetemmYCSPQ=",
+     "t": 1795508709572
+    },
+    {
+     "kind": "gen.random",
+     "hex": "3ede1170a2fc0405",
+     "b64": "Pt4RcKL8BAU=",
+     "t": 1795508709886
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_a4e7f4a331895727\",\"offerId\":\"ofr_38350da51e387fd9\",\"service\":\"ECONOMY\",\"holdId\":\"hld_c17a360506a83a35\"}",
+     "t": 1795508709901
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r08-chromium-repeat1",
+   "rowId": "r08",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r08"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "mumbai"
+    },
+    "originLocode": {
+     "value": "INNSA"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "900"
+    },
+    "volumeCbm": {
+     "value": "2.4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "GX-2026-0051"
+    },
+    "consigneeName": {
+     "value": "Holland Textiles BV"
+    },
+    "goodsDescription": {
+     "value": "Cotton garments"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "12,750.50"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30560"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-30560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_ac57836a2aa12f9f",
+   "value": "hld_ac57836a2aa12f9f",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "e110ba2773e1f5a2603a4dafbaceb59a3cad993deda35123"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_7e75b52e6acdf22b\",\"offerId\":\"ofr_823862eca0342ffc\",\"service\":\"ECONOMY\",\"holdId\":\"hld_ac57836a2aa12f9f\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "06cb9c83-5935-41f7-bf30-62427f4020fa",
+     "t": 1795508732469
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "06cb9c83-5935-41f7-bf30-62427f4020fa",
+     "t": 1795508732470
+    },
+    {
+     "kind": "gen.random",
+     "hex": "8dd5dee5b5bfff4e",
+     "b64": "jdXe5bW//04=",
+     "t": 1795508732770
+    },
+    {
+     "kind": "gen.random",
+     "hex": "03bb7cdddbd0167b",
+     "b64": "A7t83dvQFns=",
+     "t": 1795508733089
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "2c0a6514-c842-463a-8566-8cedd14ef0b4",
+     "t": 1795508733196
+    },
+    {
+     "kind": "gen.random",
+     "hex": "2b5674060e897d2c",
+     "b64": "K1Z0Bg6JfSw=",
+     "t": 1795508733196
+    },
+    {
+     "kind": "gen.random",
+     "hex": "a7cd000829a3dbdb",
+     "b64": "p80ACCmj29s=",
+     "t": 1795508733713
+    },
+    {
+     "kind": "gen.random",
+     "hex": "fecd63eacc711b76",
+     "b64": "/s1j6sxxG3Y=",
+     "t": 1795508734218
+    },
+    {
+     "kind": "gen.random",
+     "hex": "beff426f0faa2a78",
+     "b64": "vv9Cbw+qKng=",
+     "t": 1795508734719
+    },
+    {
+     "kind": "gen.random",
+     "hex": "5d240908b644c363",
+     "b64": "XSQJCLZEw2M=",
+     "t": 1795508735030
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_7e75b52e6acdf22b\",\"offerId\":\"ofr_823862eca0342ffc\",\"service\":\"ECONOMY\",\"holdId\":\"hld_ac57836a2aa12f9f\"}",
+     "t": 1795508735045
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r09-chromium",
+   "rowId": "r09",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r09"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "chicago"
+    },
+    "originLocode": {
+     "value": "USORD"
+    },
+    "destQuery": {
+     "value": "hong"
+    },
+    "destLocode": {
+     "value": "HKHKG"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "260"
+    },
+    "volumeCbm": {
+     "value": "0.9"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "INI-7781"
+    },
+    "consigneeName": {
+     "value": "Kowloon Semiconductor Ltd"
+    },
+    "goodsDescription": {
+     "value": "PCB assemblies"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "9500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "9bbef19476623ca56c17da75fd57734dbf82530686043a6e491c6d71befe8f6e",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "11/27"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "55c8079ac96c6a4f6a94e3460c79e4006d62374cce6e9fc8b281938a3abc7627",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2fd30dc0c5faba21",
+   "value": "hld_2fd30dc0c5faba21",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "269c3287cb2a5a3b29c151e937c6205c050cba260bd16838"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_40b29281ee68dc2c\",\"offerId\":\"ofr_9f07c610fc88661f\",\"service\":\"STANDARD\",\"holdId\":\"hld_2fd30dc0c5faba21\"}"
+    },
+    {
+     "ref": "resp:POST /bff/v2/offers/{}/hold#0:body$.holdId",
+     "how": "equal",
+     "value": "hld_2fd30dc0c5faba21"
+    },
+    {
+     "ref": "resp:POST /bff/v2/offers/{}/hold#0:body$.bookingUrl",
+     "how": "source contains value",
+     "value": "/portal/bookings/new?hold=hld_2fd30dc0c5faba21"
+    },
+    {
+     "ref": "resp:POST /bff/v2/offers/{}/hold#0:json",
+     "how": "source contains value",
+     "value": "{\"holdId\":\"hld_2fd30dc0c5faba21\",\"expiresAt\":\"2026-11-24T08:45:11.522Z\",\"bookingUrl\":\"/portal/bookings/new?hold=hld_2fd30dc0c5faba21\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "2c2ea65d-828b-4214-b68d-065c4af7c2f1",
+     "t": 1795508708995
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "2c2ea65d-828b-4214-b68d-065c4af7c2f1",
+     "t": 1795508708996
+    },
+    {
+     "kind": "gen.random",
+     "hex": "98e504ae6ebf561d",
+     "b64": "mOUErm6/Vh0=",
+     "t": 1795508709284
+    },
+    {
+     "kind": "gen.random",
+     "hex": "197566ccb47d33f4",
+     "b64": "GXVmzLR9M/Q=",
+     "t": 1795508709579
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b572de38-41a4-4537-8cfb-47caa8d8817c",
+     "t": 1795508709689
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6dbceebecb33b847",
+     "b64": "bbzuvsszuEc=",
+     "t": 1795508709689
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c191666ac43c1fbe",
+     "b64": "wZFmasQ8H74=",
+     "t": 1795508710206
+    },
+    {
+     "kind": "gen.random",
+     "hex": "153977aa21cad3be",
+     "b64": "FTl3qiHK074=",
+     "t": 1795508710710
+    },
+    {
+     "kind": "gen.random",
+     "hex": "5f9ded8713ff2c4f",
+     "b64": "X53thxP/LE8=",
+     "t": 1795508711214
+    },
+    {
+     "kind": "gen.random",
+     "hex": "3c2721ddf8de8682",
+     "b64": "PCch3fjehoI=",
+     "t": 1795508711521
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_40b29281ee68dc2c\",\"offerId\":\"ofr_9f07c610fc88661f\",\"service\":\"STANDARD\",\"holdId\":\"hld_2fd30dc0c5faba21\"}",
+     "t": 1795508711535
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "cfc71b48-a620-41ab-9ad1-a6d161d5abde",
+     "t": 1795508711552
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "cfc71b48-a620-41ab-9ad1-a6d161d5abde",
+     "t": 1795508711552
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "1954b854-d921-4e43-9379-9839f3878585",
+     "t": 1795508711552
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508711552
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r09-chromium-repeat1",
+   "rowId": "r09",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r09"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "chicago"
+    },
+    "originLocode": {
+     "value": "USORD"
+    },
+    "destQuery": {
+     "value": "hong"
+    },
+    "destLocode": {
+     "value": "HKHKG"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "260"
+    },
+    "volumeCbm": {
+     "value": "0.9"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "INI-7781"
+    },
+    "consigneeName": {
+     "value": "Kowloon Semiconductor Ltd"
+    },
+    "goodsDescription": {
+     "value": "PCB assemblies"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "9500"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "9bbef19476623ca56c17da75fd57734dbf82530686043a6e491c6d71befe8f6e",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "11/27"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "55c8079ac96c6a4f6a94e3460c79e4006d62374cce6e9fc8b281938a3abc7627",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_45ac53d5ec34d329",
+   "value": "hld_45ac53d5ec34d329",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "ae37a7a566ce92dc806864b61e385460aa15db84e35409ac"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_740ca7825a6ba4bc\",\"offerId\":\"ofr_d40bd76c1d1a8c00\",\"service\":\"STANDARD\",\"holdId\":\"hld_45ac53d5ec34d329\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "43a2bae9-0fcd-4eca-9125-c5d1f7f89732",
+     "t": 1795508735048
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "43a2bae9-0fcd-4eca-9125-c5d1f7f89732",
+     "t": 1795508735048
+    },
+    {
+     "kind": "gen.random",
+     "hex": "061834785010c01b",
+     "b64": "Bhg0eFAQwBs=",
+     "t": 1795508735336
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c8200b5ca09f684e",
+     "b64": "yCALXKCfaE4=",
+     "t": 1795508735665
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "1fe0401b-adf6-4afb-93b2-96698d2c6ed2",
+     "t": 1795508735737
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7ab672c57afff41b",
+     "b64": "erZyxXr/9Bs=",
+     "t": 1795508735737
+    },
+    {
+     "kind": "gen.random",
+     "hex": "b710c1f92183179e",
+     "b64": "txDB+SGDF54=",
+     "t": 1795508736253
+    },
+    {
+     "kind": "gen.random",
+     "hex": "9bb04bacaaa7ee9d",
+     "b64": "m7BLrKqn7p0=",
+     "t": 1795508736756
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ad98c6c16d618c08",
+     "b64": "rZjGwW1hjAg=",
+     "t": 1795508737261
+    },
+    {
+     "kind": "gen.random",
+     "hex": "23af028cdd93d9f5",
+     "b64": "I68CjN2T2fU=",
+     "t": 1795508737570
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_740ca7825a6ba4bc\",\"offerId\":\"ofr_d40bd76c1d1a8c00\",\"service\":\"STANDARD\",\"holdId\":\"hld_45ac53d5ec34d329\"}",
+     "t": 1795508737584
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "4f036347-2c97-4bac-b6a1-7e3575508003",
+     "t": 1795508737599
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "4f036347-2c97-4bac-b6a1-7e3575508003",
+     "t": 1795508737599
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "8262a7e2-8d2e-444c-8435-115bbb050025",
+     "t": 1795508737599
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508737600
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r10-chromium",
+   "rowId": "r10",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r10"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "dubai"
+    },
+    "originLocode": {
+     "value": "AEJEA"
+    },
+    "destQuery": {
+     "value": "nhava"
+    },
+    "destLocode": {
+     "value": "INNSA"
+    },
+    "containerType": {
+     "value": "40GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1993"
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "INI-7790"
+    },
+    "consigneeName": {
+     "value": "Bharat Coatings Pvt Ltd"
+    },
+    "goodsDescription": {
+     "value": "Flammable liquid, n.o.s."
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "74462c1b7085f889693e117cbed89d5398f3b7051ae881cbc4620df290945294",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "01/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_85d67c4b441a0c3f",
+   "value": "hld_85d67c4b441a0c3f",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "4a2227881e03ec6a06b4114b5ddd02121a9f4d0393abe26f"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_5f6dab7f5c6ea376\",\"offerId\":\"ofr_853c3c1a2a3af8b3\",\"service\":\"ECONOMY\",\"holdId\":\"hld_85d67c4b441a0c3f\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "6f2acb27-6eef-48a0-a38e-5cc887924bc6",
+     "t": 1795508711856
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "6f2acb27-6eef-48a0-a38e-5cc887924bc6",
+     "t": 1795508711856
+    },
+    {
+     "kind": "gen.random",
+     "hex": "41cce74db42503be",
+     "b64": "QcznTbQlA74=",
+     "t": 1795508712139
+    },
+    {
+     "kind": "gen.random",
+     "hex": "e60dcf512f31f0de",
+     "b64": "5g3PUS8x8N4=",
+     "t": 1795508712458
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "58de8c3c-f2b8-4e43-b873-75af5a03716d",
+     "t": 1795508712600
+    },
+    {
+     "kind": "gen.random",
+     "hex": "b8d71daf20d6908f",
+     "b64": "uNcdryDWkI8=",
+     "t": 1795508712600
+    },
+    {
+     "kind": "gen.random",
+     "hex": "fddb42b0e05fa149",
+     "b64": "/dtCsOBfoUk=",
+     "t": 1795508713117
+    },
+    {
+     "kind": "gen.random",
+     "hex": "3b5706d987fb8d30",
+     "b64": "O1cG2Yf7jTA=",
+     "t": 1795508713621
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f24e8c269c43d328",
+     "b64": "8k6MJpxD0yg=",
+     "t": 1795508713934
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_5f6dab7f5c6ea376\",\"offerId\":\"ofr_853c3c1a2a3af8b3\",\"service\":\"ECONOMY\",\"holdId\":\"hld_85d67c4b441a0c3f\"}",
+     "t": 1795508713947
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ce0b9202-2b67-419d-863e-e440ffcd0193",
+     "t": 1795508713963
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "ce0b9202-2b67-419d-863e-e440ffcd0193",
+     "t": 1795508713963
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ec43a0f4-f029-4159-a738-e171b5116938",
+     "t": 1795508713963
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508713964
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r10-chromium-repeat1",
+   "rowId": "r10",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r10"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "dubai"
+    },
+    "originLocode": {
+     "value": "AEJEA"
+    },
+    "destQuery": {
+     "value": "nhava"
+    },
+    "destLocode": {
+     "value": "INNSA"
+    },
+    "containerType": {
+     "value": "40GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1993"
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "INI-7790"
+    },
+    "consigneeName": {
+     "value": "Bharat Coatings Pvt Ltd"
+    },
+    "goodsDescription": {
+     "value": "Flammable liquid, n.o.s."
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "74462c1b7085f889693e117cbed89d5398f3b7051ae881cbc4620df290945294",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "01/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_81011ae87ac6168c",
+   "value": "hld_81011ae87ac6168c",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "bf81dc068c9d2f2c81734e2507e446601c746782344b5927"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_85b15a281f4d2e2b\",\"offerId\":\"ofr_a5ec45f20a097989\",\"service\":\"ECONOMY\",\"holdId\":\"hld_81011ae87ac6168c\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "e8439ae1-354f-41e6-898a-30ca35806338",
+     "t": 1795508735346
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "e8439ae1-354f-41e6-898a-30ca35806338",
+     "t": 1795508735346
+    },
+    {
+     "kind": "gen.random",
+     "hex": "95e4491d49af3d8a",
+     "b64": "leRJHUmvPYo=",
+     "t": 1795508735629
+    },
+    {
+     "kind": "gen.random",
+     "hex": "e488444a5b8345da",
+     "b64": "5IhESluDRdo=",
+     "t": 1795508735947
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "10512c97-e689-43c3-8bd1-a164609b11ce",
+     "t": 1795508736090
+    },
+    {
+     "kind": "gen.random",
+     "hex": "5d18c3fecd9a77f6",
+     "b64": "XRjD/s2ad/Y=",
+     "t": 1795508736091
+    },
+    {
+     "kind": "gen.random",
+     "hex": "30bd20c50355ec65",
+     "b64": "ML0gxQNV7GU=",
+     "t": 1795508736606
+    },
+    {
+     "kind": "gen.random",
+     "hex": "384e8827854d6b50",
+     "b64": "OE6IJ4VNa1A=",
+     "t": 1795508737108
+    },
+    {
+     "kind": "gen.random",
+     "hex": "39f429b7c040fc8a",
+     "b64": "OfQpt8BA/Io=",
+     "t": 1795508737612
+    },
+    {
+     "kind": "gen.random",
+     "hex": "802ffc2d1c32e093",
+     "b64": "gC/8LRwy4JM=",
+     "t": 1795508737921
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_85b15a281f4d2e2b\",\"offerId\":\"ofr_a5ec45f20a097989\",\"service\":\"ECONOMY\",\"holdId\":\"hld_81011ae87ac6168c\"}",
+     "t": 1795508737937
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "cd8e233a-fb35-4dbb-9d84-9155bd014a6a",
+     "t": 1795508737952
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "cd8e233a-fb35-4dbb-9d84-9155bd014a6a",
+     "t": 1795508737952
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6a809d5f-0892-400f-ace8-ebb327b2b16a",
+     "t": 1795508737952
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508737952
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r11-chromium",
+   "rowId": "r11",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r11"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "hamburg"
+    },
+    "destLocode": {
+     "value": "DEHAM"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "4"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88170"
+    },
+    "consigneeName": {
+     "value": "Hanse Maschinenbau AG"
+    },
+    "goodsDescription": {
+     "value": "CNC machine tools"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "250,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-88170.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_532c4e3f7365902a",
+   "value": "hld_532c4e3f7365902a",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "52da5327e58a3ac35c72b7adbe36821eb04a5e043e4e7f7a"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_8b514dc11cd9d9eb\",\"offerId\":\"ofr_e8605d2d468103f2\",\"service\":\"EXPRESS\",\"holdId\":\"hld_532c4e3f7365902a\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "0b322ef8-d282-4055-91d0-d16512d43fa9",
+     "t": 1795508712570
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "0b322ef8-d282-4055-91d0-d16512d43fa9",
+     "t": 1795508712570
+    },
+    {
+     "kind": "gen.random",
+     "hex": "e0bea800e60e898b",
+     "b64": "4L6oAOYOiYs=",
+     "t": 1795508712853
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c14ed6e3caf417b5",
+     "b64": "wU7W48r0F7U=",
+     "t": 1795508713175
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "8195eb94-4d32-4dc4-9d36-82e13116bff1",
+     "t": 1795508713261
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6a683d94fab47d7e",
+     "b64": "amg9lPq0fX4=",
+     "t": 1795508713261
+    },
+    {
+     "kind": "gen.random",
+     "hex": "0aff217f56acce72",
+     "b64": "Cv8hf1asznI=",
+     "t": 1795508713779
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7f8fc5a8036e5351",
+     "b64": "f4/FqANuU1E=",
+     "t": 1795508714284
+    },
+    {
+     "kind": "gen.random",
+     "hex": "8b27158cba20d173",
+     "b64": "iycVjLog0XM=",
+     "t": 1795508714787
+    },
+    {
+     "kind": "gen.random",
+     "hex": "687f2c15001c1eae",
+     "b64": "aH8sFQAcHq4=",
+     "t": 1795508715096
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_8b514dc11cd9d9eb\",\"offerId\":\"ofr_e8605d2d468103f2\",\"service\":\"EXPRESS\",\"holdId\":\"hld_532c4e3f7365902a\"}",
+     "t": 1795508715109
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r11-chromium-repeat1",
+   "rowId": "r11",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r11"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "hamburg"
+    },
+    "destLocode": {
+     "value": "DEHAM"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "4"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88170"
+    },
+    "consigneeName": {
+     "value": "Hanse Maschinenbau AG"
+    },
+    "goodsDescription": {
+     "value": "CNC machine tools"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "250,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-88170.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_dbe906ffa3ef48ff",
+   "value": "hld_dbe906ffa3ef48ff",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "322178025e8697928af084209f94e5df75c57624338cf73d"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_61a1c6a447f41132\",\"offerId\":\"ofr_f7d9d6d12d484e37\",\"service\":\"EXPRESS\",\"holdId\":\"hld_dbe906ffa3ef48ff\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "7cdf09b7-51f1-49c4-8bc0-203eee93fc28",
+     "t": 1795508737784
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "7cdf09b7-51f1-49c4-8bc0-203eee93fc28",
+     "t": 1795508737784
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7918906ad789c6c8",
+     "b64": "eRiQateJxsg=",
+     "t": 1795508738068
+    },
+    {
+     "kind": "gen.random",
+     "hex": "1dbbc835dec8f61c",
+     "b64": "HbvINd7I9hw=",
+     "t": 1795508738383
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "87954718-19cc-4d60-93b7-3fb4b8fe2336",
+     "t": 1795508738493
+    },
+    {
+     "kind": "gen.random",
+     "hex": "8e56a0125374b894",
+     "b64": "jlagElN0uJQ=",
+     "t": 1795508738493
+    },
+    {
+     "kind": "gen.random",
+     "hex": "4983083a7f56f950",
+     "b64": "SYMIOn9W+VA=",
+     "t": 1795508739010
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7d2d02984f9d7553",
+     "b64": "fS0CmE+ddVM=",
+     "t": 1795508739513
+    },
+    {
+     "kind": "gen.random",
+     "hex": "3c30fa694602eb87",
+     "b64": "PDD6aUYC64c=",
+     "t": 1795508740017
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c410d6245b55fbee",
+     "b64": "xBDWJFtV++4=",
+     "t": 1795508740343
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_61a1c6a447f41132\",\"offerId\":\"ofr_f7d9d6d12d484e37\",\"service\":\"EXPRESS\",\"holdId\":\"hld_dbe906ffa3ef48ff\"}",
+     "t": 1795508740356
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r12-chromium",
+   "rowId": "r12",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r12"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "santos"
+    },
+    "originLocode": {
+     "value": "BRSSZ"
+    },
+    "destQuery": {
+     "value": "antwerp"
+    },
+    "destLocode": {
+     "value": "BEANR"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1200"
+    },
+    "volumeCbm": {
+     "value": "4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5560"
+    },
+    "consigneeName": {
+     "value": "Antwerp Coffee Roasters NV"
+    },
+    "goodsDescription": {
+     "value": "Green coffee beans"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6198350527e2bbb5e686764c5b9ce5c79b533e4eab13b4008caa39d9843866f9",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "06/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_85776738b20a1ae9",
+   "value": "hld_85776738b20a1ae9",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "d74f602932f0bc02b8b7672a43feb62d249c73603af46d89"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_2d315383a279bc6d\",\"offerId\":\"ofr_7e150fe1c0c3d63b\",\"service\":\"STANDARD\",\"holdId\":\"hld_85776738b20a1ae9\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "597b48d3-008c-4abe-b575-0b7a8f444f3d",
+     "t": 1795508713419
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "597b48d3-008c-4abe-b575-0b7a8f444f3d",
+     "t": 1795508713420
+    },
+    {
+     "kind": "gen.random",
+     "hex": "3513c1fa1d097885",
+     "b64": "NRPB+h0JeIU=",
+     "t": 1795508713701
+    },
+    {
+     "kind": "gen.random",
+     "hex": "2c09999e42351b83",
+     "b64": "LAmZnkI1G4M=",
+     "t": 1795508714021
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "bd3e2a0f-540e-4056-b95e-470f15169ec4",
+     "t": 1795508714112
+    },
+    {
+     "kind": "gen.random",
+     "hex": "253b3305ca64c193",
+     "b64": "JTszBcpkwZM=",
+     "t": 1795508714112
+    },
+    {
+     "kind": "gen.random",
+     "hex": "d5f6fe31e0688bec",
+     "b64": "1fb+MeBoi+w=",
+     "t": 1795508714628
+    },
+    {
+     "kind": "gen.random",
+     "hex": "73a7437fb7edc66b",
+     "b64": "c6dDf7ftxms=",
+     "t": 1795508715139
+    },
+    {
+     "kind": "gen.random",
+     "hex": "922921a9040b06ca",
+     "b64": "kikhqQQLBso=",
+     "t": 1795508715446
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_2d315383a279bc6d\",\"offerId\":\"ofr_7e150fe1c0c3d63b\",\"service\":\"STANDARD\",\"holdId\":\"hld_85776738b20a1ae9\"}",
+     "t": 1795508715460
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "1b8f4a4d-f7ff-447c-81be-8bb88817e05c",
+     "t": 1795508715476
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "1b8f4a4d-f7ff-447c-81be-8bb88817e05c",
+     "t": 1795508715477
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "66acedd3-8b6b-4597-92b8-6f092f5ad032",
+     "t": 1795508715477
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508715477
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r12-chromium-repeat1",
+   "rowId": "r12",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r12"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "santos"
+    },
+    "originLocode": {
+     "value": "BRSSZ"
+    },
+    "destQuery": {
+     "value": "antwerp"
+    },
+    "destLocode": {
+     "value": "BEANR"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "1200"
+    },
+    "volumeCbm": {
+     "value": "4"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "NW-5560"
+    },
+    "consigneeName": {
+     "value": "Antwerp Coffee Roasters NV"
+    },
+    "goodsDescription": {
+     "value": "Green coffee beans"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "6198350527e2bbb5e686764c5b9ce5c79b533e4eab13b4008caa39d9843866f9",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "06/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5560.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_32d004ac3d3d558f",
+   "value": "hld_32d004ac3d3d558f",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "dcf41c775005a1fc03e80cced845d231be20093d135e098b"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_27d43f7f598502c4\",\"offerId\":\"ofr_ada30466394212fa\",\"service\":\"STANDARD\",\"holdId\":\"hld_32d004ac3d3d558f\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "c2d04f4c-1a6e-437a-a705-14ceb5d48104",
+     "t": 1795508738595
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "c2d04f4c-1a6e-437a-a705-14ceb5d48104",
+     "t": 1795508738595
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ca290f89a20bea22",
+     "b64": "yikPiaIL6iI=",
+     "t": 1795508738881
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ea80bca951d5e1e9",
+     "b64": "6oC8qVHV4ek=",
+     "t": 1795508739177
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "a2e60507-ac88-4ec5-b493-54ac7e979b57",
+     "t": 1795508739286
+    },
+    {
+     "kind": "gen.random",
+     "hex": "9134ef22915c1939",
+     "b64": "kTTvIpFcGTk=",
+     "t": 1795508739286
+    },
+    {
+     "kind": "gen.random",
+     "hex": "24e6ea8effeea4d5",
+     "b64": "JObqjv/upNU=",
+     "t": 1795508739803
+    },
+    {
+     "kind": "gen.random",
+     "hex": "1d6242b2d07fadd1",
+     "b64": "HWJCstB/rdE=",
+     "t": 1795508740307
+    },
+    {
+     "kind": "gen.random",
+     "hex": "839fa0f2cc2387a1",
+     "b64": "g5+g8swjh6E=",
+     "t": 1795508740620
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_27d43f7f598502c4\",\"offerId\":\"ofr_ada30466394212fa\",\"service\":\"STANDARD\",\"holdId\":\"hld_32d004ac3d3d558f\"}",
+     "t": 1795508740635
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "5f6878d7-ff93-49ad-ba99-d02bd05ee349",
+     "t": 1795508740678
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "5f6878d7-ff93-49ad-ba99-d02bd05ee349",
+     "t": 1795508740679
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "2f914f26-83b4-4275-bdf8-c9078a80ec02",
+     "t": 1795508740679
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508740679
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r13-chromium",
+   "rowId": "r13",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r13"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "2500"
+    },
+    "volumeCbm": {
+     "value": "7.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "NW-5571"
+    },
+    "consigneeName": {
+     "value": "Rotterdam Rattan BV"
+    },
+    "goodsDescription": {
+     "value": "Garden furniture"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "67e7df90a31a25cd76cf410f6366ead251ca94e5efcca83fad20e440a1c42978",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "02/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "6b3c238ebcf1f3c07cf0e556faa82c6b8fe96840ff4b6b7e9962a2d855843a0b",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-photo.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_dc826305b04529ef",
+   "value": "hld_dc826305b04529ef",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "1b97d6e0b926fe710f0c6e93721f1a5735c95da2b865647a"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_f8f6b87c102cd850\",\"offerId\":\"ofr_7acf87e44712e687\",\"service\":\"ECONOMY\",\"holdId\":\"hld_dc826305b04529ef\"}"
+    },
+    {
+     "ref": "resp:POST /bff/v2/offers/{}/hold#0:body$.holdId",
+     "how": "equal",
+     "value": "hld_dc826305b04529ef"
+    },
+    {
+     "ref": "resp:POST /bff/v2/offers/{}/hold#0:body$.bookingUrl",
+     "how": "source contains value",
+     "value": "/portal/bookings/new?hold=hld_dc826305b04529ef"
+    },
+    {
+     "ref": "resp:POST /bff/v2/offers/{}/hold#0:json",
+     "how": "source contains value",
+     "value": "{\"holdId\":\"hld_dc826305b04529ef\",\"expiresAt\":\"2026-11-24T08:45:17.197Z\",\"bookingUrl\":\"/portal/bookings/new?hold=hld_dc826305b04529ef\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "fd9d462b-98c1-4706-8184-6509c94737d2",
+     "t": 1795508714654
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "fd9d462b-98c1-4706-8184-6509c94737d2",
+     "t": 1795508714654
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f6cfd8db9656f329",
+     "b64": "9s/Y25ZW8yk=",
+     "t": 1795508714934
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ec436cdf3c496c86",
+     "b64": "7ENs3zxJbIY=",
+     "t": 1795508715254
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "17b68589-b862-455f-a8ce-926580b16ac7",
+     "t": 1795508715363
+    },
+    {
+     "kind": "gen.random",
+     "hex": "fd2d8e8e1c3440ed",
+     "b64": "/S2Ojhw0QO0=",
+     "t": 1795508715363
+    },
+    {
+     "kind": "gen.random",
+     "hex": "5b5ebefd4a896364",
+     "b64": "W16+/UqJY2Q=",
+     "t": 1795508715881
+    },
+    {
+     "kind": "gen.random",
+     "hex": "919437eb2f5ae2bb",
+     "b64": "kZQ36y9a4rs=",
+     "t": 1795508716383
+    },
+    {
+     "kind": "gen.random",
+     "hex": "9acf415ecee0ec69",
+     "b64": "ms9BXs7g7Gk=",
+     "t": 1795508716887
+    },
+    {
+     "kind": "gen.random",
+     "hex": "643dda1e6328be3a",
+     "b64": "ZD3aHmMovjo=",
+     "t": 1795508717196
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_f8f6b87c102cd850\",\"offerId\":\"ofr_7acf87e44712e687\",\"service\":\"ECONOMY\",\"holdId\":\"hld_dc826305b04529ef\"}",
+     "t": 1795508717212
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "4189c951-2c48-42a6-a904-70a0ce239536",
+     "t": 1795508717228
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "4189c951-2c48-42a6-a904-70a0ce239536",
+     "t": 1795508717228
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "e3044cca-53e1-4ab1-aab1-7bf40b2a8b4e",
+     "t": 1795508717228
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508717228
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r13-chromium-repeat1",
+   "rowId": "r13",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r13"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "2500"
+    },
+    "volumeCbm": {
+     "value": "7.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "NW-5571"
+    },
+    "consigneeName": {
+     "value": "Rotterdam Rattan BV"
+    },
+    "goodsDescription": {
+     "value": "Garden furniture"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "67e7df90a31a25cd76cf410f6366ead251ca94e5efcca83fad20e440a1c42978",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "02/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "6b3c238ebcf1f3c07cf0e556faa82c6b8fe96840ff4b6b7e9962a2d855843a0b",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-photo.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_7664cbc0c0a1944d",
+   "value": "hld_7664cbc0c0a1944d",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "3790ecde26811034d7b4ea82a01bb74eb7fba37bae8b40f0"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_898f888b8b8d2aa7\",\"offerId\":\"ofr_dcd6dea1a0feeea9\",\"service\":\"ECONOMY\",\"holdId\":\"hld_7664cbc0c0a1944d\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "cdf509c1-ee68-49da-bc1b-b92d19a6f189",
+     "t": 1795508740167
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "cdf509c1-ee68-49da-bc1b-b92d19a6f189",
+     "t": 1795508740167
+    },
+    {
+     "kind": "gen.random",
+     "hex": "473d0e7734421b0d",
+     "b64": "Rz0OdzRCGw0=",
+     "t": 1795508740446
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c2eed0ac770356fa",
+     "b64": "wu7QrHcDVvo=",
+     "t": 1795508740772
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "cc77b5e2-1b11-4164-8bf5-8b7a90a7eab1",
+     "t": 1795508740891
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f9d58b661e23e6f3",
+     "b64": "+dWLZh4j5vM=",
+     "t": 1795508740891
+    },
+    {
+     "kind": "gen.random",
+     "hex": "ae4b1aa3a2258b3e",
+     "b64": "rksao6Iliz4=",
+     "t": 1795508741408
+    },
+    {
+     "kind": "gen.random",
+     "hex": "4b42e4cb479cfaea",
+     "b64": "S0Lky0ec+uo=",
+     "t": 1795508741910
+    },
+    {
+     "kind": "gen.random",
+     "hex": "e7252ef48f29fd51",
+     "b64": "5yUu9I8p/VE=",
+     "t": 1795508742414
+    },
+    {
+     "kind": "gen.random",
+     "hex": "71e0f392ccae9cad",
+     "b64": "ceDzksyunK0=",
+     "t": 1795508742724
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_898f888b8b8d2aa7\",\"offerId\":\"ofr_dcd6dea1a0feeea9\",\"service\":\"ECONOMY\",\"holdId\":\"hld_7664cbc0c0a1944d\"}",
+     "t": 1795508742738
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "2fef5fe2-85fb-426a-8a24-295cda5b1a5e",
+     "t": 1795508742755
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "2fef5fe2-85fb-426a-8a24-295cda5b1a5e",
+     "t": 1795508742755
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "c2475fc7-72ce-4bbf-b90c-623ac1a74e03",
+     "t": 1795508742755
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508742755
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r14-chromium",
+   "rowId": "r14",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r14"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "75"
+    },
+    "volumeCbm": {
+     "value": "0.6"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5580"
+    },
+    "consigneeName": {
+     "value": "Lakeside Optics Inc."
+    },
+    "goodsDescription": {
+     "value": "Camera lenses"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "7,300.25"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "09/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5580.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_487ccb44a0e89c64",
+   "value": "hld_487ccb44a0e89c64",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "51d39ad3b6e330f57f0e1f617baf22b6b222dd28d8486002"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_7a52b949314fc309\",\"offerId\":\"ofr_5088262eaef0d704\",\"service\":\"EXPRESS\",\"holdId\":\"hld_487ccb44a0e89c64\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "b37e83ed-184c-458c-946b-dc986f82c0f4",
+     "t": 1795508715889
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "b37e83ed-184c-458c-946b-dc986f82c0f4",
+     "t": 1795508715889
+    },
+    {
+     "kind": "gen.random",
+     "hex": "261ed1220ffc4276",
+     "b64": "Jh7RIg/8QnY=",
+     "t": 1795508716171
+    },
+    {
+     "kind": "gen.random",
+     "hex": "b098514075d5a2a0",
+     "b64": "sJhRQHXVoqA=",
+     "t": 1795508716489
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ecdd070d-5a68-421d-9b2f-b736996f9090",
+     "t": 1795508716599
+    },
+    {
+     "kind": "gen.random",
+     "hex": "a17816dba27af271",
+     "b64": "oXgW26J68nE=",
+     "t": 1795508716599
+    },
+    {
+     "kind": "gen.random",
+     "hex": "3b7296b1536d8a0f",
+     "b64": "O3KWsVNtig8=",
+     "t": 1795508717114
+    },
+    {
+     "kind": "gen.random",
+     "hex": "c5082e1a72a8a97f",
+     "b64": "xQguGnKoqX8=",
+     "t": 1795508717618
+    },
+    {
+     "kind": "gen.random",
+     "hex": "7bde54f8b7bdffed",
+     "b64": "e95U+Le9/+0=",
+     "t": 1795508718122
+    },
+    {
+     "kind": "gen.random",
+     "hex": "834864e8e79ca797",
+     "b64": "g0hk6Oecp5c=",
+     "t": 1795508718431
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_7a52b949314fc309\",\"offerId\":\"ofr_5088262eaef0d704\",\"service\":\"EXPRESS\",\"holdId\":\"hld_487ccb44a0e89c64\"}",
+     "t": 1795508718446
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "3f5d0a45-8bac-4288-9ced-03f9960be0fa",
+     "t": 1795508718463
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "3f5d0a45-8bac-4288-9ced-03f9960be0fa",
+     "t": 1795508718463
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "62c2450a-d01b-4bd0-a041-6728cdb1f657",
+     "t": 1795508718463
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508718463
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r14-chromium-repeat1",
+   "rowId": "r14",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r14"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "75"
+    },
+    "volumeCbm": {
+     "value": "0.6"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5580"
+    },
+    "consigneeName": {
+     "value": "Lakeside Optics Inc."
+    },
+    "goodsDescription": {
+     "value": "Camera lenses"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "7,300.25"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "acd08f29a41f2e55ab0c4f774b1562b03ff01a905ed5b100f4facd43af572b1b",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "09/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "DECLINED"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "ci-5580.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_d2e914ab952ca8f2",
+   "value": "hld_d2e914ab952ca8f2",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "efd644b94fbbb9c0a52babc37c0b13c9d6346ef84d55671c"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_abfb336c06750e59\",\"offerId\":\"ofr_f8a985bcb66080d9\",\"service\":\"EXPRESS\",\"holdId\":\"hld_d2e914ab952ca8f2\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "398abc75-ae63-4f59-9edf-17fe754e0ece",
+     "t": 1795508740675
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "398abc75-ae63-4f59-9edf-17fe754e0ece",
+     "t": 1795508740675
+    },
+    {
+     "kind": "gen.random",
+     "hex": "bed220f0750af623",
+     "b64": "vtIg8HUK9iM=",
+     "t": 1795508740962
+    },
+    {
+     "kind": "gen.random",
+     "hex": "54a3fd85a3dcf92b",
+     "b64": "VKP9haPc+Ss=",
+     "t": 1795508741261
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "359caa37-3f47-41d9-aa1d-908469e2c3d1",
+     "t": 1795508741368
+    },
+    {
+     "kind": "gen.random",
+     "hex": "10089c3ec5152bfb",
+     "b64": "EAicPsUVK/s=",
+     "t": 1795508741368
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6372da7ae7a74bdb",
+     "b64": "Y3LaeuenS9s=",
+     "t": 1795508741883
+    },
+    {
+     "kind": "gen.random",
+     "hex": "080b9bfb65c78abe",
+     "b64": "CAub+2XHir4=",
+     "t": 1795508742388
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f586a16cbd400485",
+     "b64": "9YahbL1ABIU=",
+     "t": 1795508742684
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_abfb336c06750e59\",\"offerId\":\"ofr_f8a985bcb66080d9\",\"service\":\"EXPRESS\",\"holdId\":\"hld_d2e914ab952ca8f2\"}",
+     "t": 1795508742697
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b3751f21-2e7d-47dd-b455-69a4d008bd29",
+     "t": 1795508742715
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "__pg_muid",
+     "value": "b3751f21-2e7d-47dd-b455-69a4d008bd29",
+     "t": 1795508742715
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6ea8e958-7fd6-4872-a07f-19a0bb04277e",
+     "t": 1795508742715
+    },
+    {
+     "kind": "frame.message",
+     "origin": "http://127.0.0.1:4712",
+     "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+     "t": 1795508742716
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r15-chromium",
+   "rowId": "r15",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r15"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "antw"
+    },
+    "originLocode": {
+     "value": "BEANR"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "PO-88201"
+    },
+    "consigneeName": {
+     "value": "Ningbo Chem Imports"
+    },
+    "goodsDescription": {
+     "value": "Laboratory glassware"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24022"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-24022-b.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_f760720a20a1bcd6",
+   "value": "hld_f760720a20a1bcd6",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "d6ff1b1b31742fad4d1a815ed245e06a1e646b243aa01d6e"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_937db189b496708a\",\"offerId\":\"ofr_8866720e45292aeb\",\"service\":\"ECONOMY\",\"holdId\":\"hld_f760720a20a1bcd6\"}"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "1deee125-4c13-46fa-83ff-a4e20cf01254",
+     "t": 1795508716705
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "1deee125-4c13-46fa-83ff-a4e20cf01254",
+     "t": 1795508716706
+    },
+    {
+     "kind": "gen.random",
+     "hex": "3d598b39c21bdfd6",
+     "b64": "PVmLOcIb39Y=",
+     "t": 1795508716996
+    },
+    {
+     "kind": "gen.random",
+     "hex": "0579488fe9788b34",
+     "b64": "BXlIj+l4izQ=",
+     "t": 1795508717321
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b924ff2f-e9be-4e16-9fcd-376416b5b491",
+     "t": 1795508717429
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6174b430d018df82",
+     "b64": "YXS0MNAY34I=",
+     "t": 1795508717429
+    },
+    {
+     "kind": "gen.random",
+     "hex": "727674e206d58ff6",
+     "b64": "cnZ04gbVj/Y=",
+     "t": 1795508717946
+    },
+    {
+     "kind": "gen.random",
+     "hex": "f7b6b9d3cbf2be92",
+     "b64": "97a508vyvpI=",
+     "t": 1795508718448
+    },
+    {
+     "kind": "gen.random",
+     "hex": "285bca55ab011c4e",
+     "b64": "KFvKVasBHE4=",
+     "t": 1795508718762
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_937db189b496708a\",\"offerId\":\"ofr_8866720e45292aeb\",\"service\":\"ECONOMY\",\"holdId\":\"hld_f760720a20a1bcd6\"}",
+     "t": 1795508718778
+    }
+   ]
+  },
+  {
+   "runId": "quote-and-book-quote-and-book-shipment-r15-chromium-repeat1",
+   "rowId": "r15",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r15"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "antw"
+    },
+    "originLocode": {
+     "value": "BEANR"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "20GP"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "EXW"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "PO-88201"
+    },
+    "consigneeName": {
+     "value": "Ningbo Chem Imports"
+    },
+    "goodsDescription": {
+     "value": "Laboratory glassware"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24022"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-24022-b.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2adafe48a72bff9c",
+   "value": "hld_2adafe48a72bff9c",
+   "siblings": {
+    "path[0]": "portal",
+    "path[1]": "bookings",
+    "path[2]": "new",
+    "cookie.fp_sess": "4df433e28252ed7d4e50d48bd05558caa5b0af6c08185f59"
+   },
+   "related": [
+    {
+     "ref": "event:storage:session.fp.lastQuote",
+     "how": "source contains value",
+     "value": "{\"quoteRequestId\":\"qr_bd0a839b0fba60f9\",\"offerId\":\"ofr_981569af34a6ef5c\",\"service\":\"ECONOMY\",\"holdId\":\"hld_2adafe48a72bff9c\"}"
+    },
+    {
+     "ref": "req:POST /bff/v2/offers/{}/hold#0:path[0]",
+     "how": "value contains source",
+     "value": "bff"
+    },
+    {
+     "ref": "req:GET /bff/v2/quote-requests/{}#0:path[0]",
+     "how": "value contains source",
+     "value": "bff"
+    },
+    {
+     "ref": "resp:POST /bff/v2/quote-requests#0:location.path[0]",
+     "how": "value contains source",
+     "value": "bff"
+    },
+    {
+     "ref": "req:POST /bff/v2/quote-requests#0:path[0]",
+     "how": "value contains source",
+     "value": "bff"
+    },
+    {
+     "ref": "req:GET /bff/v2/locations#1:path[0]",
+     "how": "value contains source",
+     "value": "bff"
+    },
+    {
+     "ref": "req:GET /bff/v2/locations#0:path[0]",
+     "how": "value contains source",
+     "value": "bff"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "1f1fc641-40c9-40aa-9123-30c945d58818",
+     "t": 1795508741087
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "fp.deviceId",
+     "value": "1f1fc641-40c9-40aa-9123-30c945d58818",
+     "t": 1795508741087
+    },
+    {
+     "kind": "gen.random",
+     "hex": "d91ec53876f90649",
+     "b64": "2R7FOHb5Bkk=",
+     "t": 1795508741366
+    },
+    {
+     "kind": "gen.random",
+     "hex": "a3e58a8ad93250e7",
+     "b64": "o+WKitkyUOc=",
+     "t": 1795508741687
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b14aeb58-a1b0-4b36-b40e-cc194392641e",
+     "t": 1795508741795
+    },
+    {
+     "kind": "gen.random",
+     "hex": "0e904578f06a53b6",
+     "b64": "DpBFePBqU7Y=",
+     "t": 1795508741795
+    },
+    {
+     "kind": "gen.random",
+     "hex": "6e0231e6d19cbfae",
+     "b64": "bgIx5tGcv64=",
+     "t": 1795508742313
+    },
+    {
+     "kind": "gen.random",
+     "hex": "626da9ed851d6ef6",
+     "b64": "Ym2p7YUdbvY=",
+     "t": 1795508742817
+    },
+    {
+     "kind": "gen.random",
+     "hex": "fde49a38d041377c",
+     "b64": "/eSaONBBN3w=",
+     "t": 1795508743130
+    },
+    {
+     "kind": "storage.set",
+     "area": "session",
+     "key": "fp.lastQuote",
+     "value": "{\"quoteRequestId\":\"qr_bd0a839b0fba60f9\",\"offerId\":\"ofr_981569af34a6ef5c\",\"service\":\"ECONOMY\",\"holdId\":\"hld_2adafe48a72bff9c\"}",
+     "t": 1795508743154
+    }
+   ]
+  }
+ ],
+ "reason": "no heuristic explains it (unexplained)"
+}

@@ -1,0 +1,3320 @@
+{
+ "item": "existing patient: book then reschedule or cancel > {changeAction} — {row}|POST /api/v1/appointments/{}/{}#0|body$.reasonCode",
+ "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+ "stepId": "POST /api/v1/appointments/{}/{}#0",
+ "field": "body$.reasonCode",
+ "runs": [
+  {
+   "runId": "change-appointment-existin-06a09-r10-bcx-specialist-followup",
+   "rowId": "r10-bcx-specialist-followup",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r10-bcx-specialist-followup"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Ethan"
+    },
+    "lastName": {
+     "value": "Brooks"
+    },
+    "dob": {
+     "value": "06/21/1999"
+    },
+    "sex": {
+     "value": "Other"
+    },
+    "phone": {
+     "value": "312 555 0193"
+    },
+    "email": {
+     "value": "ethan.brooks@example.net"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "BCX1002938475618"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 8
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Eczema treatment review"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Nguyen"
+    },
+    "searchDob": {
+     "value": "11/19/1962"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Clinic initiated"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$50.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": "Waived"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_dgsf4fLE3l2c/cancel",
+   "value": "clinic_initiated",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_dgsf4fLE3l2c",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "yjVeNqKFFVTOesr2uaOjlamcnb5i46mHsGs3m9jPDXo",
+    "header.if-match": "W/\"apt_dgsf4fLE3l2c.2\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "t92uL65IeEBIU3asPuORiGKQa8tsytqiXe6hoGN69cg",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "9108df80-6fad-4b42-b8c8-4f2592a2e493"
+   },
+   "related": [],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "5bd8efca-cd21-4d16-8d0b-51bf211df754",
+     "t": 1795503806624
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "744bad48-ece1-4092-a3df-14daa94d646b",
+     "t": 1795503806687
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9b85a9ac-eebe-42f9-bccf-d9d5dfadebb7",
+     "t": 1795503807077
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ae57ba85-856e-4293-91aa-7e60f74146b9",
+     "t": 1795503807569
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b50c03ed-d19d-47b7-9f70-b3920d49d5ae",
+     "t": 1795503807570
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_p9Rt2mXe4A\",\"name\":\"Thomas Nguyen\",\"mrn\":\"HC1048002\"}]",
+     "t": 1795503807585
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "eed11593-4c77-4ab3-8672-dd9cc4601366",
+     "t": 1795503807636
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "cef3b595-030c-4bf0-8504-a4f236c58978",
+     "t": 1795503807636
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "76c4f8b5-0a63-4488-96bd-04124beb5fd2",
+     "t": 1795503807637
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "03867aaa-6c29-4e04-8552-fa6fd6b635ab",
+     "t": 1795503807671
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6ea1253a-012a-4ab3-b62c-37a879286572",
+     "t": 1795503807704
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "fcff7b9e-6481-481e-a1c8-1142f840f298",
+     "t": 1795503807771
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "727917cc-d081-44d2-80d8-9537d3a41172",
+     "t": 1795503807785
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "a8278d52-b285-434c-aba8-53747d22cb1a",
+     "t": 1795503807871
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "fa964ff3-8c87-46d3-8585-88ed5c1eadb8",
+     "t": 1795503807885
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b3ee8824-785e-4d78-9977-08b96e432038",
+     "t": 1795503808888
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "4dbae6d4-9b94-4ef5-ad32-574c35b0605f",
+     "t": 1795503809891
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "60386b2d-341a-483a-9195-121f65643ba0",
+     "t": 1795503810894
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9108df80-6fad-4b42-b8c8-4f2592a2e493",
+     "t": 1795503811253
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-06a09-r10-bcx-specialist-followup-repeat1",
+   "rowId": "r10-bcx-specialist-followup",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r10-bcx-specialist-followup"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Ethan"
+    },
+    "lastName": {
+     "value": "Brooks"
+    },
+    "dob": {
+     "value": "06/21/1999"
+    },
+    "sex": {
+     "value": "Other"
+    },
+    "phone": {
+     "value": "312 555 0193"
+    },
+    "email": {
+     "value": "ethan.brooks@example.net"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "BCX1002938475618"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 8
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Eczema treatment review"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Nguyen"
+    },
+    "searchDob": {
+     "value": "11/19/1962"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Clinic initiated"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$50.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": "Waived"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_ObMBPSERw2gY/cancel",
+   "value": "clinic_initiated",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_ObMBPSERw2gY",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "NgN_lELRBunEqu12plEaMDtDj1W12dEPwZ1pPcAGMfg",
+    "header.if-match": "W/\"apt_ObMBPSERw2gY.2\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "qodwzn2FLS7NCy0bSJxMeR6lM1ZwLMlIVkv-70DSTiA",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "a1bfd554-3b5f-4714-9454-5db6b9303bbf"
+   },
+   "related": [],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "3bcd316b-e5f4-4f77-92b8-d5d4bc987735",
+     "t": 1795503827670
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "f74583f3-ac2b-404b-a20b-787d518e6f61",
+     "t": 1795503827734
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "8dae70be-97b4-4bb9-87a6-a1fe60550d22",
+     "t": 1795503828124
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7fde0a12-a07d-40e0-9667-6e4dcc733ff7",
+     "t": 1795503828616
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7e2fe9e9-838b-4cfb-b6a1-f071a0f68837",
+     "t": 1795503828616
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_p9Rt2mXe4A\",\"name\":\"Thomas Nguyen\",\"mrn\":\"HC1048002\"}]",
+     "t": 1795503828632
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "47e61203-7fad-4c93-a6b6-1a35d87d6714",
+     "t": 1795503828683
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "c5026fca-ddda-45be-bc3f-7350a81ec2b7",
+     "t": 1795503828683
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "355d4dde-5c55-443e-866c-893c36eb6897",
+     "t": 1795503828684
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "494ef4e4-bfdf-4dfe-9f34-67cd93ad20ca",
+     "t": 1795503828716
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9eac1624-f8d1-47be-be48-119a717ef028",
+     "t": 1795503828750
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "698471d9-ae49-475d-9a5c-88dfb6e1182b",
+     "t": 1795503828817
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7061e059-2a37-4eed-90b4-4d9caf519b50",
+     "t": 1795503828831
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "d65e2073-4aa1-48b8-9df5-a81e981e591e",
+     "t": 1795503828917
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "dd410db6-89f0-4535-b3de-e05c4cd372bd",
+     "t": 1795503828932
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "90db6768-9a18-42a8-bca6-cc46fe16fb4b",
+     "t": 1795503829934
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "c5ba6e0b-df15-4df3-8e72-12e605fe2f57",
+     "t": 1795503830939
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "a1bfd554-3b5f-4714-9454-5db6b9303bbf",
+     "t": 1795503831299
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-172b2--—-r09-uhc-primary-followup",
+   "rowId": "r09-uhc-primary-followup",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r09-uhc-primary-followup"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Sofia"
+    },
+    "lastName": {
+     "value": "Rossi"
+    },
+    "dob": {
+     "value": "10/04/1975"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(224) 555-0109"
+    },
+    "email": {
+     "value": "sofia.rossi@example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "UnitedHealthcare Choice"
+    },
+    "memberId": {
+     "value": "UHC5629183341073"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 7
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Blood pressure follow-up"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 9
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Practitioner unavailable"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$30.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-172b2--—-r09-uhc-primary-followup-repeat1",
+   "rowId": "r09-uhc-primary-followup",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r09-uhc-primary-followup"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Sofia"
+    },
+    "lastName": {
+     "value": "Rossi"
+    },
+    "dob": {
+     "value": "10/04/1975"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(224) 555-0109"
+    },
+    "email": {
+     "value": "sofia.rossi@example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "UnitedHealthcare Choice"
+    },
+    "memberId": {
+     "value": "UHC5629183341073"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 7
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Blood pressure follow-up"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 9
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Practitioner unavailable"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$30.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email",
+   "rowId": "r07-selfpay-pt-no-email",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r07-selfpay-pt-no-email"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Fatima"
+    },
+    "lastName": {
+     "value": "Haddad"
+    },
+    "dob": {
+     "value": "08/17/2002"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(708) 555-0131"
+    },
+    "email": {
+     "value": ""
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Sam Whitfield, DPT"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 5
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Knee rehab progress check"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "No longer needed"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$95.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": "$25.00"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_C9zBsR9RgXRZ/cancel",
+   "value": "no_longer_needed",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_C9zBsR9RgXRZ",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "CriLCG1asRUzvcvZqLh7pUR-1UOfbTOcWP79DN1xzTA",
+    "header.if-match": "W/\"apt_C9zBsR9RgXRZ.1\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "4kV8UAyxh1TwyHIEOTZbI2wJeCSU2sdGEQhQVf_uIds",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "d0f7a3bd-1846-45d8-b9fa-6ff10eb70471"
+   },
+   "related": [],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "33df33e4-f4ad-4675-94fc-488724769f85",
+     "t": 1795503805031
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "fc91f584-45c4-4c2d-b61b-cdca73f1b5b5",
+     "t": 1795503805096
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "96c26ba1-55f4-4144-813b-311dda32d879",
+     "t": 1795503805486
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "93a3b59f-bfa7-4ca1-9e3a-fc7d93134b73",
+     "t": 1795503805978
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7311a724-c8f4-40d6-a57c-14bdb84ab528",
+     "t": 1795503805978
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_b2Lw7nYc1F\",\"name\":\"Rosa Delgado\",\"mrn\":\"HC1048003\"}]",
+     "t": 1795503805993
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9720721a-6020-4738-bac4-4bd36cab4bae",
+     "t": 1795503806045
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "bf7edc5c-b8e3-4705-8677-d6c7d01975cd",
+     "t": 1795503806045
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "00b88ec4-5ac3-40e0-ae2d-a8b49461400f",
+     "t": 1795503806046
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ea046681-40ed-4624-ba2a-7dd22df1fa1a",
+     "t": 1795503806134
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "e46a09df-d559-4ff3-b3d4-1a1a6bbb82e3",
+     "t": 1795503806177
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "1fbbcc1d-75a8-406a-ac0a-c67f1d442413",
+     "t": 1795503806245
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "20f802cd-181c-40ab-ac1c-0c9fc19e9a11",
+     "t": 1795503806259
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "d2c2d08c-17b5-4b4b-b948-be9818f1522d",
+     "t": 1795503806345
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "32097ba6-2aeb-4269-a28d-db380c31aa28",
+     "t": 1795503806359
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "d0f7a3bd-1846-45d8-b9fa-6ff10eb70471",
+     "t": 1795503806444
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email-repeat1",
+   "rowId": "r07-selfpay-pt-no-email",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r07-selfpay-pt-no-email"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Fatima"
+    },
+    "lastName": {
+     "value": "Haddad"
+    },
+    "dob": {
+     "value": "08/17/2002"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(708) 555-0131"
+    },
+    "email": {
+     "value": ""
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Sam Whitfield, DPT"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 5
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Knee rehab progress check"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "No longer needed"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$95.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": "$25.00"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_udRNiS9Kfd6D/cancel",
+   "value": "no_longer_needed",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_udRNiS9Kfd6D",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "Xm_XYPeQoA_gZylMKnDHS2ywe9Nnim7_6l4XFV837TQ",
+    "header.if-match": "W/\"apt_udRNiS9Kfd6D.1\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "Jbh8FBdV6KCpky3YptrFUcYuoSM2ljn-oo1OBAAgHOs",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "b025345c-d65c-46ec-a210-4b907d53c6e9"
+   },
+   "related": [],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "1ff7e780-fd5e-44b4-bf16-d31d505b1fab",
+     "t": 1795503825905
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7c68af1e-0584-4b63-aadd-a6b1d04fa5a2",
+     "t": 1795503825969
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "d0a95579-db96-473a-845b-74e267a1f98a",
+     "t": 1795503826357
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "067f5db9-0c24-48e6-aaf0-acaf142f24a5",
+     "t": 1795503826869
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6f58387a-f0a0-4a03-933e-5826be1ca1df",
+     "t": 1795503826870
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_b2Lw7nYc1F\",\"name\":\"Rosa Delgado\",\"mrn\":\"HC1048003\"}]",
+     "t": 1795503826884
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "19034534-e688-4d53-9642-dd2b11fc971e",
+     "t": 1795503826935
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "667c8c23-9c6c-49da-b607-4496419302d1",
+     "t": 1795503826936
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7ee498c2-f8af-4b93-a2ec-bd0c984b1759",
+     "t": 1795503826936
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "1605fec1-7ea5-439d-87e3-cc963981b43e",
+     "t": 1795503826970
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "8e9540f7-6755-48af-bdfc-8e854abf1f57",
+     "t": 1795503827002
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "994f0f25-fb25-4b40-8576-fb6e3e904259",
+     "t": 1795503827069
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "086f21e3-c5a4-4cf1-a6ca-308614924633",
+     "t": 1795503827083
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "4ff1ca48-7222-44d4-abe9-46cc07aa531a",
+     "t": 1795503827169
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "16305777-7d0e-4eaf-ab0d-0cdbe12ebac5",
+     "t": 1795503827184
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "b025345c-d65c-46ec-a210-4b907d53c6e9",
+     "t": 1795503827269
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-4bfee-r11-medicare-newpt-internal",
+   "rowId": "r11-medicare-newpt-internal",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r11-medicare-newpt-internal"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Amelia"
+    },
+    "lastName": {
+     "value": "Novak"
+    },
+    "dob": {
+     "value": "09/15/1952"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "1-847-555-0122"
+    },
+    "email": {
+     "value": "amelia.novak@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Medicare Part B"
+    },
+    "memberId": {
+     "value": "7719042238517"
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 9
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Medication review"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 10
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Scheduling error"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$0.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-4bfee-r11-medicare-newpt-internal-repeat1",
+   "rowId": "r11-medicare-newpt-internal",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r11-medicare-newpt-internal"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Amelia"
+    },
+    "lastName": {
+     "value": "Novak"
+    },
+    "dob": {
+     "value": "09/15/1952"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "1-847-555-0122"
+    },
+    "email": {
+     "value": "amelia.novak@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Medicare Part B"
+    },
+    "memberId": {
+     "value": "7719042238517"
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 9
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Medication review"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 10
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Scheduling error"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$0.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-4f044--r02-aetna-specialist-newpt",
+   "rowId": "r02-aetna-specialist-newpt",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r02-aetna-specialist-newpt"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Noah"
+    },
+    "lastName": {
+     "value": "Fischer"
+    },
+    "dob": {
+     "value": "11/02/1979"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "312.555.0187"
+    },
+    "email": {
+     "value": "noah.fischer@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Aetna HMO"
+    },
+    "memberId": {
+     "value": "AET-6491207388153"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 2
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Mole check on left shoulder"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "09/05/1978"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$40.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": "$50.00"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_XIN5v4LM4IEq/cancel",
+   "value": "patient_request",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_XIN5v4LM4IEq",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "lHJd1SK2p_sCzzruJDlgy0bt1ypKPbH2T_JdNU6xIfE",
+    "header.if-match": "W/\"apt_XIN5v4LM4IEq.2\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "oyaJ7FR5esnIFBzPR4rsfXhVwFMpZ2bhZgTajU6lWbA",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "40333db3-edd1-4f0f-bd81-d26e76a55fb1"
+   },
+   "related": [],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "b280c5b3-6068-4823-a63b-a9323937e6df",
+     "t": 1795503800926
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "df45fa92-cafc-40b0-b460-492fc1f5a9e9",
+     "t": 1795503801083
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "20e02b80-2afc-466c-9783-d9d33e97c421",
+     "t": 1795503801502
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "0b6e53a3-5104-4c3d-bd5f-c3be87fe660c",
+     "t": 1795503802003
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "09b9b11a-7144-4f83-b943-f8314983bba2",
+     "t": 1795503802003
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_h6Qs1zKd8M\",\"name\":\"Marcus Bell\",\"mrn\":\"HC1048004\"}]",
+     "t": 1795503802016
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "88080262-b23d-44b6-a96d-7dd68033e7c5",
+     "t": 1795503802069
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "20c900af-2901-4850-a1e4-dd409fab4c9a",
+     "t": 1795503802069
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "60f196f4-4b62-4780-9f1f-fd8ca154face",
+     "t": 1795503802070
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "0f720555-ee8b-4d41-9303-fc3a68afc751",
+     "t": 1795503802126
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7fe81290-0184-4932-b32f-b0b3dc0d4f67",
+     "t": 1795503802168
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "f2090fa9-462e-4a23-9645-e298b71a976e",
+     "t": 1795503802239
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6ac1f406-bde9-499c-94cb-11b73d772609",
+     "t": 1795503802249
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "a7ab5a48-e107-4d46-a474-c28126799de9",
+     "t": 1795503802352
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "db009647-6816-4509-b939-c71dcfd448a8",
+     "t": 1795503802366
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7746a0e0-da69-4bae-aefd-fa83e661b23b",
+     "t": 1795503803369
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "47f02020-d990-40a6-abc5-38d9dca801ab",
+     "t": 1795503804372
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "40333db3-edd1-4f0f-bd81-d26e76a55fb1",
+     "t": 1795503804735
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-4f044--r02-aetna-specialist-newpt-repeat1",
+   "rowId": "r02-aetna-specialist-newpt",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r02-aetna-specialist-newpt"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Noah"
+    },
+    "lastName": {
+     "value": "Fischer"
+    },
+    "dob": {
+     "value": "11/02/1979"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "312.555.0187"
+    },
+    "email": {
+     "value": "noah.fischer@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Aetna HMO"
+    },
+    "memberId": {
+     "value": "AET-6491207388153"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 2
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Mole check on left shoulder"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "09/05/1978"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$40.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": "$50.00"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_t478dbGv4Pzu/cancel",
+   "value": "patient_request",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_t478dbGv4Pzu",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "iZWX0F2Ei4hMAR2cYRcm6vRhOukxRDhqPvcFMr5Mi4c",
+    "header.if-match": "W/\"apt_t478dbGv4Pzu.2\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "2vC2ziubKAfhRDbUkhtgfF4UyFMNsAqEC5fftPp6Y0I",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "42386e3b-4819-4a60-8d6a-2017631de102"
+   },
+   "related": [],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "f8eab6ac-5401-48ce-ad73-73e70adbd54e",
+     "t": 1795503821065
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ec0a64ed-ebe1-4a5a-88aa-04392502b5a9",
+     "t": 1795503821178
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "698aa85f-6ebd-4d58-b1f4-ace46c04bfd9",
+     "t": 1795503821579
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "4cefd61f-960c-4606-8bd5-6fba5c9437b0",
+     "t": 1795503822076
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "563d1f11-39b9-45a1-9e9b-ea982a2b1584",
+     "t": 1795503822076
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_h6Qs1zKd8M\",\"name\":\"Marcus Bell\",\"mrn\":\"HC1048004\"}]",
+     "t": 1795503822090
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "f20ebcc8-1a55-442a-b508-a9398d09eb66",
+     "t": 1795503822143
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "2d8809b5-9536-440c-a772-bdf5a77122e2",
+     "t": 1795503822143
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "dcedbc19-62b7-457f-ae0e-aa13ff54ada0",
+     "t": 1795503822143
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "cc78c4cb-bc83-4189-9901-3a7653940bd2",
+     "t": 1795503822180
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "52e5f5a5-bb24-41e0-99a7-85043e9ea8cb",
+     "t": 1795503822209
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "69cb1157-11bb-4bf6-bb8b-92f5f1806c64",
+     "t": 1795503822276
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "94b517b3-e5ff-4792-93dc-ea5831e33859",
+     "t": 1795503822291
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "51af9b88-42ff-47be-b661-07557c2fbd44",
+     "t": 1795503822377
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "5acb40e8-a691-468c-b8c7-4ab20222c845",
+     "t": 1795503822391
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9fdf9e28-4ab2-4abf-a47c-e3a2cf4945ed",
+     "t": 1795503823396
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "8d480e2e-23c4-448a-83b2-6f14db0f76c0",
+     "t": 1795503824399
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9b920354-c862-4154-b377-c6c14ed284da",
+     "t": 1795503825404
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "42386e3b-4819-4a60-8d6a-2017631de102",
+     "t": 1795503825759
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-5958f-hedule-—-r03-selfpay-annual",
+   "rowId": "r03-selfpay-annual",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r03-selfpay-annual"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Isabella"
+    },
+    "lastName": {
+     "value": "Moreau"
+    },
+    "dob": {
+     "value": "07/23/1994"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "+1 773 555 0199"
+    },
+    "email": {
+     "value": "isabella.moreau@example.com"
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "Annual physical"
+    },
+    "dayIndex": {
+     "value": 2
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Annual wellness exam"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 5
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Practitioner unavailable"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$220.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-5958f-hedule-—-r03-selfpay-annual-repeat1",
+   "rowId": "r03-selfpay-annual",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r03-selfpay-annual"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Isabella"
+    },
+    "lastName": {
+     "value": "Moreau"
+    },
+    "dob": {
+     "value": "07/23/1994"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "+1 773 555 0199"
+    },
+    "email": {
+     "value": "isabella.moreau@example.com"
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "Annual physical"
+    },
+    "dayIndex": {
+     "value": 2
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Annual wellness exam"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Delgado"
+    },
+    "searchDob": {
+     "value": "02/27/1990"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 5
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Practitioner unavailable"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$220.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-8b696-selfpay-specialist-followup",
+   "rowId": "r12-selfpay-specialist-followup",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r12-selfpay-specialist-followup"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Jamal"
+    },
+    "lastName": {
+     "value": "Carter"
+    },
+    "dob": {
+     "value": "04/03/1987"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "(630) 555-0177"
+    },
+    "email": {
+     "value": "jamal.carter@example.com"
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 10
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Skin tag check"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$95.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": "$25.00"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_LtxAq9g7Cdtq/cancel",
+   "value": "patient_request",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_LtxAq9g7Cdtq",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "pZAgvwcJ46hJZr3zoeoqHoFkEI5ly8Y3LGKQyPwQgmI",
+    "header.if-match": "W/\"apt_LtxAq9g7Cdtq.2\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "vFZdZy4emRtW_7SBdOhESPs1D0r2jm9Cke32eJNx1AM",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "7f1e6796-57d7-49e6-b095-8e32ba86a3ac"
+   },
+   "related": [],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "20947170-a938-4660-b77c-9cf5d52b0984",
+     "t": 1795503810362
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "aae18274-174a-4cc8-b612-6b6bb13a5b02",
+     "t": 1795503810445
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "a626ac8e-60b2-4774-8a4a-36d7b25ce902",
+     "t": 1795503810834
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6702ddbb-e469-4bff-b3ac-1602e9a3413b",
+     "t": 1795503811328
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6c51e951-1581-43de-9f82-66f46702b1bb",
+     "t": 1795503811328
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_m1Gx5vRb7N\",\"name\":\"Olu Adeyemi\",\"mrn\":\"HC1048006\"}]",
+     "t": 1795503811342
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "eacc8029-2183-44ef-8148-1a453a22bfea",
+     "t": 1795503811394
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "5f4dd306-8e61-4b5c-84fa-2074d077a60f",
+     "t": 1795503811395
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9a68e4cd-dc87-4bb2-9dcb-2d2ba9f85e90",
+     "t": 1795503811395
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "c2d3ef37-e6e2-4ca2-a5b0-7bc29198ddde",
+     "t": 1795503811428
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "41e22664-80ab-437d-b213-6d451e8820d7",
+     "t": 1795503811460
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "948f66fe-c2b9-4586-9b88-f8e4e89a8a8d",
+     "t": 1795503811528
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "d6b70729-3ba9-4f4a-8018-9258ac6cb82f",
+     "t": 1795503811542
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9b79c71e-7a75-4475-82ee-47a5f47d9406",
+     "t": 1795503811627
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ab49cef7-85b6-4e78-8651-fa7f24a77dce",
+     "t": 1795503811643
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "531aa9a6-c6f4-46e8-b8d5-c9db203fc1b1",
+     "t": 1795503812645
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "fb4dfcc4-c580-497c-82cb-2899e52be370",
+     "t": 1795503813648
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "80918e10-cf00-4331-b05a-999aab4722b3",
+     "t": 1795503814652
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7f1e6796-57d7-49e6-b095-8e32ba86a3ac",
+     "t": 1795503815011
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-8b696-selfpay-specialist-followup-repeat1",
+   "rowId": "r12-selfpay-specialist-followup",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r12-selfpay-specialist-followup"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Jamal"
+    },
+    "lastName": {
+     "value": "Carter"
+    },
+    "dob": {
+     "value": "04/03/1987"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "(630) 555-0177"
+    },
+    "email": {
+     "value": "jamal.carter@example.com"
+    },
+    "coverage": {
+     "value": "Self-pay"
+    },
+    "planName": {
+     "value": ""
+    },
+    "memberId": {
+     "value": ""
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 10
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Skin tag check"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$95.00 (self-pay)"
+    },
+    "expectedChangeFee": {
+     "value": "$25.00"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_xzGPfhN0YNI3/cancel",
+   "value": "patient_request",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_xzGPfhN0YNI3",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "dnjnJs7_pa6TtKecHQOTLyhoN5kl36cWO1Q3ic1EzsM",
+    "header.if-match": "W/\"apt_xzGPfhN0YNI3.2\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "rT6Y3yXLXu3Rg8ysHYyusliemwh4cVwayr4pq6Qh9cU",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "2c6689e7-4988-4803-9633-60ddccbc3794"
+   },
+   "related": [],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "383e5ee9-0c40-40c7-9c55-7cf5e4c62d1f",
+     "t": 1795503831111
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "2d4958d6-f245-498f-8551-50caa880ccf3",
+     "t": 1795503831194
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "bd8b8cfc-8d24-4072-84ad-91c08b79d7d9",
+     "t": 1795503831583
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7983e2ca-9db1-47b3-9222-9e41eff7b77c",
+     "t": 1795503832094
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "217c3896-5ca6-4093-86e7-eb7aaec30f27",
+     "t": 1795503832095
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_m1Gx5vRb7N\",\"name\":\"Olu Adeyemi\",\"mrn\":\"HC1048006\"}]",
+     "t": 1795503832109
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6afce990-09cd-46bf-836d-77d44e80eadc",
+     "t": 1795503832160
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "4049615c-4f39-4112-bf07-125d1d207acb",
+     "t": 1795503832161
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "83247e42-d5e2-433a-bcd7-135a37b03ae7",
+     "t": 1795503832161
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "f91e1d5b-d293-46db-a773-ec79bddbd313",
+     "t": 1795503832197
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "52e23ec4-d6f8-4360-8b64-011e738b54cc",
+     "t": 1795503832227
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "2282fe5a-2caf-405e-a0d6-989bb69eede2",
+     "t": 1795503832295
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "e8ca58e4-c971-4423-a30d-b11211a0731a",
+     "t": 1795503832309
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "34c149bb-6a3e-4ee7-8b98-85987a9eff76",
+     "t": 1795503832411
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "232b4de4-8196-44a7-a0cb-c7bd06928463",
+     "t": 1795503832426
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "59a7fa60-6592-4ffa-819e-ffb520b5b504",
+     "t": 1795503833428
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "0d8be6e2-c9c5-4216-8b19-34089cfbb7e2",
+     "t": 1795503834430
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6769cee1-eeb8-4b06-8ef0-e362e07a9b6f",
+     "t": 1795503835434
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "2c6689e7-4988-4803-9633-60ddccbc3794",
+     "t": 1795503835795
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-a8859--—-r01-bcx-primary-followup",
+   "rowId": "r01-bcx-primary-followup",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r01-bcx-primary-followup"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Ava"
+    },
+    "lastName": {
+     "value": "Thompson"
+    },
+    "dob": {
+     "value": "03/14/1988"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(312) 555-0142"
+    },
+    "email": {
+     "value": "Ava.Thompson@Example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "BCX4532015112830"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 1
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Persistent cough for two weeks"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Nguyen"
+    },
+    "searchDob": {
+     "value": "06/02/1985"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 3
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$25.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-a8859--—-r01-bcx-primary-followup-repeat1",
+   "rowId": "r01-bcx-primary-followup",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r01-bcx-primary-followup"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Ava"
+    },
+    "lastName": {
+     "value": "Thompson"
+    },
+    "dob": {
+     "value": "03/14/1988"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(312) 555-0142"
+    },
+    "email": {
+     "value": "Ava.Thompson@Example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "BCX4532015112830"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "Follow-up visit"
+    },
+    "dayIndex": {
+     "value": 1
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Persistent cough for two weeks"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Nguyen"
+    },
+    "searchDob": {
+     "value": "06/02/1985"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 3
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$25.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-b5a7b-preventive-lowercase-member",
+   "rowId": "r06-bcx-preventive-lowercase-member",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r06-bcx-preventive-lowercase-member"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Wei"
+    },
+    "lastName": {
+     "value": "Zhang"
+    },
+    "dob": {
+     "value": "05/30/1990"
+    },
+    "sex": {
+     "value": "Prefer not to say"
+    },
+    "phone": {
+     "value": "312-555-0176"
+    },
+    "email": {
+     "value": "wei.zhang@example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "bcx-3014472659836"
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "Annual physical"
+    },
+    "dayIndex": {
+     "value": 4
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Routine physical"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "04/12/2001"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 7
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$0.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-b5a7b-preventive-lowercase-member-repeat1",
+   "rowId": "r06-bcx-preventive-lowercase-member",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r06-bcx-preventive-lowercase-member"
+    },
+    "staffEmail": {
+     "value": "kpatel@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "b30672c0299e65069008b7cc7c04ede6778dd20d54fdb62cdcc8911333a783df",
+     "length": 11
+    },
+    "firstName": {
+     "value": "Wei"
+    },
+    "lastName": {
+     "value": "Zhang"
+    },
+    "dob": {
+     "value": "05/30/1990"
+    },
+    "sex": {
+     "value": "Prefer not to say"
+    },
+    "phone": {
+     "value": "312-555-0176"
+    },
+    "email": {
+     "value": "wei.zhang@example.com"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "BlueCross PPO"
+    },
+    "memberId": {
+     "value": "bcx-3014472659836"
+    },
+    "practitioner": {
+     "value": "Dr. Daniel Reyes"
+    },
+    "visitType": {
+     "value": "Annual physical"
+    },
+    "dayIndex": {
+     "value": 4
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Routine physical"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "04/12/2001"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 7
+    },
+    "newTimeOfDay": {
+     "value": "morning"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$0.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-b9f52--aetna-invalid-member-newpt",
+   "rowId": "r08-aetna-invalid-member-newpt",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r08-aetna-invalid-member-newpt"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Liam"
+    },
+    "lastName": {
+     "value": "Kowalski"
+    },
+    "dob": {
+     "value": "02/28/1983"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "773.555.0158"
+    },
+    "email": {
+     "value": "liam.k@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Aetna HMO"
+    },
+    "memberId": {
+     "value": "AET-8803125574209"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 6
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Establish care, recent move"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "09/05/1978"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 8
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Insurance review"
+    },
+    "expectedAmountDue": {
+     "value": "To be determined"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-b9f52--aetna-invalid-member-newpt-repeat1",
+   "rowId": "r08-aetna-invalid-member-newpt",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r08-aetna-invalid-member-newpt"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Liam"
+    },
+    "lastName": {
+     "value": "Kowalski"
+    },
+    "dob": {
+     "value": "02/28/1983"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "773.555.0158"
+    },
+    "email": {
+     "value": "liam.k@example.org"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Aetna HMO"
+    },
+    "memberId": {
+     "value": "AET-8803125574209"
+    },
+    "practitioner": {
+     "value": "Dr. Amara Okafor"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 6
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Establish care, recent move"
+    },
+    "reminderChannel": {
+     "value": "Email"
+    },
+    "searchLastName": {
+     "value": "Bell"
+    },
+    "searchDob": {
+     "value": "09/05/1978"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 8
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Patient request"
+    },
+    "expectedStatus": {
+     "value": "Insurance review"
+    },
+    "expectedAmountDue": {
+     "value": "To be determined"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-d50e1-le-—-r05-medicare-procedure",
+   "rowId": "r05-medicare-procedure",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r05-medicare-procedure"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Grace"
+    },
+    "lastName": {
+     "value": "O'Connor"
+    },
+    "dob": {
+     "value": "12/01/1948"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(847) 555-0164"
+    },
+    "email": {
+     "value": ""
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Medicare Part B"
+    },
+    "memberId": {
+     "value": "9003112755488"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Minor procedure"
+    },
+    "dayIndex": {
+     "value": 4
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Cyst removal"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "nguyen"
+    },
+    "searchDob": {
+     "value": "11/19/1962"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 6
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Scheduling error"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$20.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-d50e1-le-—-r05-medicare-procedure-repeat1",
+   "rowId": "r05-medicare-procedure",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r05-medicare-procedure"
+    },
+    "staffEmail": {
+     "value": "mortiz@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "07b9ccd8738463ecda0d4adf352498396ce15389f0a633ab3d8197f37fde39fe",
+     "length": 12
+    },
+    "firstName": {
+     "value": "Grace"
+    },
+    "lastName": {
+     "value": "O'Connor"
+    },
+    "dob": {
+     "value": "12/01/1948"
+    },
+    "sex": {
+     "value": "Female"
+    },
+    "phone": {
+     "value": "(847) 555-0164"
+    },
+    "email": {
+     "value": ""
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "Medicare Part B"
+    },
+    "memberId": {
+     "value": "9003112755488"
+    },
+    "practitioner": {
+     "value": "Dr. Priya Raman"
+    },
+    "visitType": {
+     "value": "Minor procedure"
+    },
+    "dayIndex": {
+     "value": 4
+    },
+    "timeOfDay": {
+     "value": "afternoon"
+    },
+    "reason": {
+     "value": "Cyst removal"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "nguyen"
+    },
+    "searchDob": {
+     "value": "11/19/1962"
+    },
+    "changeAction": {
+     "value": "reschedule"
+    },
+    "newDayIndex": {
+     "value": 6
+    },
+    "newTimeOfDay": {
+     "value": "afternoon"
+    },
+    "changeReason": {
+     "value": "Scheduling error"
+    },
+    "expectedStatus": {
+     "value": "Confirmed"
+    },
+    "expectedAmountDue": {
+     "value": "$20.00 copay"
+    },
+    "expectedChangeFee": {
+     "value": ""
+    }
+   },
+   "present": false
+  },
+  {
+   "runId": "change-appointment-existin-f976a-—-r04-uhc-invalid-member-pt",
+   "rowId": "r04-uhc-invalid-member-pt",
+   "repeat": 0,
+   "inputs": {
+    "id": {
+     "value": "r04-uhc-invalid-member-pt"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Mateo"
+    },
+    "lastName": {
+     "value": "Alvarez"
+    },
+    "dob": {
+     "value": "01/09/1966"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "6305550123"
+    },
+    "email": {
+     "value": "mateo.alvarez@example.net"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "UnitedHealthcare Choice"
+    },
+    "memberId": {
+     "value": "UHC2188456029341"
+    },
+    "practitioner": {
+     "value": "Sam Whitfield, DPT"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 3
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Lower back pain after lifting"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient illness"
+    },
+    "expectedStatus": {
+     "value": "Insurance review"
+    },
+    "expectedAmountDue": {
+     "value": "To be determined"
+    },
+    "expectedChangeFee": {
+     "value": "Waived"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_4P5i2Gc1jbtQ/cancel",
+   "value": "illness",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_4P5i2Gc1jbtQ",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "3JQsmKnWOeGWNtLmxoDtfsBeG6rAYjpnPj2-83FOsxo",
+    "header.if-match": "W/\"apt_4P5i2Gc1jbtQ.2\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "qvir9JFOoiHx3q-XYYplkRM_t8akCGF9YDGyBY9J_z0",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "ab7c1d7d-d2f9-47f3-9ce6-f340c10e2e65"
+   },
+   "related": [
+    {
+     "ref": "event:typed:internal:label=\"Cancellation reason\"i",
+     "how": "source contains value",
+     "value": "Patient illness"
+    },
+    {
+     "ref": "input:changeReason",
+     "how": "source contains value",
+     "value": "Patient illness"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "64d1cbd8-29a1-44de-8656-659d6a65ca43",
+     "t": 1795503801038
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "8e31d998-521d-4cf3-8a18-31e17e38ed6e",
+     "t": 1795503801202
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "bddf6030-4f50-44a5-a56f-2bb131b98d22",
+     "t": 1795503801608
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ead671c9-06af-40a0-beeb-2bb871dca217",
+     "t": 1795503802116
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ef00075d-b171-4ff1-8f1a-4ac81cf2d2f2",
+     "t": 1795503802116
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_m1Gx5vRb7N\",\"name\":\"Olu Adeyemi\",\"mrn\":\"HC1048006\"}]",
+     "t": 1795503802130
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "51143a1c-7bd6-435e-8ac8-8e1c70e720bd",
+     "t": 1795503802182
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "d04a0113-021a-4dc4-b6da-9afb93fab55a",
+     "t": 1795503802182
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9431cf92-9316-46a0-b836-87666d3d2a6f",
+     "t": 1795503802183
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "feadd83e-36cc-4696-8f48-98917c5308be",
+     "t": 1795503802221
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "0ca1acf9-0d01-4c7d-bcb7-d371e76045cf",
+     "t": 1795503802264
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "4e162583-35b7-4a0d-b93f-eb4b29e2bcd2",
+     "t": 1795503802332
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "9528023f-ae48-4824-a496-a3ceb7971d2e",
+     "t": 1795503802345
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "8da3df60-e3b2-4bbc-ab63-178df8602293",
+     "t": 1795503802447
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "185a4d6c-662b-4748-94c8-a5df0745ac81",
+     "t": 1795503802463
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "6447a874-b8f6-477f-95ec-edad1e263077",
+     "t": 1795503803466
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "f20bb627-c525-4c79-b514-cbcc98429a43",
+     "t": 1795503804469
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "c57be1c2-b381-4b3f-a38c-54cc2eedaad9",
+     "t": 1795503805472
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "ab7c1d7d-d2f9-47f3-9ce6-f340c10e2e65",
+     "t": 1795503805831
+    }
+   ]
+  },
+  {
+   "runId": "change-appointment-existin-f976a-—-r04-uhc-invalid-member-pt-repeat1",
+   "rowId": "r04-uhc-invalid-member-pt",
+   "repeat": 1,
+   "inputs": {
+    "id": {
+     "value": "r04-uhc-invalid-member-pt"
+    },
+    "staffEmail": {
+     "value": "jlee@harborclinic.test"
+    },
+    "staffPassword": {
+     "secret": true,
+     "sha256": "fe878c244801eb0693aa615c67f59c8f7d222c435b7910f5bce47a9162337689",
+     "length": 10
+    },
+    "firstName": {
+     "value": "Mateo"
+    },
+    "lastName": {
+     "value": "Alvarez"
+    },
+    "dob": {
+     "value": "01/09/1966"
+    },
+    "sex": {
+     "value": "Male"
+    },
+    "phone": {
+     "value": "6305550123"
+    },
+    "email": {
+     "value": "mateo.alvarez@example.net"
+    },
+    "coverage": {
+     "value": "Insurance"
+    },
+    "planName": {
+     "value": "UnitedHealthcare Choice"
+    },
+    "memberId": {
+     "value": "UHC2188456029341"
+    },
+    "practitioner": {
+     "value": "Sam Whitfield, DPT"
+    },
+    "visitType": {
+     "value": "New patient consult"
+    },
+    "dayIndex": {
+     "value": 3
+    },
+    "timeOfDay": {
+     "value": "morning"
+    },
+    "reason": {
+     "value": "Lower back pain after lifting"
+    },
+    "reminderChannel": {
+     "value": "Text message (SMS)"
+    },
+    "searchLastName": {
+     "value": "Adey"
+    },
+    "searchDob": {
+     "value": "01/30/1955"
+    },
+    "changeAction": {
+     "value": "cancel"
+    },
+    "newDayIndex": {
+     "value": 0
+    },
+    "newTimeOfDay": {
+     "value": ""
+    },
+    "changeReason": {
+     "value": "Patient illness"
+    },
+    "expectedStatus": {
+     "value": "Insurance review"
+    },
+    "expectedAmountDue": {
+     "value": "To be determined"
+    },
+    "expectedChangeFee": {
+     "value": "Waived"
+    }
+   },
+   "url": "http://localhost:4701/api/v1/appointments/apt_EH7a3uxbB0Tj/cancel",
+   "value": "illness",
+   "siblings": {
+    "path[0]": "api",
+    "path[1]": "v1",
+    "path[2]": "appointments",
+    "path[3]": "apt_EH7a3uxbB0Tj",
+    "path[4]": "cancel",
+    "header.content-type": "application/json",
+    "cookie.hc_sid": "khEbdLPneDUCSqhf1wkltem4IJTuMr0ieDnj2DMGwgc",
+    "header.if-match": "W/\"apt_EH7a3uxbB0Tj.2\"",
+    "header.origin": "http://localhost:4701",
+    "header.x-csrf-token": "Wh0nm1N3j6rVmIr4QRyucKfY61coi98SfGUbue5mwec",
+    "header.x-client-version": "2.14.0",
+    "header.x-request-id": "56cad401-e73c-4fd3-9cb4-e44a2906e990"
+   },
+   "related": [
+    {
+     "ref": "event:typed:internal:label=\"Cancellation reason\"i",
+     "how": "source contains value",
+     "value": "Patient illness"
+    },
+    {
+     "ref": "input:changeReason",
+     "how": "source contains value",
+     "value": "Patient illness"
+    }
+   ],
+   "captureEvents": [
+    {
+     "kind": "gen.uuid",
+     "value": "a7499170-68b5-49b9-b012-fa0ca8fff354",
+     "t": 1795503822449
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "852d8cdd-13db-4147-a36c-49f0ed5dea1d",
+     "t": 1795503822547
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "be7a52fc-896a-4e11-aeb5-afe57a7cc6f0",
+     "t": 1795503822943
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "99708fe2-51b2-4131-a7a4-ec98aefd61c7",
+     "t": 1795503823447
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "f7b8d95b-3a2e-42ea-859f-22ecbc2f2a36",
+     "t": 1795503823448
+    },
+    {
+     "kind": "storage.set",
+     "area": "local",
+     "key": "hc.recentPatients",
+     "value": "[{\"id\":\"pat_m1Gx5vRb7N\",\"name\":\"Olu Adeyemi\",\"mrn\":\"HC1048006\"}]",
+     "t": 1795503823461
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "f6a748aa-2b3c-4958-bc37-88bb4e3a1cb8",
+     "t": 1795503823513
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "fb663d99-fc47-4e59-bb9d-49c883e13f33",
+     "t": 1795503823513
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7c107e8a-bd9f-4e6a-a3f7-8dd361503cf7",
+     "t": 1795503823513
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "36df8d07-60a3-49e1-9072-18c0c637d193",
+     "t": 1795503823548
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "a216a576-7a4f-43d9-a2d8-e92abc4b4b40",
+     "t": 1795503823579
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "cd1d3190-8576-4f20-b2e7-25057befea84",
+     "t": 1795503823646
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "bf707b05-2ed2-451e-a455-d79f610ced2a",
+     "t": 1795503823661
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "fdde2bc9-b4ff-4e86-b8b5-21ba02ba7c9d",
+     "t": 1795503823747
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "7c09d12f-62f9-454b-bfb6-be9bd09f56e7",
+     "t": 1795503823760
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "3ae51cf2-0836-4668-876a-a17aec2bef3b",
+     "t": 1795503824762
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "47f6fbba-38a5-4f1d-9979-1e7848dadd72",
+     "t": 1795503825765
+    },
+    {
+     "kind": "gen.uuid",
+     "value": "56cad401-e73c-4fd3-9cb4-e44a2906e990",
+     "t": 1795503826129
+    }
+   ]
+  }
+ ],
+ "reason": "no heuristic explains it (unexplained)"
+}

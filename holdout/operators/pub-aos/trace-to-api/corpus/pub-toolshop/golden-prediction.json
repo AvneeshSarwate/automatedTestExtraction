@@ -1,0 +1,52 @@
+[
+ {
+  "flowId": "checkout: {row}",
+  "rows": 7,
+  "heldOutRuns": 14,
+  "fields": {
+   "correct": 1602,
+   "wrong": 0,
+   "unpredicted": 57,
+   "missing": 164
+  },
+  "steps": {
+   "correct": 207,
+   "wrong": 0,
+   "unknown": 116,
+   "unmodeled": 0
+  },
+  "novelRuns": 5,
+  "outcomes": {
+   "correct": 18,
+   "wrong": 0,
+   "unpredicted": 54
+  },
+  "wrongCount": 0,
+  "wrong": []
+ },
+ {
+  "flowId": "contact: {row}",
+  "rows": 4,
+  "heldOutRuns": 8,
+  "fields": {
+   "correct": 207,
+   "wrong": 0,
+   "unpredicted": 9,
+   "missing": 6
+  },
+  "steps": {
+   "correct": 48,
+   "wrong": 0,
+   "unknown": 6,
+   "unmodeled": 0
+  },
+  "novelRuns": 2,
+  "outcomes": {
+   "correct": 6,
+   "wrong": 0,
+   "unpredicted": 0
+  },
+  "wrongCount": 0,
+  "wrong": []
+ }
+]

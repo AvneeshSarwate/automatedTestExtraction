@@ -1,0 +1,50 @@
+[
+ {
+  "flowId": "certificate of insurance > issue COI {row}",
+  "rows": 12,
+  "heldOutRuns": 24,
+  "fields": {
+   "correct": 2100,
+   "wrong": 0,
+   "unpredicted": 48,
+   "missing": 12
+  },
+  "steps": {
+   "correct": 264,
+   "wrong": 0,
+   "unknown": 0,
+   "unmodeled": 0
+  },
+  "novelRuns": 0,
+  "outcomes": {
+   "correct": 48,
+   "wrong": 0,
+   "unpredicted": 24
+  },
+  "wrongCount": 0
+ },
+ {
+  "flowId": "quote and bind > new business {row}",
+  "rows": 12,
+  "heldOutRuns": 24,
+  "fields": {
+   "correct": 3283,
+   "wrong": 1,
+   "unpredicted": 56,
+   "missing": 6
+  },
+  "steps": {
+   "correct": 304,
+   "wrong": 0,
+   "unknown": 114,
+   "unmodeled": 0
+  },
+  "novelRuns": 2,
+  "outcomes": {
+   "correct": 118,
+   "wrong": 0,
+   "unpredicted": 50
+  },
+  "wrongCount": 1
+ }
+]

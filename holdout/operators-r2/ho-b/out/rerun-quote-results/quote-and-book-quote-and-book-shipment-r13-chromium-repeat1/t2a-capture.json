@@ -1,0 +1,656 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r13",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r13",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r13",
+   "inputs": {
+    "id": {
+     "value": "r13"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "2500"
+    },
+    "volumeCbm": {
+     "value": "7.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "NW-5571"
+    },
+    "consigneeName": {
+     "value": "Rotterdam Rattan BV"
+    },
+    "goodsDescription": {
+     "value": "Garden furniture"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "67e7df90a31a25cd76cf410f6366ead251ca94e5efcca83fad20e440a1c42978",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "02/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "6b3c238ebcf1f3c07cf0e556faa82c6b8fe96840ff4b6b7e9962a2d855843a0b",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-photo.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540184710
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540184710,
+   "rowId": "r13",
+   "inputs": {
+    "id": {
+     "value": "r13"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "LCL"
+    },
+    "originQuery": {
+     "value": "Singa"
+    },
+    "originLocode": {
+     "value": "SGSIN"
+    },
+    "destQuery": {
+     "value": "rotterdam"
+    },
+    "destLocode": {
+     "value": "NLRTM"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "2500"
+    },
+    "volumeCbm": {
+     "value": "7.5"
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "CIF"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "NW-5571"
+    },
+    "consigneeName": {
+     "value": "Rotterdam Rattan BV"
+    },
+    "goodsDescription": {
+     "value": "Garden furniture"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "67e7df90a31a25cd76cf410f6366ead251ca94e5efcca83fad20e440a1c42978",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "02/30"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "6b3c238ebcf1f3c07cf0e556faa82c6b8fe96840ff4b6b7e9962a2d855843a0b",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CARD_INVALID"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11008"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-photo.png"
+    },
+    "expectDoc": {
+     "value": "CLIENT_REJECTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540184710,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540184738,
+   "name": "username",
+   "value": "northwind.ship"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540184742,
+   "name": "password",
+   "secret": true,
+   "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "8b14928b-6237-4a58-b3dd-54bfbee8b420",
+   "t": 1795540184865
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "8b14928b-6237-4a58-b3dd-54bfbee8b420",
+   "t": 1795540184866
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540184876,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540184877,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "8b14928b-6237-4a58-b3dd-54bfbee8b420"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540184883,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540184883,
+   "name": "mode",
+   "value": "LCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540184886,
+   "name": "originQuery",
+   "value": "Singa"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540184891,
+   "name": "originLocode",
+   "value": "SGSIN"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "2f2301c7b5009624",
+   "b64": "LyMBx7UAliQ=",
+   "t": 1795540185143
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=Singa&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540185144
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540185214,
+   "name": "destQuery",
+   "value": "rotterdam"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540185218,
+   "name": "destLocode",
+   "value": "NLRTM"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "827833e8eaef7e3b",
+   "b64": "gngz6Orvfjs=",
+   "t": 1795540185470
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=rotterdam&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540185470
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540185549,
+   "name": "weightKg",
+   "value": "2500"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540185556,
+   "name": "volumeCbm",
+   "value": "7.5"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540185562,
+   "name": "incoterm",
+   "value": "CIF"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "3cf50042-7054-4f1b-9ca8-f37fd31f0e05",
+   "t": 1795540185592
+  },
+  {
+   "kind": "gen.random",
+   "hex": "39d66b578a5cb101",
+   "b64": "OdZrV4pcsQE=",
+   "t": 1795540185592
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540185592
+  },
+  {
+   "kind": "gen.random",
+   "hex": "86b8c2b46bc2a345",
+   "b64": "hrjCtGvCo0U=",
+   "t": 1795540186107
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_f717a9020777741f",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540186108
+  },
+  {
+   "kind": "gen.random",
+   "hex": "ecb888baec616712",
+   "b64": "7LiIuuxhZxI=",
+   "t": 1795540186615
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_f717a9020777741f",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540186616
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540186924,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540186928,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "8b14928b-6237-4a58-b3dd-54bfbee8b420"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540186928,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540186932,
+   "name": "offerTotal",
+   "actual": "$1,199.63",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540186936,
+   "name": "offerCarrier",
+   "actual": "Atlas Consolidators",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540186936,
+   "name": "service",
+   "value": "ECONOMY"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "29aac338b71b1b4e",
+   "b64": "KarDOLcbG04=",
+   "t": 1795540186958
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_2f4beafc332a941b/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540186959
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_f717a9020777741f\",\"offerId\":\"ofr_2f4beafc332a941b\",\"service\":\"ECONOMY\",\"holdId\":\"hld_2b480304e5def4d5\"}",
+   "t": 1795540186972
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "2ec95771-aaa0-4e64-b0b6-d5fae44cedeb",
+   "t": 1795540186991
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "2ec95771-aaa0-4e64-b0b6-d5fae44cedeb",
+   "t": 1795540186991
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "990e7b5f-298e-4fa7-a262-d28f82bde97d",
+   "t": 1795540186991
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540186997
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540187011,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540187012,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "8b14928b-6237-4a58-b3dd-54bfbee8b420"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f717a9020777741f\",\"offerId\":\"ofr_2f4beafc332a941b\",\"service\":\"ECONOMY\",\"holdId\":\"hld_2b480304e5def4d5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2b480304e5def4d5"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540187012,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540187012,
+   "name": "poNumber",
+   "value": "NW-5571"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540187016,
+   "name": "consigneeName",
+   "value": "Rotterdam Rattan BV"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540187020,
+   "name": "goodsDescription",
+   "value": "Garden furniture"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540187025,
+   "name": "grandTotal",
+   "actual": "$1,199.63",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540187049,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540187051,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "8b14928b-6237-4a58-b3dd-54bfbee8b420"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f717a9020777741f\",\"offerId\":\"ofr_2f4beafc332a941b\",\"service\":\"ECONOMY\",\"holdId\":\"hld_2b480304e5def4d5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2b480304e5def4d5"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540187051,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540187051,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "67e7df90a31a25cd76cf410f6366ead251ca94e5efcca83fad20e440a1c42978",
+   "length": 19
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540187066,
+   "name": "cardExpiry",
+   "value": "02/30"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540187069,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "6b3c238ebcf1f3c07cf0e556faa82c6b8fe96840ff4b6b7e9962a2d855843a0b",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.3828088739415414,
+   "t": 1795540187097
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540187099,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540187100,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "8b14928b-6237-4a58-b3dd-54bfbee8b420"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f717a9020777741f\",\"offerId\":\"ofr_2f4beafc332a941b\",\"service\":\"ECONOMY\",\"holdId\":\"hld_2b480304e5def4d5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2b480304e5def4d5"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_ds4bwquy\"}",
+   "t": 1795540187112
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540187112
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:error\",\"requestId\":\"req_ds4bwquy\",\"error\":{\"type\":\"card_error\",\"code\":\"incorrect_number\",\"message\":\"Your card number is incorrect.\",\"param\":\"number\"}}",
+   "t": 1795540187114
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540187131,
+   "name": "paymentError",
+   "actual": "Your card number is incorrect.",
+   "expected": "Your card number is incorrect."
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540187131
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540187132,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "8b14928b-6237-4a58-b3dd-54bfbee8b420"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f717a9020777741f\",\"offerId\":\"ofr_2f4beafc332a941b\",\"service\":\"ECONOMY\",\"holdId\":\"hld_2b480304e5def4d5\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2b480304e5def4d5"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540187133,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "edcf04d81cad4b681dd37bf42e3e02af6192e2001e93d8f6c38f550a79993070"
+    }
+   ]
+  }
+ ]
+}

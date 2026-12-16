@@ -1,0 +1,36 @@
+{
+ "id": "learned.explain.last-digits",
+ "pass": false,
+ "problems": [
+  "candidate settles or resolves nothing on the corpus (no GAIN/RESOLVED) — did you add the motivating runs to the corpus?"
+ ],
+ "gains": [],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [],
+ "basePred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "baseWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "ho-b-20261124": [],
+  "pub-toolshop": []
+ },
+ "candWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "ho-b-20261124": [],
+  "pub-toolshop": []
+ }
+}

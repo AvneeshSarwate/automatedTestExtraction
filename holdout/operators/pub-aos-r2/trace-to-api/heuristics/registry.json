@@ -1,0 +1,183 @@
+{
+  "comment": "Precedence order matters: within each kind, earlier entries win when several verified explanations exist. Edit only via `t2a accept` (records provenance and regenerates goldens).",
+  "libraryVersion": 10,
+  "heuristics": [
+    {
+      "id": "core.lib.basic",
+      "module": "core/lib-basic.ts",
+      "export": "heuristic",
+      "origin": "core"
+    },
+    {
+      "id": "core.request.mocked",
+      "module": "core/request-classify.ts",
+      "export": "mocked",
+      "origin": "core"
+    },
+    {
+      "id": "core.request.static",
+      "module": "core/request-classify.ts",
+      "export": "staticAssets",
+      "origin": "core"
+    },
+    {
+      "id": "learned.request.edge-infrastructure",
+      "module": "learned/edge-infrastructure.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "request",
+      "addedAt": "2026-11-24T07:28:48.926Z",
+      "rationale": "pub-toolshop: same-origin Cloudflare /cdn-cgi RUM beacons and bot-challenge posts were 73 residue items (browser timings, challenge payloads) and would have been replayed/load-tested. Generalizes to edge/CDN infra paths on any first-party origin."
+    },
+    {
+      "id": "core.request.telemetry",
+      "module": "core/request-classify.ts",
+      "export": "telemetry",
+      "origin": "core"
+    },
+    {
+      "id": "core.request.external",
+      "module": "core/request-classify.ts",
+      "export": "external",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.cookiejar",
+      "module": "core/explainers.ts",
+      "export": "cookieJar",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.constant",
+      "module": "core/explainers.ts",
+      "export": "constant",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.baseurl",
+      "module": "core/explainers.ts",
+      "export": "baseUrl",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.input",
+      "module": "core/explainers.ts",
+      "export": "input",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.test-generated",
+      "module": "core/explainers.ts",
+      "export": "testGenerated",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.correlate",
+      "module": "core/explainers.ts",
+      "export": "correlate",
+      "origin": "core"
+    },
+    {
+      "id": "learned.explain.relative-date",
+      "module": "learned/relative-date.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T07:50:59.753Z",
+      "rationale": "Client-computed dates relative to today (input day offsets, presets per categorical input such as today / first of next month / +30 days) were unexplained in dev-a and dev-b; recomputed at replay time so they never go stale."
+    },
+    {
+      "id": "learned.explain.keyed-lookup",
+      "module": "learned/keyed-lookup.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T07:54:21.380Z",
+      "rationale": "Record chosen by a human-readable key (JSON array element or <select> option label = grid input) — the classic 'pick ID by label' correlation; 5 fields unexplained in dev-a/dev-b/toolshop. Low precedence (after correlate) because high precedence produced coincidental lookups (invoice by billing country) on single-record lists."
+    },
+    {
+      "id": "learned.explain.number-format",
+      "module": "learned/number-format.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T08:00:06.347Z",
+      "rationale": "UI re-formats numbers before sending (grouping separators, fixed decimals, EU/US styles): amount and revenue fields unexplained in dev-a/dev-b. Format inferred from the sent value and must be explicit in params."
+    },
+    {
+      "id": "learned.explain.embedded-clock",
+      "module": "learned/embedded-clock.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T08:22:09.095Z",
+      "rationale": "Client-built strings embedding the current time (consent cookie 'v2|all|<epochMs>' in dev-b); generic for nonces/cache keys/composite client ids."
+    },
+    {
+      "id": "learned.explain.display-format",
+      "module": "learned/display-format.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T08:46:47.690Z",
+      "rationale": "UI shows server values formatted for humans (currency, enum case, enum→label dictionary). Traces 5 outcomes in dev-a and the confirm-button action in dev-b to response fields. First version overfit (row-identifying keys; gate showed mispredictions 1→71); tightened to word labels, data-field keys and ≥2 rows per key."
+    },
+    {
+      "id": "learned.explain.totp",
+      "module": "learned/totp.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T09:00:01.670Z",
+      "rationale": "RFC 6238 one-time codes from a secret seed (MFA step in dev-b, both users). Verified offline only when the team's grid supplies the seed in memory (--grid); replay computes the code live."
+    },
+    {
+      "id": "learned.explain.value-coercion",
+      "module": "learned/value-coercion.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-24T15:53:14.388Z",
+      "rationale": "Wire-type coercion of human-entered values: yes/no→boolean (dev-a certificate flags), digit masks (dev-b sort code), empty optional→null (dev-a building limit)."
+    },
+    {
+      "id": "learned.explain.xml-element-template",
+      "module": "learned/xml-element-template.ts",
+      "export": "heuristic",
+      "origin": "learned",
+      "kind": "explainer",
+      "addedAt": "2026-11-25T16:47:01.942Z",
+      "rationale": "SOAP/XML request bodies were opaque strings (no field-level explanation). General mechanism: fixed markup skeleton with variable element texts, each explained by existing explainers or a same-named element of an earlier XML document. Gate: GAIN 2 (corpus), 0 conflicts, mispredictions 0->0, fixtures 36/36. Operator approved."
+    },
+    {
+      "id": "core.explain.generated",
+      "module": "core/explainers.ts",
+      "export": "generated",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.clock",
+      "module": "core/explainers.ts",
+      "export": "clock",
+      "origin": "core"
+    },
+    {
+      "id": "core.explain.storage",
+      "module": "core/explainers.ts",
+      "export": "storage",
+      "origin": "core"
+    },
+    {
+      "id": "core.branch.partition",
+      "module": "core/control.ts",
+      "export": "partition",
+      "origin": "core"
+    },
+    {
+      "id": "core.poll.until",
+      "module": "core/control.ts",
+      "export": "pollUntil",
+      "origin": "core"
+    }
+  ]
+}

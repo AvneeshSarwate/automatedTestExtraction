@@ -1,0 +1,784 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r05",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r05",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r05",
+   "inputs": {
+    "id": {
+     "value": "r05"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "FRA"
+    },
+    "destLocode": {
+     "value": "DEFRA"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "120"
+    },
+    "volumeCbm": {
+     "value": "1.4"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "UN3481"
+    },
+    "incoterm": {
+     "value": "FCA"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5530"
+    },
+    "consigneeName": {
+     "value": "Rhein Elektronik GmbH"
+    },
+    "goodsDescription": {
+     "value": "Lithium ion batteries packed with equipment"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "2f725bbd1f405a1ed0336abaf85ddfeb6902a9984a76fd877c3b5cc3b5085a82",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "08/28"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "8d23cf6c86e834a7aa6eded54c26ce2bb2e74903538c61bdd5d2197997ab2f72",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "ON_HOLD"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-11012.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540145383
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540145383,
+   "rowId": "r05",
+   "inputs": {
+    "id": {
+     "value": "r05"
+    },
+    "username": {
+     "value": "northwind.ship"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "hong"
+    },
+    "originLocode": {
+     "value": "HKHKG"
+    },
+    "destQuery": {
+     "value": "FRA"
+    },
+    "destLocode": {
+     "value": "DEFRA"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "120"
+    },
+    "volumeCbm": {
+     "value": "1.4"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "UN3481"
+    },
+    "incoterm": {
+     "value": "FCA"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "NW-5530"
+    },
+    "consigneeName": {
+     "value": "Rhein Elektronik GmbH"
+    },
+    "goodsDescription": {
+     "value": "Lithium ion batteries packed with equipment"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "2f725bbd1f405a1ed0336abaf85ddfeb6902a9984a76fd877c3b5cc3b5085a82",
+     "length": 16
+    },
+    "cardExpiry": {
+     "value": "08/28"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "8d23cf6c86e834a7aa6eded54c26ce2bb2e74903538c61bdd5d2197997ab2f72",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "ON_HOLD"
+    },
+    "shipmentRef": {
+     "value": "SHP-NWT-11012"
+    },
+    "docType": {
+     "value": "DGD"
+    },
+    "docFileName": {
+     "value": "dgd-11012.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540145383,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540145411,
+   "name": "username",
+   "value": "northwind.ship"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540145416,
+   "name": "password",
+   "secret": true,
+   "sha256": "2d4dc5828ee4d4e65e24bf8ad82ec6e24696b6914e76fbb2173978756bfd5ed4",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "b8511dc4-5129-4d16-a372-71338717789d",
+   "t": 1795540145523
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "b8511dc4-5129-4d16-a372-71338717789d",
+   "t": 1795540145523
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540145533,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540145535,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "b8511dc4-5129-4d16-a372-71338717789d"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540145541,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540145541,
+   "name": "mode",
+   "value": "AIR"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540145545,
+   "name": "originQuery",
+   "value": "hong"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540145550,
+   "name": "originLocode",
+   "value": "HKHKG"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "f623159bf590b1b7",
+   "b64": "9iMVm/WQsbc=",
+   "t": 1795540145803
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=hong&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540145805
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540145854,
+   "name": "destQuery",
+   "value": "FRA"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540145861,
+   "name": "destLocode",
+   "value": "DEFRA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "2592218acffd560c",
+   "b64": "JZIhis/9Vgw=",
+   "t": 1795540146116
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=FRA&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540146116
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540146149,
+   "name": "weightKg",
+   "value": "120"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540146155,
+   "name": "volumeCbm",
+   "value": "1.4"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540146158,
+   "name": "hazmat",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540146185,
+   "name": "unNumber",
+   "value": "UN3481"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540146190,
+   "name": "incoterm",
+   "value": "FCA"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "2a82e77d-cfe5-4d62-be1f-0e026c969b44",
+   "t": 1795540146231
+  },
+  {
+   "kind": "gen.random",
+   "hex": "8244e9e0d3386e81",
+   "b64": "gkTp4NM4boE=",
+   "t": 1795540146231
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540146232
+  },
+  {
+   "kind": "gen.random",
+   "hex": "5524029fbf88ae12",
+   "b64": "VSQCn7+IrhI=",
+   "t": 1795540146748
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_064d10d747d32f5b",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540146749
+  },
+  {
+   "kind": "gen.random",
+   "hex": "45f43a08aa3af26b",
+   "b64": "RfQ6CKo68ms=",
+   "t": 1795540147255
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_064d10d747d32f5b",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540147255
+  },
+  {
+   "kind": "gen.random",
+   "hex": "98cb71d0a9b0610b",
+   "b64": "mMtx0KmwYQs=",
+   "t": 1795540147760
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_064d10d747d32f5b",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540147760
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540148047,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540148051,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "b8511dc4-5129-4d16-a372-71338717789d"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540148051,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540148057,
+   "name": "offerTotal",
+   "actual": "$1,548.80",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540148060,
+   "name": "offerCarrier",
+   "actual": "Skybridge Express",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540148061,
+   "name": "service",
+   "value": "EXPRESS"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "fae87f34dcfa25e0",
+   "b64": "+uh/NNz6JeA=",
+   "t": 1795540148082
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_e7456d5a975c8ff9/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540148082
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_064d10d747d32f5b\",\"offerId\":\"ofr_e7456d5a975c8ff9\",\"service\":\"EXPRESS\",\"holdId\":\"hld_26107287afc4bca6\"}",
+   "t": 1795540148096
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "7e9142ac-9a97-4897-875f-4b840e1b4041",
+   "t": 1795540148114
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "7e9142ac-9a97-4897-875f-4b840e1b4041",
+   "t": 1795540148114
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "dbdc0850-7126-4adc-97fe-705285adfac9",
+   "t": 1795540148114
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540148114
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540148133,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540148134,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "b8511dc4-5129-4d16-a372-71338717789d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_064d10d747d32f5b\",\"offerId\":\"ofr_e7456d5a975c8ff9\",\"service\":\"EXPRESS\",\"holdId\":\"hld_26107287afc4bca6\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_26107287afc4bca6"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540148134,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540148135,
+   "name": "poNumber",
+   "value": "NW-5530"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540148139,
+   "name": "consigneeName",
+   "value": "Rhein Elektronik GmbH"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540148142,
+   "name": "goodsDescription",
+   "value": "Lithium ion batteries packed with equipment"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540148148,
+   "name": "grandTotal",
+   "actual": "$1,548.80",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540148173,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540148174,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "b8511dc4-5129-4d16-a372-71338717789d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_064d10d747d32f5b\",\"offerId\":\"ofr_e7456d5a975c8ff9\",\"service\":\"EXPRESS\",\"holdId\":\"hld_26107287afc4bca6\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_26107287afc4bca6"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540148174,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540148175,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "2f725bbd1f405a1ed0336abaf85ddfeb6902a9984a76fd877c3b5cc3b5085a82",
+   "length": 16
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540148189,
+   "name": "cardExpiry",
+   "value": "08/28"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540148194,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "8d23cf6c86e834a7aa6eded54c26ce2bb2e74903538c61bdd5d2197997ab2f72",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.05134037085614973,
+   "t": 1795540148221
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540148222,
+   "name": "pay and book"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540148224,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "b8511dc4-5129-4d16-a372-71338717789d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_064d10d747d32f5b\",\"offerId\":\"ofr_e7456d5a975c8ff9\",\"service\":\"EXPRESS\",\"holdId\":\"hld_26107287afc4bca6\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_26107287afc4bca6"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540148224,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_1ujc3wei\"}",
+   "t": 1795540148236
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540148236
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:token\",\"requestId\":\"req_1ujc3wei\",\"token\":{\"id\":\"tok_b8f02d6157c545c80a8f3316\",\"card\":{\"brand\":\"mastercard\",\"last4\":\"4444\",\"exp_month\":8,\"exp_year\":2028}}}",
+   "t": 1795540148238
+  },
+  {
+   "kind": "gen.random",
+   "hex": "5cd0e61d8f51289d",
+   "b64": "XNDmHY9RKJ0=",
+   "t": 1795540148245
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-C6WH4",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540148245
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540148265,
+   "name": "bookingRef",
+   "actual": "FBK-261124-C6WH4",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "a62549a71110740f",
+   "b64": "piVJpxEQdA8=",
+   "t": 1795540148850
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-C6WH4",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540148850
+  },
+  {
+   "kind": "gen.random",
+   "hex": "2231da3dea83e7a3",
+   "b64": "IjHaPeqD56M=",
+   "t": 1795540149457
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-C6WH4",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540149458
+  },
+  {
+   "kind": "gen.random",
+   "hex": "032b656d6540919f",
+   "b64": "AytlbWVAkZ8=",
+   "t": 1795540150065
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-C6WH4",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540150065
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540150578,
+   "name": "bookingStatus",
+   "actual": "On hold",
+   "expected": "On hold"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540150581,
+   "name": "bookingTotal",
+   "actual": "$1,548.80",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540150588,
+   "name": "bookingPo",
+   "actual": "NW-5530",
+   "expected": "NW-5530"
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540150588,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540150590,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "b8511dc4-5129-4d16-a372-71338717789d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_064d10d747d32f5b\",\"offerId\":\"ofr_e7456d5a975c8ff9\",\"service\":\"EXPRESS\",\"holdId\":\"hld_26107287afc4bca6\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-C6WH4"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540150590
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540150591,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "b8511dc4-5129-4d16-a372-71338717789d"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_064d10d747d32f5b\",\"offerId\":\"ofr_e7456d5a975c8ff9\",\"service\":\"EXPRESS\",\"holdId\":\"hld_26107287afc4bca6\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-C6WH4"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540150591,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "202a878d4609da52e2cc0f2d394fba846621c0ab420e2a9796d2289e59558e05"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,800 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r10",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r10",
+  "project": "chromium",
+  "repeatEachIndex": 0,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r10",
+   "inputs": {
+    "id": {
+     "value": "r10"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "dubai"
+    },
+    "originLocode": {
+     "value": "AEJEA"
+    },
+    "destQuery": {
+     "value": "nhava"
+    },
+    "destLocode": {
+     "value": "INNSA"
+    },
+    "containerType": {
+     "value": "40GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1993"
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "INI-7790"
+    },
+    "consigneeName": {
+     "value": "Bharat Coatings Pvt Ltd"
+    },
+    "goodsDescription": {
+     "value": "Flammable liquid, n.o.s."
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "74462c1b7085f889693e117cbed89d5398f3b7051ae881cbc4620df290945294",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "01/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540080152
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540080152,
+   "rowId": "r10",
+   "inputs": {
+    "id": {
+     "value": "r10"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "INI"
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "dubai"
+    },
+    "originLocode": {
+     "value": "AEJEA"
+    },
+    "destQuery": {
+     "value": "nhava"
+    },
+    "destLocode": {
+     "value": "INNSA"
+    },
+    "containerType": {
+     "value": "40GP"
+    },
+    "containerCount": {
+     "value": "1"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1993"
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "ECONOMY"
+    },
+    "poNumber": {
+     "value": "INI-7790"
+    },
+    "consigneeName": {
+     "value": "Bharat Coatings Pvt Ltd"
+    },
+    "goodsDescription": {
+     "value": "Flammable liquid, n.o.s."
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "74462c1b7085f889693e117cbed89d5398f3b7051ae881cbc4620df290945294",
+     "length": 19
+    },
+    "cardExpiry": {
+     "value": "01/29"
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f",
+     "length": 3
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-INI-77002"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-77002.pdf"
+    },
+    "expectDoc": {
+     "value": "REJECTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540080152,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540080183,
+   "name": "username",
+   "value": "broker.lee"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540080187,
+   "name": "password",
+   "secret": true,
+   "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+   "length": 10
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540080296,
+   "name": "accountCode",
+   "value": "INI"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "e56d4448-020b-457d-acf7-69f7c815b650",
+   "t": 1795540080348
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "e56d4448-020b-457d-acf7-69f7c815b650",
+   "t": 1795540080349
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540080362,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540080364,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "e56d4448-020b-457d-acf7-69f7c815b650"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540080370,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540080370,
+   "name": "mode",
+   "value": "FCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540080375,
+   "name": "originQuery",
+   "value": "dubai"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540080380,
+   "name": "originLocode",
+   "value": "AEJEA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "a6ebbe80ac678adb",
+   "b64": "puu+gKxnits=",
+   "t": 1795540080631
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=dubai&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540080632
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540080695,
+   "name": "destQuery",
+   "value": "nhava"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540080701,
+   "name": "destLocode",
+   "value": "INNSA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "9f011482f3690a46",
+   "b64": "nwEUgvNpCkY=",
+   "t": 1795540080951
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=nhava&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540080952
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540081034,
+   "name": "containerType",
+   "value": "40GP"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540081039,
+   "name": "containerCount",
+   "value": "1"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540081043,
+   "name": "hazmat",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540081077,
+   "name": "unNumber",
+   "value": "1993"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540081081,
+   "name": "incoterm",
+   "value": "DDP"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "181b20cb-8cc7-4853-a960-0b033aa1e2e3",
+   "t": 1795540081108
+  },
+  {
+   "kind": "gen.random",
+   "hex": "8a439996c59db841",
+   "b64": "ikOZlsWduEE=",
+   "t": 1795540081109
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540081109
+  },
+  {
+   "kind": "gen.random",
+   "hex": "b22201a015bbea03",
+   "b64": "siIBoBW76gM=",
+   "t": 1795540081624
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_14d54cc88b211765",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540081624
+  },
+  {
+   "kind": "gen.random",
+   "hex": "0eee653e36bb46ce",
+   "b64": "Du5lPja7Rs4=",
+   "t": 1795540082134
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_14d54cc88b211765",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540082134
+  },
+  {
+   "kind": "gen.random",
+   "hex": "fac6df78982d0efd",
+   "b64": "+sbfeJgtDv0=",
+   "t": 1795540082641
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_14d54cc88b211765",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540082642
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540082922,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540082925,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "e56d4448-020b-457d-acf7-69f7c815b650"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540082925,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540082930,
+   "name": "offerTotal",
+   "actual": "$1,694.13",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540082934,
+   "name": "offerCarrier",
+   "actual": "Pacific Meridian Shipping",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540082934,
+   "name": "service",
+   "value": "ECONOMY"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "45c19a78c00ddc8e",
+   "b64": "RcGaeMAN3I4=",
+   "t": 1795540082941
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_e8f3e0e509c6ad83/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540082941
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_14d54cc88b211765\",\"offerId\":\"ofr_e8f3e0e509c6ad83\",\"service\":\"ECONOMY\",\"holdId\":\"hld_a905f6d3374d0383\"}",
+   "t": 1795540082957
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "a88715a4-eb7b-42e0-973f-2c52d89e921e",
+   "t": 1795540082975
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "__pg_muid",
+   "value": "a88715a4-eb7b-42e0-973f-2c52d89e921e",
+   "t": 1795540082975
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "528c87c2-6ba5-4ca0-a048-938c7df6b361",
+   "t": 1795540082975
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:ready\",\"v\":\"1.4.2\"}",
+   "t": 1795540082975
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540082995,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540082997,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "e56d4448-020b-457d-acf7-69f7c815b650"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_14d54cc88b211765\",\"offerId\":\"ofr_e8f3e0e509c6ad83\",\"service\":\"ECONOMY\",\"holdId\":\"hld_a905f6d3374d0383\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_a905f6d3374d0383"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540082997,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540082997,
+   "name": "poNumber",
+   "value": "INI-7790"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540083001,
+   "name": "consigneeName",
+   "value": "Bharat Coatings Pvt Ltd"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540083005,
+   "name": "goodsDescription",
+   "value": "Flammable liquid, n.o.s."
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540083010,
+   "name": "grandTotal",
+   "actual": "$1,694.13",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540083034,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540083036,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "e56d4448-020b-457d-acf7-69f7c815b650"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_14d54cc88b211765\",\"offerId\":\"ofr_e8f3e0e509c6ad83\",\"service\":\"ECONOMY\",\"holdId\":\"hld_a905f6d3374d0383\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_a905f6d3374d0383"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540083036,
+   "name": "pay and book"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540083036,
+   "name": "cardNumber",
+   "secret": true,
+   "sha256": "74462c1b7085f889693e117cbed89d5398f3b7051ae881cbc4620df290945294",
+   "length": 19
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540083050,
+   "name": "cardExpiry",
+   "value": "01/29"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540083054,
+   "name": "cardCvc",
+   "secret": true,
+   "sha256": "9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f",
+   "length": 3
+  },
+  {
+   "kind": "gen.mathRandom",
+   "value": 0.4046971952649262,
+   "t": 1795540083109
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540083111,
+   "name": "pay and book"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://localhost:4711",
+   "data": "{\"type\":\"paygate:tokenize\",\"requestId\":\"req_ekhjvu2x\"}",
+   "t": 1795540083113
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/v1/tokens",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at http://127.0.0.1:4712/elements/v1/card.js:20:5",
+   "t": 1795540083113
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540083115,
+   "label": "pay and book",
+   "local": {
+    "fp.deviceId": "e56d4448-020b-457d-acf7-69f7c815b650"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_14d54cc88b211765\",\"offerId\":\"ofr_e8f3e0e509c6ad83\",\"service\":\"ECONOMY\",\"holdId\":\"hld_a905f6d3374d0383\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_a905f6d3374d0383"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540083115,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "frame.message",
+   "origin": "http://127.0.0.1:4712",
+   "data": "{\"type\":\"paygate:token\",\"requestId\":\"req_ekhjvu2x\",\"token\":{\"id\":\"tok_d5dfe4204120e1528deddb30\",\"card\":{\"brand\":\"mastercard\",\"last4\":\"4444\",\"exp_month\":1,\"exp_year\":2029}}}",
+   "t": 1795540083115
+  },
+  {
+   "kind": "gen.random",
+   "hex": "1ee0861f4cadb3bd",
+   "b64": "HuCGH0yts70=",
+   "t": 1795540083123
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-ZXDR3",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540083123
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540083141,
+   "name": "bookingRef",
+   "actual": "FBK-261124-ZXDR3",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "ca08384a9b454874",
+   "b64": "ygg4SptFSHQ=",
+   "t": 1795540083727
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-ZXDR3",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540083727
+  },
+  {
+   "kind": "gen.random",
+   "hex": "7ce979cc47d87d6e",
+   "b64": "fOl5zEfYfW4=",
+   "t": 1795540084333
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-ZXDR3",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540084334
+  },
+  {
+   "kind": "gen.random",
+   "hex": "19b7152b05223512",
+   "b64": "GbcVKwUiNRI=",
+   "t": 1795540084938
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-ZXDR3",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540084938
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540085450,
+   "name": "bookingStatus",
+   "actual": "Confirmed",
+   "expected": "Confirmed"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540085452,
+   "name": "bookingTotal",
+   "actual": "$1,694.13",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540085456,
+   "name": "bookingPo",
+   "actual": "INI-7790",
+   "expected": "INI-7790"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540085461,
+   "name": "carrierRef",
+   "actual": "PAC89370920",
+   "expected": {
+    "regex": "^[A-Z]{3}\\d{8}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540085461,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540085463,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "e56d4448-020b-457d-acf7-69f7c815b650"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_14d54cc88b211765\",\"offerId\":\"ofr_e8f3e0e509c6ad83\",\"service\":\"ECONOMY\",\"holdId\":\"hld_a905f6d3374d0383\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-ZXDR3"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540085463
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540085465,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "e56d4448-020b-457d-acf7-69f7c815b650"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_14d54cc88b211765\",\"offerId\":\"ofr_e8f3e0e509c6ad83\",\"service\":\"ECONOMY\",\"holdId\":\"hld_a905f6d3374d0383\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-ZXDR3"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540085466,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "8bb56b0ebb339b4ddebfa419e82e479d0e1692c12994afecaa3cd22a9555e5d9"
+    }
+   ]
+  }
+ ]
+}

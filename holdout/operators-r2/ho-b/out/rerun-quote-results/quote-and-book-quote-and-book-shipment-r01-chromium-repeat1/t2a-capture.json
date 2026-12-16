@@ -1,0 +1,712 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r01",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r01",
+  "project": "chromium",
+  "repeatEachIndex": 1,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r01",
+   "inputs": {
+    "id": {
+     "value": "r01"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Rotter"
+    },
+    "originLocode": {
+     "value": "NLRTM"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "PO-88123"
+    },
+    "consigneeName": {
+     "value": "Shanghai Hengli Trading Co."
+    },
+    "goodsDescription": {
+     "value": "Industrial valves"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "commercial-invoice-88123.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540122466
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540122467,
+   "rowId": "r01",
+   "inputs": {
+    "id": {
+     "value": "r01"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "Rotter"
+    },
+    "originLocode": {
+     "value": "NLRTM"
+    },
+    "destQuery": {
+     "value": "Shang"
+    },
+    "destLocode": {
+     "value": "CNSHA"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "2"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "FOB"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "PO-88123"
+    },
+    "consigneeName": {
+     "value": "Shanghai Hengli Trading Co."
+    },
+    "goodsDescription": {
+     "value": "Industrial valves"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "CI"
+    },
+    "docFileName": {
+     "value": "commercial-invoice-88123.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540122467,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540122505,
+   "name": "username",
+   "value": "acme.ops"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540122524,
+   "name": "password",
+   "secret": true,
+   "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "533a531f-91c5-45c1-9063-b0fb81347b6f",
+   "t": 1795540122646
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "533a531f-91c5-45c1-9063-b0fb81347b6f",
+   "t": 1795540122646
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540122658,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540122662,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "533a531f-91c5-45c1-9063-b0fb81347b6f"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540122670,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540122671,
+   "name": "mode",
+   "value": "FCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540122676,
+   "name": "originQuery",
+   "value": "Rotter"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540122682,
+   "name": "originLocode",
+   "value": "NLRTM"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "7fdb1756ed2cbd08",
+   "b64": "f9sXVu0svQg=",
+   "t": 1795540122934
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=Rotter&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540122934
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540122977,
+   "name": "destQuery",
+   "value": "Shang"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540122983,
+   "name": "destLocode",
+   "value": "CNSHA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "c413736d956e64f0",
+   "b64": "xBNzbZVuZPA=",
+   "t": 1795540123234
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=Shang&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540123234
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540123310,
+   "name": "containerType",
+   "value": "40HC"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540123314,
+   "name": "containerCount",
+   "value": "2"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540123323,
+   "name": "incoterm",
+   "value": "FOB"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "d663e31c-4c41-420b-90b9-d2a9c9251688",
+   "t": 1795540123355
+  },
+  {
+   "kind": "gen.random",
+   "hex": "e691462da3424c2b",
+   "b64": "5pFGLaNCTCs=",
+   "t": 1795540123355
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540123356
+  },
+  {
+   "kind": "gen.random",
+   "hex": "adc94c8e268cdf8b",
+   "b64": "rclMjiaM34s=",
+   "t": 1795540123872
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_21b30401071801d7",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540123873
+  },
+  {
+   "kind": "gen.random",
+   "hex": "4ea33f62477f306d",
+   "b64": "TqM/Ykd/MG0=",
+   "t": 1795540124381
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_21b30401071801d7",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540124381
+  },
+  {
+   "kind": "gen.random",
+   "hex": "40f6e2b36c34e367",
+   "b64": "QPbis2w042c=",
+   "t": 1795540124887
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_21b30401071801d7",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540124888
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540125181,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540125184,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "533a531f-91c5-45c1-9063-b0fb81347b6f"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540125184,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540125189,
+   "name": "offerTotal",
+   "actual": "$5,665.23",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540125192,
+   "name": "offerCarrier",
+   "actual": "Nordline Container Lines",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540125192,
+   "name": "service",
+   "value": "STANDARD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "6b64fabdc3eb3784",
+   "b64": "a2T6vcPrN4Q=",
+   "t": 1795540125205
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_d1ae20c3436de13d/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540125205
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_21b30401071801d7\",\"offerId\":\"ofr_d1ae20c3436de13d\",\"service\":\"STANDARD\",\"holdId\":\"hld_2ba611f11e535c27\"}",
+   "t": 1795540125220
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540125251,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540125253,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "533a531f-91c5-45c1-9063-b0fb81347b6f"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_21b30401071801d7\",\"offerId\":\"ofr_d1ae20c3436de13d\",\"service\":\"STANDARD\",\"holdId\":\"hld_2ba611f11e535c27\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2ba611f11e535c27"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540125253,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540125253,
+   "name": "poNumber",
+   "value": "PO-88123"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540125257,
+   "name": "consigneeName",
+   "value": "Shanghai Hengli Trading Co."
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540125261,
+   "name": "goodsDescription",
+   "value": "Industrial valves"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540125267,
+   "name": "grandTotal",
+   "actual": "$5,665.23",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540125296,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540125298,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "533a531f-91c5-45c1-9063-b0fb81347b6f"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_21b30401071801d7\",\"offerId\":\"ofr_d1ae20c3436de13d\",\"service\":\"STANDARD\",\"holdId\":\"hld_2ba611f11e535c27\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_2ba611f11e535c27"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540125298,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540125347,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "b7262bb95fb08a58",
+   "b64": "tyYruV+wilg=",
+   "t": 1795540125349
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-6GEK5",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540125349
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540125353,
+   "label": "confirm booking",
+   "local": {
+    "fp.deviceId": "533a531f-91c5-45c1-9063-b0fb81347b6f"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_21b30401071801d7\",\"offerId\":\"ofr_d1ae20c3436de13d\",\"service\":\"STANDARD\",\"holdId\":\"hld_2ba611f11e535c27\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-6GEK5"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540125353,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540125369,
+   "name": "bookingRef",
+   "actual": "FBK-261124-6GEK5",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "d3233daed21a96e7",
+   "b64": "0yM9rtIaluc=",
+   "t": 1795540125953
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-6GEK5",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540125954
+  },
+  {
+   "kind": "gen.random",
+   "hex": "ce38880f7a26c02c",
+   "b64": "zjiID3omwCw=",
+   "t": 1795540126559
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-6GEK5",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540126559
+  },
+  {
+   "kind": "gen.random",
+   "hex": "bc43d831d99b8f61",
+   "b64": "vEPYMdmbj2E=",
+   "t": 1795540127169
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-6GEK5",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540127169
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540127682,
+   "name": "bookingStatus",
+   "actual": "Confirmed",
+   "expected": "Confirmed"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540127686,
+   "name": "bookingTotal",
+   "actual": "$5,665.23",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540127693,
+   "name": "bookingPo",
+   "actual": "PO-88123",
+   "expected": "PO-88123"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540127699,
+   "name": "carrierRef",
+   "actual": "NOR54035492",
+   "expected": {
+    "regex": "^[A-Z]{3}\\d{8}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540127699,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540127701,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "533a531f-91c5-45c1-9063-b0fb81347b6f"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_21b30401071801d7\",\"offerId\":\"ofr_d1ae20c3436de13d\",\"service\":\"STANDARD\",\"holdId\":\"hld_2ba611f11e535c27\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-6GEK5"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540127702
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540127704,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "533a531f-91c5-45c1-9063-b0fb81347b6f"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_21b30401071801d7\",\"offerId\":\"ofr_d1ae20c3436de13d\",\"service\":\"STANDARD\",\"holdId\":\"hld_2ba611f11e535c27\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-6GEK5"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540127705,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "724f8645123fd56a0515e64d3127108aee29a1666135c498abfb096ec3242913"
+    }
+   ]
+  }
+ ]
+}

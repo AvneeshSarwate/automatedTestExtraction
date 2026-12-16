@@ -1,0 +1,745 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r11",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r11",
+  "project": "chromium",
+  "repeatEachIndex": 0,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r11",
+   "inputs": {
+    "id": {
+     "value": "r11"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "hamburg"
+    },
+    "destLocode": {
+     "value": "DEHAM"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "4"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88170"
+    },
+    "consigneeName": {
+     "value": "Hanse Maschinenbau AG"
+    },
+    "goodsDescription": {
+     "value": "CNC machine tools"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "250,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-88170.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540085529
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540085530,
+   "rowId": "r11",
+   "inputs": {
+    "id": {
+     "value": "r11"
+    },
+    "username": {
+     "value": "acme.ops"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+     "length": 11
+    },
+    "accountCode": {
+     "value": ""
+    },
+    "mode": {
+     "value": "FCL"
+    },
+    "originQuery": {
+     "value": "shanghai"
+    },
+    "originLocode": {
+     "value": "CNSHA"
+    },
+    "destQuery": {
+     "value": "hamburg"
+    },
+    "destLocode": {
+     "value": "DEHAM"
+    },
+    "containerType": {
+     "value": "40HC"
+    },
+    "containerCount": {
+     "value": "4"
+    },
+    "weightKg": {
+     "value": ""
+    },
+    "volumeCbm": {
+     "value": ""
+    },
+    "hazmat": {
+     "value": "no"
+    },
+    "unNumber": {
+     "value": ""
+    },
+    "incoterm": {
+     "value": "DDP"
+    },
+    "service": {
+     "value": "EXPRESS"
+    },
+    "poNumber": {
+     "value": "PO-88170"
+    },
+    "consigneeName": {
+     "value": "Hanse Maschinenbau AG"
+    },
+    "goodsDescription": {
+     "value": "CNC machine tools"
+    },
+    "insurance": {
+     "value": "yes"
+    },
+    "cargoValue": {
+     "value": "250,000"
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "CONFIRMED"
+    },
+    "shipmentRef": {
+     "value": "SHP-ACM-24017"
+    },
+    "docType": {
+     "value": "PL"
+    },
+    "docFileName": {
+     "value": "packing-list-88170.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540085530,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540085559,
+   "name": "username",
+   "value": "acme.ops"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540085563,
+   "name": "password",
+   "secret": true,
+   "sha256": "13864a7a3a1bcc8db04a7a7f79b961fdddfff71fa96cff67f3a082914fce75e9",
+   "length": 11
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "fb230a50-fc78-45d8-839a-f3d3296b97c9",
+   "t": 1795540085672
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "fb230a50-fc78-45d8-839a-f3d3296b97c9",
+   "t": 1795540085673
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540085682,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540085684,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "fb230a50-fc78-45d8-839a-f3d3296b97c9"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540085689,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540085690,
+   "name": "mode",
+   "value": "FCL"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540085693,
+   "name": "originQuery",
+   "value": "shanghai"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540085698,
+   "name": "originLocode",
+   "value": "CNSHA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "04c4c2b2a6889808",
+   "b64": "BMTCsqaImAg=",
+   "t": 1795540085950
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=shanghai&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540085951
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540086019,
+   "name": "destQuery",
+   "value": "hamburg"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540086025,
+   "name": "destLocode",
+   "value": "DEHAM"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "7bcbbde698c5c859",
+   "b64": "e8u95pjFyFk=",
+   "t": 1795540086276
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=hamburg&kind=sea&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540086276
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540086316,
+   "name": "containerType",
+   "value": "40HC"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540086320,
+   "name": "containerCount",
+   "value": "4"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540086323,
+   "name": "incoterm",
+   "value": "DDP"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "5bae24e2-4b57-429e-a56e-999af2e52f7b",
+   "t": 1795540086349
+  },
+  {
+   "kind": "gen.random",
+   "hex": "809c3244c02482b0",
+   "b64": "gJwyRMAkgrA=",
+   "t": 1795540086349
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540086349
+  },
+  {
+   "kind": "gen.random",
+   "hex": "a571f442b14f79dd",
+   "b64": "pXH0QrFPed0=",
+   "t": 1795540086866
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_f5fdb5e19fca2bfc",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540086867
+  },
+  {
+   "kind": "gen.random",
+   "hex": "a33946a7b61ee409",
+   "b64": "ozlGp7Ye5Ak=",
+   "t": 1795540087374
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_f5fdb5e19fca2bfc",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540087375
+  },
+  {
+   "kind": "gen.random",
+   "hex": "b9b8a346b96e5aeb",
+   "b64": "ubijRrluWus=",
+   "t": 1795540087881
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_f5fdb5e19fca2bfc",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540087882
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540088176,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540088178,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "fb230a50-fc78-45d8-839a-f3d3296b97c9"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540088178,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540088181,
+   "name": "offerTotal",
+   "actual": "$15,091.17",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540088183,
+   "name": "offerCarrier",
+   "actual": "Nordline Priority",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540088183,
+   "name": "service",
+   "value": "EXPRESS"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "dde247cd45d1acf5",
+   "b64": "3eJHzUXRrPU=",
+   "t": 1795540088197
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_584c17b7795dfe16/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540088198
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_f5fdb5e19fca2bfc\",\"offerId\":\"ofr_584c17b7795dfe16\",\"service\":\"EXPRESS\",\"holdId\":\"hld_24559fc2cc57c37f\"}",
+   "t": 1795540088212
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540088245,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540088247,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "fb230a50-fc78-45d8-839a-f3d3296b97c9"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f5fdb5e19fca2bfc\",\"offerId\":\"ofr_584c17b7795dfe16\",\"service\":\"EXPRESS\",\"holdId\":\"hld_24559fc2cc57c37f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_24559fc2cc57c37f"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540088247,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540088247,
+   "name": "poNumber",
+   "value": "PO-88170"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540088251,
+   "name": "consigneeName",
+   "value": "Hanse Maschinenbau AG"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540088254,
+   "name": "goodsDescription",
+   "value": "CNC machine tools"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540088258,
+   "name": "insurance",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540088290,
+   "name": "cargoValue",
+   "value": "250,000"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "8ef72736aacc576f",
+   "b64": "jvcnNqrMV28=",
+   "t": 1795540088645
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/insurance/quote?holdId=hld_24559fc2cc57c37f&insuredValue=250000",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/booking.js?v=2026.11.3:20:22\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540088646
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540089091,
+   "name": "insurancePremium",
+   "actual": "$875.00",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540089093,
+   "name": "grandTotal",
+   "actual": "$15,966.17",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540089106,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540089109,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "fb230a50-fc78-45d8-839a-f3d3296b97c9"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f5fdb5e19fca2bfc\",\"offerId\":\"ofr_584c17b7795dfe16\",\"service\":\"EXPRESS\",\"holdId\":\"hld_24559fc2cc57c37f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_24559fc2cc57c37f"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540089109,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540089157,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "9a539ab531f7f34d",
+   "b64": "mlOatTH3800=",
+   "t": 1795540089159
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-9XPB5",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540089159
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540089163,
+   "label": "confirm booking",
+   "local": {
+    "fp.deviceId": "fb230a50-fc78-45d8-839a-f3d3296b97c9"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f5fdb5e19fca2bfc\",\"offerId\":\"ofr_584c17b7795dfe16\",\"service\":\"EXPRESS\",\"holdId\":\"hld_24559fc2cc57c37f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-9XPB5"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540089163,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540089180,
+   "name": "bookingRef",
+   "actual": "FBK-261124-9XPB5",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "76b5a7b01afaf63e",
+   "b64": "drWnsBr69j4=",
+   "t": 1795540089762
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-9XPB5",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540089763
+  },
+  {
+   "kind": "gen.random",
+   "hex": "bee1beea305e2108",
+   "b64": "vuG+6jBeIQg=",
+   "t": 1795540090368
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-9XPB5",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540090368
+  },
+  {
+   "kind": "gen.random",
+   "hex": "7ad90fede3f12733",
+   "b64": "etkP7ePxJzM=",
+   "t": 1795540090974
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-9XPB5",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540090974
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540090988,
+   "name": "bookingStatus",
+   "actual": "Confirmed",
+   "expected": "Confirmed"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540090990,
+   "name": "bookingTotal",
+   "actual": "$15,966.17",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540090994,
+   "name": "bookingPo",
+   "actual": "PO-88170",
+   "expected": "PO-88170"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540090998,
+   "name": "carrierRef",
+   "actual": "NOR42183922",
+   "expected": {
+    "regex": "^[A-Z]{3}\\d{8}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540090998,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540090999,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "fb230a50-fc78-45d8-839a-f3d3296b97c9"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f5fdb5e19fca2bfc\",\"offerId\":\"ofr_584c17b7795dfe16\",\"service\":\"EXPRESS\",\"holdId\":\"hld_24559fc2cc57c37f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-9XPB5"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540091000
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540091001,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "fb230a50-fc78-45d8-839a-f3d3296b97c9"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_f5fdb5e19fca2bfc\",\"offerId\":\"ofr_584c17b7795dfe16\",\"service\":\"EXPRESS\",\"holdId\":\"hld_24559fc2cc57c37f\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-9XPB5"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540091001,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "a0e2f3e82082c69b7691160d3723ec40047d4257d6a64cc0fa9ae990c070596d"
+    }
+   ]
+  }
+ ]
+}

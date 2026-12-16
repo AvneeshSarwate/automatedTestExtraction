@@ -1,0 +1,14 @@
+## dev-a (3)
+- [quote-and-bind-quote-and-b-540ac-r06-bop-il-florist-declined-chromium] outcome quoteStatus: mapValue(resp:GET /api/quotes/{}#0:body$.status; {"map":"{\"QUOTED\":\"Quoted\",\"REFERRED\":\"Referred to underwriting\"}"}) → missing but UI showed "Declined"
+- [quote-and-bind-quote-and-b-540ac-r06-bop-il-florist-declined-chromium-repeat1] outcome quoteStatus: mapValue(resp:GET /api/quotes/{}#0:body$.status; {"map":"{\"QUOTED\":\"Quoted\",\"REFERRED\":\"Referred to underwriting\"}"}) → missing but UI showed "Declined"
+- [quote-and-bind-quote-and-b-01856--il-consultant-card-monthly-chromium-repeat1] PATCH /api/quotes/{}#0 header.x-request-id: gen:uuid → (check failed) but UI sent "«secret:cardCvc»0cf47-d0a1-41e8-b286-730fb793ccd6"
+## dev-b (0)
+## ho-a-20261124 (7)
+- [change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email] POST /api/v1/appointments/{}/{}#0 header.if-match: "W/\"" + resp:GET /api/v1/appointments/{}#0:body$.id + ".2\"" → "W/\"apt_C9zBsR9RgXRZ.2\"" but UI sent "W/\"apt_C9zBsR9RgXRZ.1\""
+- [change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email] POST /api/v1/appointments/{}/{}#0 body$.reasonCode: mapValue(input.changeReason; {"map":"{\"Clinic initiated\":\"clinic_initiated\",\"Patient request\":\"patient_request\",\"Patient illness\":\"illness\"}"}) → (missing: mapValue not applicable) but UI sent "no_longer_needed"
+- [change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email-repeat1] POST /api/v1/appointments/{}/{}#0 header.if-match: "W/\"" + resp:GET /api/v1/appointments/{}#0:body$.id + ".2\"" → "W/\"apt_udRNiS9Kfd6D.2\"" but UI sent "W/\"apt_udRNiS9Kfd6D.1\""
+- [change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email-repeat1] POST /api/v1/appointments/{}/{}#0 body$.reasonCode: mapValue(input.changeReason; {"map":"{\"Clinic initiated\":\"clinic_initiated\",\"Patient request\":\"patient_request\",\"Patient illness\":\"illness\"}"}) → (missing: mapValue not applicable) but UI sent "no_longer_needed"
+- [change-appointment-existin-06a09-r10-bcx-specialist-followup] POST /api/v1/appointments/{}/{}#0 body$.reasonCode: mapValue(input.changeReason; {"map":"{\"No longer needed\":\"no_longer_needed\",\"Patient request\":\"patient_request\",\"Patient illness\":\"illness\"}"}) → (missing: mapValue not applicable) but UI sent "clinic_initiated"
+- [change-appointment-existin-06a09-r10-bcx-specialist-followup-repeat1] POST /api/v1/appointments/{}/{}#0 body$.reasonCode: mapValue(input.changeReason; {"map":"{\"No longer needed\":\"no_longer_needed\",\"Patient request\":\"patient_request\",\"Patient illness\":\"illness\"}"}) → (missing: mapValue not applicable) but UI sent "clinic_initiated"
+- [new-patient-booking-new-pa-60a93-r10-bcx-specialist-followup] POST /api/v1/patients#0 body$.sex: mapValue(input.sex; {"map":"{\"Male\":\"male\",\"Female\":\"female\",\"Prefer not to say\":\"unknown\"}"}) → (missing: mapValue not applicable) but UI sent "other"
+## pub-toolshop (0)

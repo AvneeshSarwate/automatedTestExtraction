@@ -1,0 +1,15 @@
+FINAL outputs (use these):
+  out/final/model.json        final executable model (settled WITHOUT --allow-origin, WITH out/decisions.json)
+  out/final/report.md         final settlement report
+  out/final/residue.json      final residue (16 items)
+  out/final/prediction.md/.json  final leave-one-row-out prediction (0 wrong)
+  out/final/replay.md/.json   final live replay (2 PASS, 36 FAIL)
+  out/decisions.json          operator decisions used for the final model
+
+NOT final (history / experiments):
+  out/settle1/                baseline settle/predict/replay, library v9, no decisions
+  out/settle2/                experiment: --allow-origin http://127.0.0.1:4712 + decisions, library v9 (settle only)
+  out/exp-allow-origin/       experiment: --allow-origin with final library v13 (settle + replay); rejected
+  out/rerun-quote-results/    diagnostic rerun of the quote spec (workers=1) to test response-body capture; not used for settling
+  out/explain/                `t2a explain` evidence files
+  out/suite-run.log, out/rerun-quote.log, out/server.log

@@ -1,0 +1,39 @@
+quote and book shipment {row} r01: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r02: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r03: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r04: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r05: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r06: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r07: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r08: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r09: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r10: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r11: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r12: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r13: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r14: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r15: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r16: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r17: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r18: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+quote and book shipment {row} r19: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r01: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r02: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r03: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r04: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r05: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r06: INCOMPLETE — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r07: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r08: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r09: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r10: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r11: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r12: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r13: INCOMPLETE — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r14: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r15: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r16: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r17: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r18: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+track shipment and upload document {row} r19: FAIL — GET /select-account#0: unsettled branch — followed the UI run of this row
+wrote out/settle1/replay.md

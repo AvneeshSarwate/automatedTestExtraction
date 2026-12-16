@@ -1,0 +1,2076 @@
+[
+ {
+  "id": "run|account-account-A06-es-wrong-country-change-repeat1",
+  "kind": "run",
+  "flowId": "account {row}",
+  "reason": "run account-account-A06-es-wrong-country-change-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P01-us-safepay-speaker",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P01-us-safepay-speaker has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P01-us-safepay-speaker-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P01-us-safepay-speaker-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P02-de-safepay-mouse-nosave",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P02-de-safepay-mouse-nosave has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P02-de-safepay-mouse-nosave-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P02-de-safepay-mouse-nosave-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P03-uk-mastercredit-tablet",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P03-uk-mastercredit-tablet has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P03-uk-mastercredit-tablet-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P03-uk-mastercredit-tablet-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P04-ca-mastercredit-speaker",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P04-ca-mastercredit-speaker has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P04-ca-mastercredit-speaker-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P04-ca-mastercredit-speaker-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P05-us-safepay-headset-qty4",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P05-us-safepay-headset-qty4 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P05-us-safepay-headset-qty4-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P05-us-safepay-headset-qty4-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P06-au-mastercredit-mouse",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P06-au-mastercredit-mouse has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P06-au-mastercredit-mouse-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P06-au-mastercredit-mouse-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P07-fr-safepay-laptop",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P07-fr-safepay-laptop has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P07-fr-safepay-laptop-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P07-fr-safepay-laptop-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P08-jp-mastercredit-speaker-qty3",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P08-jp-mastercredit-speaker-qty3 has status failed; excluded"
+ },
+ {
+  "id": "run|purchase-purchase-P08-jp-mastercredit-speaker-qty3-repeat1",
+  "kind": "run",
+  "flowId": "purchase {row}",
+  "reason": "run purchase-purchase-P08-jp-mastercredit-speaker-qty3-repeat1 has status failed; excluded"
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/GetAccountConfigurationRequest#0|cookie._ga",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/GetAccountConfigurationRequest#0",
+  "field": "cookie._ga",
+  "reason": "explained only by client-side state (cookieJar:_ga); not reproducible in API replay",
+  "runs": 5,
+  "samples": [
+   "GA1.1.409152585.1795552391",
+   "GA1.1.1590253983.1795552821",
+   "GA1.1.565245889.1795552834",
+   "GA1.1.130489611.1795552416"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/GetAccountConfigurationRequest#0|cookie._ga_TBPYED8WSW",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/GetAccountConfigurationRequest#0",
+  "field": "cookie._ga_TBPYED8WSW",
+  "reason": "explained only by client-side state (cookieJar:_ga_TBPYED8WSW); not reproducible in API replay",
+  "runs": 5,
+  "samples": [
+   "GS2.1.s1795552391$o1$g0$t1795552391$j60$l0$h0",
+   "GS2.1.s1795552820$o1$g0$t1795552820$j60$l0$h0",
+   "GS2.1.s1795552833$o1$g0$t1795552833$j60$l0$h0",
+   "GS2.1.s1795552416$o1$g0$t1795552416$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|GET /catalog/api/v1/categories#0|cookie._ga",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._ga",
+  "reason": "explained only by client-side state (cookieJar:_ga); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GA1.2.409152585.1795552391",
+   "GA1.2.1590253983.1795552821",
+   "GA1.2.37220242.1795552404",
+   "GA1.2.565245889.1795552834"
+  ]
+ },
+ {
+  "id": "account {row}|GET /catalog/api/v1/categories#0|cookie._ga_TBPYED8WSW",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._ga_TBPYED8WSW",
+  "reason": "explained only by client-side state (cookieJar:_ga_TBPYED8WSW); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.1.s1795552391$o1$g0$t1795552391$j60$l0$h0",
+   "GS2.1.s1795552820$o1$g0$t1795552820$j60$l0$h0",
+   "GS2.1.s1795552404$o1$g0$t1795552404$j60$l0$h0",
+   "GS2.1.s1795552833$o1$g0$t1795552833$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|GET /catalog/api/v1/categories#0|cookie._gid",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._gid",
+  "reason": "explained only by client-side state (cookieJar:_gid); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GA1.2.1008987946.1795552391",
+   "GA1.2.1207455417.1795552821",
+   "GA1.2.53788439.1795552404",
+   "GA1.2.1413009051.1795552834"
+  ]
+ },
+ {
+  "id": "account {row}|GET /catalog/api/v1/deals/search#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /catalog/api/v1/deals/search#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g0$t1795552391$j60$l0$h0",
+   "GS2.2.s1795552820$o1$g0$t1795552820$j60$l0$h0",
+   "GS2.2.s1795552404$o1$g0$t1795552404$j60$l0$h0",
+   "GS2.2.s1795552834$o1$g0$t1795552834$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/GetCountriesRequest#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/GetCountriesRequest#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552394$j57$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552824$j56$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552407$j57$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552837$j57$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/AccountCreateRequest#0|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/AccountCreateRequest#0",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>1 Beacon St</address><allowOffersPromotion>true</allowOffersPromotion><cityName>Boston</cityName><countryId>United States,us</countryId><email>aosav5j7j81k@example.com</email><firstName>Ivy</firstName><lastName>Chen</lastName><loginName>aosav5j7j81k</loginName><password>«redacted:password»</password><phoneNumber>6175550111</phoneNumber><stateProvince>MA</stateProvince><zipcode>02108</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>1 Beacon St</address><allowOffersPromotion>true</allowOffersPromotion><cityName>Boston</cityName><countryId>United States,us</countryId><email>aosav5sexvwp@example.com</email><firstName>Ivy</firstName><lastName>Chen</lastName><loginName>aosav5sexvwp</loginName><password>«redacted:password»</password><phoneNumber>6175550111</phoneNumber><stateProvince>MA</stateProvince><zipcode>02108</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>Jungfernstieg 7</address><allowOffersPromotion>false</allowOffersPromotion><cityName>Hamburg</cityName><countryId>Germany,de</countryId><email>aosav5jhti40@example.de</email><firstName>Jonas</firstName><lastName>Becker</lastName><loginName>aosav5jhti40</loginName><password>«redacted:password»</password><phoneNumber></phoneNumber><stateProvince></stateProvince><zipcode>20354</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>Jungfernstieg 7</address><allowOffersPromotion>false</allowOffersPromotion><cityName>Hamburg</cityName><countryId>Germany,de</countryId><email>aosav5spb8vu@example.de</email><firstName>Jonas</firstName><lastName>Becker</lastName><loginName>aosav5spb8vu</loginName><password>«redacted:password»</password><phoneNumber></phoneNumber><stateProvince></stateProvince><zipcode>20354</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/AccountLoginRequest#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/AccountLoginRequest#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552396$j55$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552825$j55$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552409$j55$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552838$j56$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|GET /order/api/v1/carts/{}#0|header.authorization",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /order/api/v1/carts/{}#0",
+  "field": "header.authorization",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "Basic «redacted:credentials»",
+   "Basic «redacted:credentials»",
+   "Basic «redacted:credentials»",
+   "Basic «redacted:credentials»"
+  ]
+ },
+ {
+  "id": "account {row}|GET /order/api/v1/carts/{}#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /order/api/v1/carts/{}#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552396$j55$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552826$j54$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552409$j55$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552838$j56$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/AccountLoginRequest#1|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/AccountLoginRequest#1",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>«redacted:password»</loginPassword><loginUser>aosav5j7j81k</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>«redacted:password»</loginPassword><loginUser>aosav5sexvwp</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>«redacted:wrongPassword»</loginPassword><loginUser>aosav5jhti40</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountLoginRequest xmlns=\"com.advantage.online.store.accountservice\"><email></email><loginPassword>«redacted:wrongPassword»</loginPassword><loginUser>aosav5spb8vu</loginUser></AccountLoginRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|GET /order/api/v1/carts/{}#1|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "GET /order/api/v1/carts/{}#1",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552399$j52$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552829$j51$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552412$j52$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552842$j52$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/AccountUpdateRequest#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/AccountUpdateRequest#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552401$j50$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552831$j49$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552414$j50$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552843$j51$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/AccountUpdateRequest#0|body",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/AccountUpdateRequest#0",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 11/11 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 11,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Chen</lastName><firstName>Ivy</firstName><accountId>490331759</accountId><countryId>United States,us</countryId><stateProvince>MA</stateProvince><cityName>Cambridge</cityName><address>1 Beacon St</address><zipcode>02108</zipcode><phoneNumber>6175550999</phoneNumber><email>aosav5j7j81k@example.com</email><accountType>20</accountType><allowOffersPromotion>true</allowOffersPromotion><base64Token>Basic «redacted:credentials»</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Chen</lastName><firstName>Ivy</firstName><accountId>216615137</accountId><countryId>United States,us</countryId><stateProvince>MA</stateProvince><cityName>Cambridge</cityName><address>1 Beacon St</address><zipcode>02108</zipcode><phoneNumber>6175550999</phoneNumber><email>aosav5sexvwp@example.com</email><accountType>20</accountType><allowOffersPromotion>true</allowOffersPromotion><base64Token>Basic «redacted:credentials»</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Becker</lastName><firstName>Jonas</firstName><accountId>961277128</accountId><countryId>Germany,de</countryId><stateProvince></stateProvince><cityName>Munich</cityName><address>Jungfernstieg 7</address><zipcode>20354</zipcode><phoneNumber>0891234567</phoneNumber><email>aosav5jhti40@example.de</email><accountType>20</accountType><allowOffersPromotion>false</allowOffersPromotion><base64Token>Basic «redacted:credentials»</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountUpdateRequest xmlns=\"com.advantage.online.store.accountservice\"><lastName>Becker</lastName><firstName>Jonas</firstName><accountId>495806682</accountId><countryId>Germany,de</countryId><stateProvince></stateProvince><cityName>Munich</cityName><address>Jungfernstieg 7</address><zipcode>20354</zipcode><phoneNumber>0891234567</phoneNumber><email>aosav5spb8vu@example.de</email><accountType>20</accountType><allowOffersPromotion>false</allowOffersPromotion><base64Token>Basic «redacted:credentials»</base64Token></AccountUpdateRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "account {row}|POST /accountservice/ws/AccountLogoutRequest#1|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "account {row}",
+  "stepId": "POST /accountservice/ws/AccountLogoutRequest#1",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 11,
+  "samples": [
+   "GS2.2.s1795552391$o1$g1$t1795552402$j49$l0$h0",
+   "GS2.2.s1795552820$o1$g1$t1795552832$j48$l0$h0",
+   "GS2.2.s1795552404$o1$g1$t1795552415$j49$l0$h0",
+   "GS2.2.s1795552834$o1$g1$t1795552845$j49$l0$h0"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|accountName",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.accountName",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 11,
+  "samples": [
+   "Ivy Chen",
+   "Jonas Becker",
+   "Karin Levi",
+   "Lakshmi Iyer"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|loggedInUser",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.loggedInUser",
+  "reason": "matches only the test's own input or request (gen:pattern:{\"pre\":\"aosav5\",\"suf\":\"\",\"cls\":\"lower\",\"min\":6,\"max\":6}) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 11,
+  "samples": [
+   "aosav5j7j81k",
+   "aosav5sexvwp",
+   "aosav5jhti40",
+   "aosav5spb8vu"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|registeredUser",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.registeredUser",
+  "reason": "matches only the test's own input or request (gen:pattern:{\"pre\":\"aosav5\",\"suf\":\"\",\"cls\":\"lower\",\"min\":6,\"max\":6}) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 11,
+  "samples": [
+   "aosav5j7j81k",
+   "aosav5sexvwp",
+   "aosav5jhti40",
+   "aosav5spb8vu"
+  ]
+ },
+ {
+  "id": "account {row}|<outcome>|updatedName",
+  "kind": "outcome",
+  "flowId": "account {row}",
+  "field": "outcome.updatedName",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 11,
+  "samples": [
+   "Ivy Chen",
+   "Jonas Becker",
+   "Karina Levi",
+   "Lakshmi Iyer"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /accountservice/ws/GetAccountConfigurationRequest#0|cookie._ga",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /accountservice/ws/GetAccountConfigurationRequest#0",
+  "field": "cookie._ga",
+  "reason": "explained only by client-side state (cookieJar:_ga); not reproducible in API replay",
+  "runs": 10,
+  "samples": [
+   "GA1.1.1621451226.1795623434",
+   "GA1.1.235646889.1795623543",
+   "GA1.1.994389179.1795623651",
+   "GA1.1.708599408.1795623759"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /accountservice/ws/GetAccountConfigurationRequest#0|cookie._ga_TBPYED8WSW",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /accountservice/ws/GetAccountConfigurationRequest#0",
+  "field": "cookie._ga_TBPYED8WSW",
+  "reason": "explained only by client-side state (cookieJar:_ga_TBPYED8WSW); not reproducible in API replay",
+  "runs": 10,
+  "samples": [
+   "GS2.1.s1795623434$o1$g0$t1795623434$j60$l0$h0",
+   "GS2.1.s1795623542$o1$g0$t1795623542$j60$l0$h0",
+   "GS2.1.s1795623651$o1$g0$t1795623651$j60$l0$h0",
+   "GS2.1.s1795623759$o1$g0$t1795623759$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/categories#0|cookie._ga",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._ga",
+  "reason": "explained only by client-side state (cookieJar:_ga); not reproducible in API replay",
+  "runs": 16,
+  "samples": [
+   "GA1.2.915277301.1795623218",
+   "GA1.2.454592122.1795623327",
+   "GA1.2.1621451226.1795623434",
+   "GA1.2.235646889.1795623543"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/categories#0|cookie._ga_TBPYED8WSW",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._ga_TBPYED8WSW",
+  "reason": "explained only by client-side state (cookieJar:_ga_TBPYED8WSW); not reproducible in API replay",
+  "runs": 16,
+  "samples": [
+   "GS2.1.s1795623218$o1$g0$t1795623218$j60$l0$h0",
+   "GS2.1.s1795623326$o1$g0$t1795623326$j60$l0$h0",
+   "GS2.1.s1795623434$o1$g0$t1795623434$j60$l0$h0",
+   "GS2.1.s1795623542$o1$g0$t1795623542$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/categories#0|cookie._gid",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/categories#0",
+  "field": "cookie._gid",
+  "reason": "explained only by client-side state (cookieJar:_gid); not reproducible in API replay",
+  "runs": 16,
+  "samples": [
+   "GA1.2.819419098.1795623218",
+   "GA1.2.1508802504.1795623327",
+   "GA1.2.1809700420.1795623434",
+   "GA1.2.744472606.1795623543"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/deals/search#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/deals/search#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 16,
+  "samples": [
+   "GS2.2.s1795623218$o1$g0$t1795623218$j60$l0$h0",
+   "GS2.2.s1795623326$o1$g0$t1795623326$j60$l0$h0",
+   "GS2.2.s1795623434$o1$g0$t1795623434$j60$l0$h0",
+   "GS2.2.s1795623542$o1$g0$t1795623542$j60$l0$h0"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /accountservice/ws/GetCountriesRequest#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /accountservice/ws/GetCountriesRequest#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 16,
+  "samples": [
+   "GS2.2.s1795623218$o1$g1$t1795623222$j56$l0$h0",
+   "GS2.2.s1795623326$o1$g1$t1795623330$j56$l0$h0",
+   "GS2.2.s1795623434$o1$g1$t1795623438$j56$l0$h0",
+   "GS2.2.s1795623542$o1$g1$t1795623546$j56$l0$h0"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /accountservice/ws/AccountCreateRequest#0|body",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /accountservice/ws/AccountCreateRequest#0",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 16/16 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 16,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>100 Congress Ave</address><allowOffersPromotion>true</allowOffersPromotion><cityName>Austin</cityName><countryId>United States,us</countryId><email>aospwbpa41k2@example.com</email><firstName>Alice</firstName><lastName>Walker</lastName><loginName>aospwbpa41k2</loginName><password>«redacted:password»</password><phoneNumber>5125550101</phoneNumber><stateProvince>TX</stateProvince><zipcode>78701</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>Unter den Linden 5</address><allowOffersPromotion>true</allowOffersPromotion><cityName>Berlin</cityName><countryId>Germany,de</countryId><email>aospwbrlurgq@example.org</email><firstName>Bernd</firstName><lastName>Keller</lastName><loginName>aospwbrlurgq</loginName><password>«redacted:password»</password><phoneNumber></phoneNumber><stateProvince></stateProvince><zipcode>10117</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>221B Baker Street</address><allowOffersPromotion>true</allowOffersPromotion><cityName>London</cityName><countryId>United Kingdom,uk</countryId><email>aospwbtwt5lo@example.co.uk</email><firstName>Clara</firstName><lastName>Hughes</lastName><loginName>aospwbtwt5lo</loginName><password>«redacted:password»</password><phoneNumber>2079460000</phoneNumber><stateProvince></stateProvince><zipcode>12345</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AccountCreateRequest xmlns=\"com.advantage.online.store.accountservice\"><accountType>USER</accountType><address>1 Yonge St</address><allowOffersPromotion>true</allowOffersPromotion><cityName>Toronto</cityName><countryId>Canada,ca</countryId><email>aospwbw8gt3q@example.ca</email><firstName>Dmitri</firstName><lastName>Novak</lastName><loginName>aospwbw8gt3q</loginName><password>«redacted:password»</password><phoneNumber>4165550199</phoneNumber><stateProvince>ON</stateProvince><zipcode>54321</zipcode></AccountCreateRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /accountservice/ws/AccountLoginRequest#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /accountservice/ws/AccountLoginRequest#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 16,
+  "samples": [
+   "GS2.2.s1795623218$o1$g1$t1795623223$j55$l0$h0",
+   "GS2.2.s1795623326$o1$g1$t1795623331$j55$l0$h0",
+   "GS2.2.s1795623434$o1$g1$t1795623439$j55$l0$h0",
+   "GS2.2.s1795623542$o1$g1$t1795623547$j55$l0$h0"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /order/api/v1/carts/{}#0|header.authorization",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /order/api/v1/carts/{}#0",
+  "field": "header.authorization",
+  "reason": "no heuristic explains it (unexplained) — note: in 16/16 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 16,
+  "samples": [
+   "Basic «redacted:credentials»",
+   "Basic «redacted:credentials»",
+   "Basic «redacted:credentials»",
+   "Basic «redacted:credentials»"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/categories/all_data#1|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/categories/all_data#1",
+  "reason": "39 different conditions fit equally (resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[0].attributes[5].attributeName in [\"DISPLAY\",\"DISPLAY SIZE\",\"WEIGHT\"] | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[0].attributes[5].attributeValue in [\"14\",\"14-diagonal HD WLED Brightview flat SVA (1366 x 768)\",\"2.3 lb\"] | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[0].colors[0].code == \"C3C3C3\" | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[0].colors[0].name == \"GRAY\" | …) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 12
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/products/{}#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/products/{}#0",
+  "reason": "40 different conditions fit equally (resp:GET /catalog/api/v1/categories/all_data#1:status == \"200\" | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[0].attributes[5].attributeName in [\"DISPLAY\",\"DISPLAY SIZE\",\"WEIGHT\"] | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[0].attributes[5].attributeValue in [\"14\",\"14-diagonal HD WLED Brightview flat SVA (1366 x 768)\",\"2.3 lb\"] | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[0].colors[0].code == \"C3C3C3\" | …) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 12
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/categories/{}/products#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/categories/{}/products#0",
+  "reason": "35 different conditions fit equally (resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[10].colors[0].code == \"414141\" | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[10].colors[0].name == \"BLACK\" | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[10].colors[1].code == \"C3C3C3\" | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[10].colors[1].name == \"GRAY\" | …) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 10
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/MostPopularComments#0|path[0]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/MostPopularComments#0",
+  "field": "path[0]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"catalog\")",
+  "runs": 2,
+  "samples": [
+   "catalog"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/MostPopularComments#0|path[1]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/MostPopularComments#0",
+  "field": "path[1]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"api\")",
+  "runs": 2,
+  "samples": [
+   "api"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/MostPopularComments#0|path[2]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/MostPopularComments#0",
+  "field": "path[2]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"v1\")",
+  "runs": 2,
+  "samples": [
+   "v1"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/MostPopularComments#0|path[3]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/MostPopularComments#0",
+  "field": "path[3]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"MostPopularComments\")",
+  "runs": 2,
+  "samples": [
+   "MostPopularComments"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/MostPopularComments#0|cookie._gat",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/MostPopularComments#0",
+  "field": "cookie._gat",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|GET /catalog/api/v1/MostPopularComments#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "GET /catalog/api/v1/MostPopularComments#0",
+  "reason": "conditional step seen in 1 row(s), absent in 7 row(s) — need ≥2 rows on each side to infer the condition",
+  "runs": 2
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[0]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[0]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"order\")",
+  "runs": 2,
+  "samples": [
+   "order"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[1]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[1]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"api\")",
+  "runs": 2,
+  "samples": [
+   "api"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[2]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[2]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"v1\")",
+  "runs": 2,
+  "samples": [
+   "v1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[3]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[3]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"carts\")",
+  "runs": 2,
+  "samples": [
+   "carts"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[4]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[4]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"740041371\")",
+  "runs": 2,
+  "samples": [
+   "740041371"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[5]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[5]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"product\")",
+  "runs": 2,
+  "samples": [
+   "product"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[6]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[6]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"24\")",
+  "runs": 2,
+  "samples": [
+   "24"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[7]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[7]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"color\")",
+  "runs": 2,
+  "samples": [
+   "color"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|path[8]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "path[8]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"DD3A5B\")",
+  "runs": 2,
+  "samples": [
+   "DD3A5B"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|query.quantity",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "query.quantity",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"2\")",
+  "runs": 2,
+  "samples": [
+   "2"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|header.authorization",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "header.authorization",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Basic «redacted:credentials»\")",
+  "runs": 2,
+  "samples": [
+   "Basic «redacted:credentials»"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|header.content-type",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "header.content-type",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"application/x-www-form-urlencoded\")",
+  "runs": 2,
+  "samples": [
+   "application/x-www-form-urlencoded"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|header.origin",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "header.origin",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess {baseUrl})",
+  "runs": 2,
+  "samples": [
+   "https://advantageonlineshopping.com"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|cookie._gat",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "field": "cookie._gat",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/DD3A5B#0",
+  "reason": "conditional step seen in 1 row(s), absent in 7 row(s) — need ≥2 rows on each side to infer the condition",
+  "runs": 2
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[0]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[0]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"order\")",
+  "runs": 2,
+  "samples": [
+   "order"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[1]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[1]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"api\")",
+  "runs": 2,
+  "samples": [
+   "api"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[2]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[2]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"v1\")",
+  "runs": 2,
+  "samples": [
+   "v1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[3]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[3]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"carts\")",
+  "runs": 2,
+  "samples": [
+   "carts"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[4]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[4]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"865835633\")",
+  "runs": 2,
+  "samples": [
+   "865835633"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[5]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[5]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"product\")",
+  "runs": 2,
+  "samples": [
+   "product"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[6]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[6]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"12\")",
+  "runs": 2,
+  "samples": [
+   "12"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[7]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[7]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"color\")",
+  "runs": 2,
+  "samples": [
+   "color"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|path[8]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "path[8]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"55CDD5\")",
+  "runs": 2,
+  "samples": [
+   "55CDD5"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|query.quantity",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "query.quantity",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"4\")",
+  "runs": 2,
+  "samples": [
+   "4"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|header.authorization",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "header.authorization",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Basic «redacted:credentials»\")",
+  "runs": 2,
+  "samples": [
+   "Basic «redacted:credentials»"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|header.content-type",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "header.content-type",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"application/x-www-form-urlencoded\")",
+  "runs": 2,
+  "samples": [
+   "application/x-www-form-urlencoded"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|header.origin",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "header.origin",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess {baseUrl})",
+  "runs": 2,
+  "samples": [
+   "https://advantageonlineshopping.com"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|cookie._gat",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "field": "cookie._gat",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/55CDD5#0",
+  "reason": "conditional step seen in 1 row(s), absent in 7 row(s) — need ≥2 rows on each side to infer the condition",
+  "runs": 2
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[0]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[0]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"order\")",
+  "runs": 2,
+  "samples": [
+   "order"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[1]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[1]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"api\")",
+  "runs": 2,
+  "samples": [
+   "api"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[2]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[2]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"v1\")",
+  "runs": 2,
+  "samples": [
+   "v1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[3]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[3]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"carts\")",
+  "runs": 2,
+  "samples": [
+   "carts"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[4]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[4]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"776817796\")",
+  "runs": 2,
+  "samples": [
+   "776817796"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[5]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[5]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"product\")",
+  "runs": 2,
+  "samples": [
+   "product"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[6]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[6]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"18\")",
+  "runs": 2,
+  "samples": [
+   "18"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[7]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[7]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"color\")",
+  "runs": 2,
+  "samples": [
+   "color"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|path[8]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "path[8]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"C3C3C3\")",
+  "runs": 2,
+  "samples": [
+   "C3C3C3"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|query.quantity",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "query.quantity",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|header.authorization",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "header.authorization",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Basic «redacted:credentials»\")",
+  "runs": 2,
+  "samples": [
+   "Basic «redacted:credentials»"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|header.content-type",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "header.content-type",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"application/x-www-form-urlencoded\")",
+  "runs": 2,
+  "samples": [
+   "application/x-www-form-urlencoded"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|header.origin",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "header.origin",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess {baseUrl})",
+  "runs": 2,
+  "samples": [
+   "https://advantageonlineshopping.com"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|cookie._gat",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "field": "cookie._gat",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/C3C3C3#0",
+  "reason": "conditional step seen in 1 row(s), absent in 7 row(s) — need ≥2 rows on each side to infer the condition",
+  "runs": 2
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[0]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[0]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"order\")",
+  "runs": 2,
+  "samples": [
+   "order"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[1]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[1]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"api\")",
+  "runs": 2,
+  "samples": [
+   "api"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[2]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[2]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"v1\")",
+  "runs": 2,
+  "samples": [
+   "v1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[3]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[3]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"carts\")",
+  "runs": 2,
+  "samples": [
+   "carts"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[4]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[4]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"200422907\")",
+  "runs": 2,
+  "samples": [
+   "200422907"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[5]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[5]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"product\")",
+  "runs": 2,
+  "samples": [
+   "product"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[6]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[6]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"21\")",
+  "runs": 2,
+  "samples": [
+   "21"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[7]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[7]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"color\")",
+  "runs": 2,
+  "samples": [
+   "color"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|path[8]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "path[8]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"3683D1\")",
+  "runs": 2,
+  "samples": [
+   "3683D1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|query.quantity",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "query.quantity",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|header.authorization",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "header.authorization",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Basic «redacted:credentials»\")",
+  "runs": 2,
+  "samples": [
+   "Basic «redacted:credentials»"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|header.content-type",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "header.content-type",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"application/x-www-form-urlencoded\")",
+  "runs": 2,
+  "samples": [
+   "application/x-www-form-urlencoded"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|header.origin",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "header.origin",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess {baseUrl})",
+  "runs": 2,
+  "samples": [
+   "https://advantageonlineshopping.com"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|cookie._gat",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "field": "cookie._gat",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/3683D1#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/3683D1#0",
+  "reason": "conditional step seen in 1 row(s), absent in 7 row(s) — need ≥2 rows on each side to infer the condition",
+  "runs": 2
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[0]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[0]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"order\")",
+  "runs": 2,
+  "samples": [
+   "order"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[1]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[1]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"api\")",
+  "runs": 2,
+  "samples": [
+   "api"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[2]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[2]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"v1\")",
+  "runs": 2,
+  "samples": [
+   "v1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[3]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[3]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"carts\")",
+  "runs": 2,
+  "samples": [
+   "carts"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[4]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[4]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"257880437\")",
+  "runs": 2,
+  "samples": [
+   "257880437"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[5]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[5]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"product\")",
+  "runs": 2,
+  "samples": [
+   "product"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[6]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[6]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"28\")",
+  "runs": 2,
+  "samples": [
+   "28"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[7]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[7]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"color\")",
+  "runs": 2,
+  "samples": [
+   "color"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|path[8]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "path[8]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"FFFFFF\")",
+  "runs": 2,
+  "samples": [
+   "FFFFFF"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|query.quantity",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "query.quantity",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"2\")",
+  "runs": 2,
+  "samples": [
+   "2"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|header.authorization",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "header.authorization",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Basic «redacted:credentials»\")",
+  "runs": 2,
+  "samples": [
+   "Basic «redacted:credentials»"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|header.content-type",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "header.content-type",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"application/x-www-form-urlencoded\")",
+  "runs": 2,
+  "samples": [
+   "application/x-www-form-urlencoded"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|header.origin",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "header.origin",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess {baseUrl})",
+  "runs": 2,
+  "samples": [
+   "https://advantageonlineshopping.com"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|cookie._gat",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "field": "cookie._gat",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FFFFFF#0",
+  "reason": "conditional step seen in 1 row(s), absent in 7 row(s) — need ≥2 rows on each side to infer the condition",
+  "runs": 2
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FCC23D#0|path[6]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FCC23D#0",
+  "field": "path[6]",
+  "reason": "low-entropy value with 5 competing explanations (resp:GET /catalog/api/v1/products/{}#0:body$.productId | req:GET /catalog/api/v1/products/{}#0:path[4] | resp:GET /catalog/api/v1/products/search#0:body$[0].products[2].productId | pickJson(resp:GET /catalog/api/v1/categories/{}/products#0:json, input.productName; {\"arr\":\"$.products\",\"key\":\"$.productName\",\"field\":\"$.productId\"})) — add more varied rows, or choose one in decisions.json",
+  "runs": 4,
+  "samples": [
+   "3",
+   "22"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FCC23D#0|query.quantity",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FCC23D#0",
+  "field": "query.quantity",
+  "reason": "low-entropy value with 2 competing explanations (input.quantity | resp:GET /catalog/api/v1/categories/{}/products#0:len:body$.products[3].colors) — add more varied rows, or choose one in decisions.json",
+  "runs": 4,
+  "samples": [
+   "1",
+   "3"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/FCC23D#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/FCC23D#0",
+  "reason": "38 different conditions fit equally (resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[5].colors[0].code == \"DD3A5B\" | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[5].colors[0].name == \"RED\" | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[5].colors[3].code in [\"3683D1\",\"414141\"] | resp:GET /catalog/api/v1/categories/all_data#0:body$[0].products[5].colors[3].name in [\"BLACK\",\"BLUE\"] | …) — add grid rows that separate them, or choose one in decisions.json",
+  "runs": 4
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[0]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[0]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"order\")",
+  "runs": 2,
+  "samples": [
+   "order"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[1]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[1]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"api\")",
+  "runs": 2,
+  "samples": [
+   "api"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[2]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[2]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"v1\")",
+  "runs": 2,
+  "samples": [
+   "v1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[3]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[3]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"carts\")",
+  "runs": 2,
+  "samples": [
+   "carts"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[4]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[4]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"101059530\")",
+  "runs": 2,
+  "samples": [
+   "101059530"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[5]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[5]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"product\")",
+  "runs": 2,
+  "samples": [
+   "product"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[6]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[6]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"30\")",
+  "runs": 2,
+  "samples": [
+   "30"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[7]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[7]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"color\")",
+  "runs": 2,
+  "samples": [
+   "color"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|path[8]",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "path[8]",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"545195\")",
+  "runs": 2,
+  "samples": [
+   "545195"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|query.quantity",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "query.quantity",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"3\")",
+  "runs": 2,
+  "samples": [
+   "3"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|header.authorization",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "header.authorization",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Basic «redacted:credentials»\")",
+  "runs": 2,
+  "samples": [
+   "Basic «redacted:credentials»"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|header.content-type",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "header.content-type",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"application/x-www-form-urlencoded\")",
+  "runs": 2,
+  "samples": [
+   "application/x-www-form-urlencoded"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|header.origin",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "header.origin",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess {baseUrl})",
+  "runs": 2,
+  "samples": [
+   "https://advantageonlineshopping.com"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|cookie._gat",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "field": "cookie._gat",
+  "reason": "seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"1\")",
+  "runs": 2,
+  "samples": [
+   "1"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/carts/{}/product/{}/color/{}#0|<branch>",
+  "kind": "branch",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/carts/{}/product/{}/color/{}#0",
+  "reason": "conditional step seen in 1 row(s), absent in 7 row(s) — need ≥2 rows on each side to infer the condition",
+  "runs": 2
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/shippingcost/#0|body$.seaddress.country",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/shippingcost/#0",
+  "field": "body$.seaddress.country",
+  "reason": "no heuristic explains it (unexplained) — note: in 16/16 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 16,
+  "samples": [
+   "us",
+   "de",
+   "uk",
+   "kg"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/shippingcost/#0|body$.secustomerName",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/shippingcost/#0",
+  "field": "body$.secustomerName",
+  "reason": "no heuristic explains it (unexplained) — note: in 16/16 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 16,
+  "samples": [
+   "Alice Walker",
+   "Bernd Keller",
+   "Clara Hughes",
+   "Dmitri Novak"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /accountservice/ws/AddMasterCreditMethodRequest#0|body",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /accountservice/ws/AddMasterCreditMethodRequest#0",
+  "field": "body",
+  "reason": "no heuristic explains it (unexplained) — note: in 8/8 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 8,
+  "samples": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AddMasterCreditMethodRequest xmlns=\"com.advantage.online.store.accountservice\"><cardNumber>4886«redacted:cardNumber»</cardNumber><expirationDate>042029</expirationDate><cvvNumber>«redacted:cvv»</cvvNumber><customerName>Clara Hughes</customerName><accountId>776817796</accountId><base64Token>Basic «redacted:credentials»</base64Token></AddMasterCreditMethodRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AddMasterCreditMethodRequest xmlns=\"com.advantage.online.store.accountservice\"><cardNumber>4886«redacted:cardNumber»</cardNumber><expirationDate>112031</expirationDate><cvvNumber>«redacted:cvv»</cvvNumber><customerName>Dmitri Novak</customerName><accountId>200422907</accountId><base64Token>Basic «redacted:credentials»</base64Token></AddMasterCreditMethodRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AddMasterCreditMethodRequest xmlns=\"com.advantage.online.store.accountservice\"><cardNumber>4886«redacted:cardNumber»</cardNumber><expirationDate>012028</expirationDate><cvvNumber>«redacted:cvv»</cvvNumber><customerName>Finn OConnor</customerName><accountId>257880437</accountId><base64Token>Basic «redacted:credentials»</base64Token></AddMasterCreditMethodRequest></soap:Body></soap:Envelope>",
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?><soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><soap:Body><AddMasterCreditMethodRequest xmlns=\"com.advantage.online.store.accountservice\"><cardNumber>4886«redacted:cardNumber»</cardNumber><expirationDate>092030</expirationDate><cvvNumber>«redacted:cvv»</cvvNumber><customerName>Haruto Sato</customerName><accountId>981358084</accountId><base64Token>Basic «redacted:credentials»</base64Token></AddMasterCreditMethodRequest></soap:Body></soap:Envelope>"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/orders/users/{}#0|body$.orderPaymentInformation.Transaction_AccountNumber",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/orders/users/{}#0",
+  "field": "body$.orderPaymentInformation.Transaction_AccountNumber",
+  "reason": "no heuristic explains it (unexplained) — note: in 16/16 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 16,
+  "samples": [
+   "843200971",
+   "112987298763"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/orders/users/{}#0|body$.orderPaymentInformation.Transaction_MasterCredit_CardNumber",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/orders/users/{}#0",
+  "field": "body$.orderPaymentInformation.Transaction_MasterCredit_CardNumber",
+  "reason": "value is only found in traffic that is not replayed or not modelled (GET https://advantageonlineshopping.com/css/main.min.css) in 8/16 runs — decision: allow that origin/step (--allow-origin) or accept it as flagged",
+  "runs": 16,
+  "samples": [
+   "4886",
+   "4886«redacted:cardNumber»",
+   "4886«redacted:cardNumber»",
+   "4886«redacted:cardNumber»"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/orders/users/{}#0|body$.orderPaymentInformation.Transaction_MasterCredit_ExpirationDate",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/orders/users/{}#0",
+  "field": "body$.orderPaymentInformation.Transaction_MasterCredit_ExpirationDate",
+  "reason": "no heuristic explains it (unexplained) — note: in 16/16 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 16,
+  "samples": [
+   "122027",
+   "042029",
+   "112031",
+   "012028"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/orders/users/{}#0|body$.orderShippingInformation.Shipping_Address_CountryCode",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/orders/users/{}#0",
+  "field": "body$.orderShippingInformation.Shipping_Address_CountryCode",
+  "reason": "no heuristic explains it (unexplained) — note: in 16/16 runs the trace did not record some earlier response bodies (evidence gap: the value may come from one of them; rerun, or capture bodies)",
+  "runs": 16,
+  "samples": [
+   "40",
+   "78",
+   "98",
+   "227"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /order/api/v1/orders/users/{}#0|body$.orderShippingInformation.Shipping_Cost",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /order/api/v1/orders/users/{}#0",
+  "field": "body$.orderShippingInformation.Shipping_Cost",
+  "reason": "value is only found in traffic that is not replayed or not modelled (GET https://advantageonlineshopping.com/order/api/{}/orders/history/lines/users/{}) in 5/16 runs — decision: allow that origin/step (--allow-origin) or accept it as flagged",
+  "runs": 16,
+  "samples": [
+   "89.98",
+   "29.97",
+   "479",
+   "169.99"
+  ]
+ },
+ {
+  "id": "purchase {row}|DELETE /order/api/v1/carts/{}#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "DELETE /order/api/v1/carts/{}#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 16,
+  "samples": [
+   "GS2.2.s1795623218$o1$g1$t1795623231$j47$l0$h0",
+   "GS2.2.s1795623326$o1$g1$t1795623339$j47$l0$h0",
+   "GS2.2.s1795623434$o1$g1$t1795623447$j47$l0$h0",
+   "GS2.2.s1795623542$o1$g1$t1795623556$j46$l0$h0"
+  ]
+ },
+ {
+  "id": "purchase {row}|POST /accountservice/ws/AccountLogoutRequest#0|cookie._ga_56EMNRF2S2",
+  "kind": "field",
+  "flowId": "purchase {row}",
+  "stepId": "POST /accountservice/ws/AccountLogoutRequest#0",
+  "field": "cookie._ga_56EMNRF2S2",
+  "reason": "explained only by client-side state (cookieJar:_ga_56EMNRF2S2); not reproducible in API replay",
+  "runs": 16,
+  "samples": [
+   "GS2.2.s1795623218$o1$g1$t1795623231$j47$l0$h0",
+   "GS2.2.s1795623326$o1$g1$t1795623340$j46$l0$h0",
+   "GS2.2.s1795623434$o1$g1$t1795623448$j46$l0$h0",
+   "GS2.2.s1795623542$o1$g1$t1795623557$j45$l0$h0"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|cartLineQuantity",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.cartLineQuantity",
+  "reason": "matches only the test's own input or request (input.quantity) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 16,
+  "samples": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|checkoutButton",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.checkoutButton",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "CHECKOUT ($89.98)",
+   "CHECKOUT ($29.97)",
+   "CHECKOUT ($479.00)",
+   "CHECKOUT ($169.99)"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|historyOrderNumber",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.historyOrderNumber",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "5892241577",
+   "5892241590",
+   "5892225172",
+   "5892241593"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|historyProduct",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.historyProduct",
+  "reason": "matches only the test's own input or request (input.productName) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 16,
+  "samples": [
+   "HP Roar Mini Wireless Speaker",
+   "HP Z4000 Wireless Mouse",
+   "HP Pro Tablet 608 G1",
+   "HP Roar Plus Wireless Speaker"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|loggedInUser",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.loggedInUser",
+  "reason": "matches only the test's own input or request (gen:pattern:{\"pre\":\"aospw\",\"suf\":\"\",\"cls\":\"lower\",\"min\":7,\"max\":7}) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 16,
+  "samples": [
+   "aospwb6rtzob",
+   "aospwbpa41k2",
+   "aospwb93ocue",
+   "aospwbrlurgq"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|orderNumber",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.orderNumber",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "5892241577",
+   "5892241590",
+   "5892225172",
+   "5892241593"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|orderShipping",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.orderShipping",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "$180.00",
+   "$50.00",
+   "$0.00",
+   "$7.00"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|orderSubtotal",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.orderSubtotal",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "$89.98",
+   "$29.97",
+   "$479.00",
+   "$169.99"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|orderTotal",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.orderTotal",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "$269.98",
+   "$79.97",
+   "$479.00",
+   "$169.99"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|paidWith",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.paidWith",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "SafePay",
+   "MasterCredit\n************1111",
+   "MasterCredit\n************3333",
+   "MasterCredit\n************9999"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|productPrice",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.productPrice",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "$44.99",
+   "$9.99",
+   "$479.00",
+   "$169.99"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|productTitle",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.productTitle",
+  "reason": "matches only the test's own input or request (upper(input.productName)) — not traced to any response; the app keeps client-side state (localStorage/sessionStorage writes captured), so this result may never reach the server",
+  "runs": 16,
+  "samples": [
+   "HP ROAR MINI WIRELESS SPEAKER",
+   "HP Z4000 WIRELESS MOUSE",
+   "HP PRO TABLET 608 G1",
+   "HP ROAR PLUS WIRELESS SPEAKER"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|shippingCost",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.shippingCost",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "$180.00",
+   "$50.00",
+   "$0.00",
+   "$7.00"
+  ]
+ },
+ {
+  "id": "purchase {row}|<outcome>|trackingNumber",
+  "kind": "outcome",
+  "flowId": "purchase {row}",
+  "field": "outcome.trackingNumber",
+  "reason": "no heuristic explains it (unexplained) · the app keeps client-side state (storage writes captured): this result may be computed in the browser only",
+  "runs": 16,
+  "samples": [
+   "5891967591",
+   "5891967598",
+   "5891972959",
+   "5891967602"
+  ]
+ }
+]

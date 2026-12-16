@@ -1,0 +1,29 @@
+{
+ "id": "learned.explain.blank-to-null",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "ho-a-20261124",
+   "id": "new patient registration and booking > register and book — {row}|POST /api/v1/patients#0|body$.email",
+   "before": "flagged",
+   "after": "settled: blankToNull(lower(input.email))"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [],
+ "basePred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 1,
+  "dev-b": 0,
+  "ho-a-20261124": 2,
+  "pub-toolshop": 0
+ }
+}

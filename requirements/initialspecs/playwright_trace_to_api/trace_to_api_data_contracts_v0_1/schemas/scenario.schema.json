@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/trace-to-api/schemas/scenario.schema.json",
+  "title": "API Scenario (draft, YAML parsed as object)",
+  "description": "Canonical YAML scenario referencing external request templates and reference responses. No raw captured tokens.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "scenario",
+    "testData",
+    "transactions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0",
+      "description": "Draft contract version. Change with an explicit schema migration."
+    },
+    "scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "testId": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "executionId": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "traceFile": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "authentication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profile"
+      ],
+      "properties": {
+        "profile": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        }
+      }
+    },
+    "testData": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "keyColumn"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "keyColumn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "defaultSelection": {
+          "enum": [
+            "explicit",
+            "sequential"
+          ],
+          "description": "Functional test row ID may be supplied by CLI; runtime allocation policies are separate."
+        }
+      }
+    },
+    "correlationRef": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transactions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/transaction"
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Future extension namespace: keys should be namespaced. Schemas for extension values are not yet standardized.",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "expected"
+      ],
+      "properties": {
+        "type": {
+          "const": "httpStatus"
+        },
+        "expected": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 599
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Future extension namespace: keys should be namespaced. Schemas for extension values are not yet standardized.",
+          "additionalProperties": true
+        }
+      }
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "requestRef"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "requestRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "responseRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceRequestId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "validations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/validation"
+          }
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Future extension namespace: keys should be namespaced. Schemas for extension values are not yet standardized.",
+          "additionalProperties": true
+        }
+      }
+    },
+    "transaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "steps"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceTransactionId": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/step"
+          }
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Future extension namespace: keys should be namespaced. Schemas for extension values are not yet standardized.",
+          "additionalProperties": true
+        }
+      }
+    }
+  }
+}

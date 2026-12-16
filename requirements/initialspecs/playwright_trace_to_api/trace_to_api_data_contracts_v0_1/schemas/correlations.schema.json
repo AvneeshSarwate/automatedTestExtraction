@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/trace-to-api/schemas/correlations.schema.json",
+  "title": "API Correlation Rules (draft)",
+  "description": "Extraction rules are target-tool-independent. Never embed captured values, tokens, or secrets.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "rules"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0",
+      "description": "Draft contract version. Change with an explicit schema migration."
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/rule"
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Future extension namespace: keys should be namespaced. Schemas for extension values are not yet standardized.",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "variable",
+        "source",
+        "scope",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "variable": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "requestId",
+            "location",
+            "extractor"
+          ],
+          "properties": {
+            "requestId": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+            },
+            "location": {
+              "enum": [
+                "response.body",
+                "response.header",
+                "response.cookie",
+                "response.url"
+              ]
+            },
+            "extractor": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "type",
+                    "expression"
+                  ],
+                  "properties": {
+                    "type": {
+                      "const": "jsonpath"
+                    },
+                    "expression": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "type",
+                    "expression",
+                    "group"
+                  ],
+                  "properties": {
+                    "type": {
+                      "const": "regex"
+                    },
+                    "expression": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "group": {
+                      "oneOf": [
+                        {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      ]
+                    },
+                    "flags": {
+                      "type": "string",
+                      "pattern": "^[gimsuyd]*$"
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "type",
+                    "name"
+                  ],
+                  "properties": {
+                    "type": {
+                      "const": "header"
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "type",
+                    "name"
+                  ],
+                  "properties": {
+                    "type": {
+                      "const": "cookie"
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope": {
+          "enum": [
+            "transaction",
+            "iteration",
+            "session",
+            "persistent"
+          ]
+        },
+        "required": {
+          "type": "boolean",
+          "default": true
+        },
+        "persist": {
+          "type": "boolean",
+          "default": false,
+          "description": "Effective persistence also requires explicit enablement in runtime configuration."
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "approved",
+            "rejected"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "discoveredBy": {
+          "enum": [
+            "manual",
+            "deterministic",
+            "ai"
+          ]
+        },
+        "consumers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "requestId",
+              "target"
+            ],
+            "properties": {
+              "requestId": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+              },
+              "target": {
+                "enum": [
+                  "path",
+                  "query",
+                  "header",
+                  "body"
+                ]
+              },
+              "field": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "traceRef",
+              "producerRequestId"
+            ],
+            "properties": {
+              "traceRef": {
+                "type": "string",
+                "minLength": 1
+              },
+              "producerRequestId": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+              },
+              "consumerRequestId": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+              },
+              "matchType": {
+                "enum": [
+                  "exact",
+                  "normalized",
+                  "manual",
+                  "cross-trace"
+                ]
+              }
+            }
+          }
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Future extension namespace: keys should be namespaced. Schemas for extension values are not yet standardized.",
+          "additionalProperties": true
+        }
+      }
+    }
+  }
+}

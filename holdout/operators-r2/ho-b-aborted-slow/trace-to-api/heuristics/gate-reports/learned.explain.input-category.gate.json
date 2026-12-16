@@ -1,0 +1,108 @@
+{
+ "id": "learned.explain.input-category",
+ "pass": true,
+ "problems": [],
+ "gains": [
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|GET /bff/v2/locations#0|query.kind",
+   "before": "flagged",
+   "after": "settled: category(input.mode; {\"map\":\"{\\\"AIR\\\":\\\"air\\\",\\\"FCL\\\":\\\"sea\\\",\\\"LCL\\\":\\\"sea\\\"}\"})"
+  }
+ ],
+ "resolved": [],
+ "excluded": [],
+ "conflicts": [],
+ "shadows": [
+  {
+   "case": "dev-a",
+   "id": "certificate of insurance > issue COI {row}|POST /api/auth/login#0|body$.username",
+   "before": "settled: input.username",
+   "after": "settled: category(input.agency; {\"map\":\"{\\\"A100\\\":\\\"jmorgan\\\",\\\"A220\\\":\\\"jmorgan\\\",\\\"A310\\\":\\\"pkhan\\\"}\"})"
+  },
+  {
+   "case": "dev-a",
+   "id": "certificate of insurance > issue COI {row}|POST /api/policies/{}/certificates#0|body$.additionalInsured",
+   "before": "settled: toBool(input.additionalInsured)",
+   "after": "settled: category(input.additionalInsured; {\"map\":\"{\\\"no\\\":\\\"false\\\",\\\"yes\\\":\\\"true\\\"}\"})"
+  },
+  {
+   "case": "dev-a",
+   "id": "certificate of insurance > issue COI {row}|POST /api/policies/{}/certificates#0|body$.waiverOfSubrogation",
+   "before": "settled: toBool(input.waiverOfSubrogation)",
+   "after": "settled: category(input.waiverOfSubrogation; {\"map\":\"{\\\"no\\\":\\\"false\\\",\\\"yes\\\":\\\"true\\\"}\"})"
+  },
+  {
+   "case": "dev-a",
+   "id": "quote and bind > new business {row}|POST /api/auth/login#0|body$.username",
+   "before": "settled: input.username",
+   "after": "settled: category(input.agency; {\"map\":\"{\\\"A100\\\":\\\"jmorgan\\\",\\\"A220\\\":\\\"jmorgan\\\",\\\"A310\\\":\\\"pkhan\\\"}\"})"
+  },
+  {
+   "case": "dev-a",
+   "id": "quote and bind > new business {row}|POST /api/submissions#0|body$.producerCode",
+   "before": "settled: pickJson(resp:GET /api/me#0:json, input.agency; {\"arr\":\"$.memberships\",\"key\":\"$.agencyCode\",\"field\":\"$.producerCode\"})",
+   "after": "settled: category(input.agency; {\"map\":\"{\\\"A100\\\":\\\"P100-07\\\",\\\"A220\\\":\\\"P220-03\\\",\\\"A310\\\":\\\"P310-11\\\"}\"})"
+  },
+  {
+   "case": "dev-b",
+   "id": "dual authorisation > {row} {scenario}|POST /api/payments/quote#0|body$.fromAccount",
+   "before": "settled: pickOption(resp:GET /payments/new#0:raw, input.fromAccount; {\"select\":\"fromAccount\"})",
+   "after": "settled: category(input.fromAccount; {\"map\":\"{\\\"Business Current - 4417\\\":\\\"acc_f12244763fa5\\\",\\\"Payroll - 9032\\\":\\\"acc_1d4ffa987fa0\\\",\\\"Petty Cash - 1186\\\":\\\"acc_79c75e744ab8\\\"}\"})"
+  },
+  {
+   "case": "dev-b",
+   "id": "dual authorisation > {row} {scenario}|POST /payments/new#0|form.fromAccount",
+   "before": "settled: req:POST /api/payments/quote#0:body$.fromAccount",
+   "after": "settled: category(input.fromAccount; {\"map\":\"{\\\"Business Current - 4417\\\":\\\"acc_f12244763fa5\\\",\\\"Payroll - 9032\\\":\\\"acc_1d4ffa987fa0\\\",\\\"Petty Cash - 1186\\\":\\\"acc_79c75e744ab8\\\"}\"})"
+  },
+  {
+   "case": "dev-b",
+   "id": "make a payment > {row} {scenario}|POST /api/payments/quote#0|body$.fromAccount",
+   "before": "settled: pickOption(resp:GET /payments/new#0:raw, input.fromAccount; {\"select\":\"fromAccount\"})",
+   "after": "settled: category(input.fromAccount; {\"map\":\"{\\\"Business Current - 4417\\\":\\\"acc_f12244763fa5\\\",\\\"Payroll - 9032\\\":\\\"acc_1d4ffa987fa0\\\",\\\"Petty Cash - 1186\\\":\\\"acc_79c75e744ab8\\\"}\"})"
+  },
+  {
+   "case": "dev-b",
+   "id": "make a payment > {row} {scenario}|POST /payments/new#0|form.fromAccount",
+   "before": "settled: req:POST /api/payments/quote#0:body$.fromAccount",
+   "after": "settled: category(input.fromAccount; {\"map\":\"{\\\"Business Current - 4417\\\":\\\"acc_f12244763fa5\\\",\\\"Payroll - 9032\\\":\\\"acc_1d4ffa987fa0\\\",\\\"Petty Cash - 1186\\\":\\\"acc_79c75e744ab8\\\"}\"})"
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "quote and book shipment {row}|POST /session/account#0|form.accountId",
+   "before": "settled: pickButton(resp:GET /select-account#0:raw, input.accountCode; {\"name\":\"accountId\"})",
+   "after": "settled: category(input.accountCode; {\"map\":\"{\\\"GLX\\\":\\\"acct_6431b04a42f5\\\",\\\"INI\\\":\\\"acct_2485e00892a2\\\"}\"})"
+  },
+  {
+   "case": "ho-b-20261124",
+   "id": "track shipment and upload document {row}|POST /session/account#0|form.accountId",
+   "before": "settled: pickButton(resp:GET /select-account#0:raw, input.accountCode; {\"name\":\"accountId\"})",
+   "after": "settled: category(input.accountCode; {\"map\":\"{\\\"GLX\\\":\\\"acct_6431b04a42f5\\\",\\\"INI\\\":\\\"acct_2485e00892a2\\\"}\"})"
+  }
+ ],
+ "basePred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "candPred": {
+  "dev-a": 0,
+  "dev-b": 0,
+  "ho-b-20261124": 0,
+  "pub-toolshop": 0
+ },
+ "baseWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "ho-b-20261124": [],
+  "pub-toolshop": []
+ },
+ "candWrong": {
+  "dev-a": [],
+  "dev-b": [],
+  "ho-b-20261124": [],
+  "pub-toolshop": []
+ }
+}

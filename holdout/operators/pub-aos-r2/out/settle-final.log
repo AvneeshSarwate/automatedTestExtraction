@@ -1,0 +1,5 @@
+secrets unsealed from grid (in memory only): 152
+runs 44 · flows 2 · fields settled 748/875 · residue 173
+wrote out/settle-final/model.json, report.md, residue.json
+
+EXIT 2 WALL 105.0s

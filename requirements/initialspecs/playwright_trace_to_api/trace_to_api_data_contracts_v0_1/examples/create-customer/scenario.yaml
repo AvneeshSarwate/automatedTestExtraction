@@ -1,0 +1,33 @@
+schemaVersion: "0.1.0"
+scenario:
+  id: create-customer
+  name: Create Customer
+  description: Create a customer and verify it can be retrieved
+source:
+  testId: create-customer
+  executionId: run-001
+  traceFile: trace.zip
+authentication:
+  profile: customer-app-user
+testData:
+  file: data/customers.csv
+  keyColumn: dataId
+  defaultSelection: explicit
+correlationRef: correlations.json
+transactions:
+  - id: txn-create
+    name: Create Customer
+    sourceTransactionId: txn-create
+    steps:
+      - id: createCustomer
+        requestRef: requests/create-customer.json
+        responseRef: responses/create-customer.json
+        validations:
+          - type: httpStatus
+            expected: 201
+      - id: getCustomer
+        requestRef: requests/get-customer.json
+        responseRef: responses/get-customer.json
+        validations:
+          - type: httpStatus
+            expected: 200

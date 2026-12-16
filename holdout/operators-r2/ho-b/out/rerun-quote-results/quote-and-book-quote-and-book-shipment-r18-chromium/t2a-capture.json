@@ -1,0 +1,706 @@
+{
+ "meta": {
+  "captureSchemaVersion": "1.0.0",
+  "testId": "quote and book shipment r18",
+  "testFile": "/Users/avneeshsarwate/apiTestExtractorProj/holdout/apps/ho-b/tests/quote-and-book.spec.ts",
+  "title": "quote and book shipment r18",
+  "project": "chromium",
+  "repeatEachIndex": 0,
+  "retry": 0,
+  "status": "passed",
+  "appVersion": "2026.11.3",
+  "runLabel": null,
+  "row": {
+   "rowId": "r18",
+   "inputs": {
+    "id": {
+     "value": "r18"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "frankf"
+    },
+    "originLocode": {
+     "value": "DEFRA"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "150"
+    },
+    "volumeCbm": {
+     "value": "0.5"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1263"
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "GX-2026-0060"
+    },
+    "consigneeName": {
+     "value": "Lakeshore Paints LLC"
+    },
+    "goodsDescription": {
+     "value": "Paint samples"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "ON_HOLD"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30560"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-30560-b.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   },
+   "secret": [
+    "password",
+    "cardNumber",
+    "cardCvc"
+   ]
+  }
+ },
+ "events": [
+  {
+   "kind": "run.start",
+   "t": 1795540114102
+  },
+  {
+   "kind": "run.row",
+   "t": 1795540114102,
+   "rowId": "r18",
+   "inputs": {
+    "id": {
+     "value": "r18"
+    },
+    "username": {
+     "value": "broker.lee"
+    },
+    "password": {
+     "secret": true,
+     "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+     "length": 10
+    },
+    "accountCode": {
+     "value": "GLX"
+    },
+    "mode": {
+     "value": "AIR"
+    },
+    "originQuery": {
+     "value": "frankf"
+    },
+    "originLocode": {
+     "value": "DEFRA"
+    },
+    "destQuery": {
+     "value": "chicago"
+    },
+    "destLocode": {
+     "value": "USORD"
+    },
+    "containerType": {
+     "value": ""
+    },
+    "containerCount": {
+     "value": ""
+    },
+    "weightKg": {
+     "value": "150"
+    },
+    "volumeCbm": {
+     "value": "0.5"
+    },
+    "hazmat": {
+     "value": "yes"
+    },
+    "unNumber": {
+     "value": "1263"
+    },
+    "incoterm": {
+     "value": "DAP"
+    },
+    "service": {
+     "value": "STANDARD"
+    },
+    "poNumber": {
+     "value": "GX-2026-0060"
+    },
+    "consigneeName": {
+     "value": "Lakeshore Paints LLC"
+    },
+    "goodsDescription": {
+     "value": "Paint samples"
+    },
+    "insurance": {
+     "value": "no"
+    },
+    "cargoValue": {
+     "value": ""
+    },
+    "cardNumber": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "cardExpiry": {
+     "value": ""
+    },
+    "cardCvc": {
+     "secret": true,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "length": 0
+    },
+    "expectBooking": {
+     "value": "ON_HOLD"
+    },
+    "shipmentRef": {
+     "value": "SHP-GLX-30560"
+    },
+    "docType": {
+     "value": "POD"
+    },
+    "docFileName": {
+     "value": "pod-30560-b.pdf"
+    },
+    "expectDoc": {
+     "value": "ACCEPTED"
+    }
+   }
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540114102,
+   "name": "login"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540114130,
+   "name": "username",
+   "value": "broker.lee"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540114134,
+   "name": "password",
+   "secret": true,
+   "sha256": "946e5f7b42d367a8bf2dca99646e250ac0626e691ba24135b52f34b95666c99f",
+   "length": 10
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540114245,
+   "name": "accountCode",
+   "value": "GLX"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "602d52c3-5626-4e1b-ba34-15295f56ffd1",
+   "t": 1795540114299
+  },
+  {
+   "kind": "storage.set",
+   "area": "local",
+   "key": "fp.deviceId",
+   "value": "602d52c3-5626-4e1b-ba34-15295f56ffd1",
+   "t": 1795540114299
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540114312,
+   "name": "login"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540114314,
+   "label": "login",
+   "local": {
+    "fp.deviceId": "602d52c3-5626-4e1b-ba34-15295f56ffd1"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540114320,
+   "name": "request rates"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540114320,
+   "name": "mode",
+   "value": "AIR"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540114324,
+   "name": "originQuery",
+   "value": "frankf"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540114328,
+   "name": "originLocode",
+   "value": "DEFRA"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "da014b46ab5fa046",
+   "b64": "2gFLRqtfoEY=",
+   "t": 1795540114582
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=frankf&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540114583
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540114633,
+   "name": "destQuery",
+   "value": "chicago"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540114640,
+   "name": "destLocode",
+   "value": "USORD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "7a556426bbb844a9",
+   "b64": "elVkJru4RKk=",
+   "t": 1795540114892
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/locations?q=chicago&kind=air&limit=8",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at http://localhost:4711/assets/quote.js?v=2026.11.3:16:24\n    at http://localhost:4711/assets/common.js?v=2026.11.3:36:140",
+   "t": 1795540114892
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540114966,
+   "name": "weightKg",
+   "value": "150"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540114970,
+   "name": "volumeCbm",
+   "value": "0.5"
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540114974,
+   "name": "hazmat",
+   "value": "yes"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540115013,
+   "name": "unNumber",
+   "value": "1263"
+  },
+  {
+   "kind": "input.select",
+   "t": 1795540115019,
+   "name": "incoterm",
+   "value": "DAP"
+  },
+  {
+   "kind": "gen.uuid",
+   "value": "a033e6b0-2226-47eb-8ae2-405fa0feb48a",
+   "t": 1795540115060
+  },
+  {
+   "kind": "gen.random",
+   "hex": "fbf5d9ca227ba4e2",
+   "b64": "+/XZyiJ7pOI=",
+   "t": 1795540115060
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:120:24)",
+   "t": 1795540115060
+  },
+  {
+   "kind": "gen.random",
+   "hex": "a45c456334f5a6ff",
+   "b64": "pFxFYzT1pv8=",
+   "t": 1795540115576
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_88e279a45180ad4a",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540115577
+  },
+  {
+   "kind": "gen.random",
+   "hex": "edc3ffe44d4f52e9",
+   "b64": "7cP/5E1PUuk=",
+   "t": 1795540116085
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/quote-requests/qr_88e279a45180ad4a",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at HTMLFormElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:128:24)",
+   "t": 1795540116085
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540116371,
+   "name": "request rates"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540116375,
+   "label": "request rates",
+   "local": {
+    "fp.deviceId": "602d52c3-5626-4e1b-ba34-15295f56ffd1"
+   },
+   "session": {},
+   "url": "http://localhost:4711/portal/quotes/new"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540116375,
+   "name": "select offer"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540116380,
+   "name": "offerTotal",
+   "actual": "$973.46",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540116383,
+   "name": "offerCarrier",
+   "actual": "Orion Air Cargo",
+   "expected": null
+  },
+  {
+   "kind": "input.choose",
+   "t": 1795540116384,
+   "name": "service",
+   "value": "STANDARD"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "7d02c3e61cd41d35",
+   "b64": "fQLD5hzUHTU=",
+   "t": 1795540116392
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/offers/ofr_8fcd01df2dec67ee/hold",
+   "method": "POST",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at hold (http://localhost:4711/assets/quote.js?v=2026.11.3:164:22)\n    at HTMLButtonElement.<anonymous> (http://localhost:4711/assets/quote.js?v=2026.11.3:157:51)",
+   "t": 1795540116392
+  },
+  {
+   "kind": "storage.set",
+   "area": "session",
+   "key": "fp.lastQuote",
+   "value": "{\"quoteRequestId\":\"qr_88e279a45180ad4a\",\"offerId\":\"ofr_8fcd01df2dec67ee\",\"service\":\"STANDARD\",\"holdId\":\"hld_bfd095065b7d1ca0\"}",
+   "t": 1795540116407
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540116442,
+   "name": "select offer"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540116444,
+   "label": "select offer",
+   "local": {
+    "fp.deviceId": "602d52c3-5626-4e1b-ba34-15295f56ffd1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_88e279a45180ad4a\",\"offerId\":\"ofr_8fcd01df2dec67ee\",\"service\":\"STANDARD\",\"holdId\":\"hld_bfd095065b7d1ca0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_bfd095065b7d1ca0"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540116444,
+   "name": "booking details"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540116444,
+   "name": "poNumber",
+   "value": "GX-2026-0060"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540116448,
+   "name": "consigneeName",
+   "value": "Lakeshore Paints LLC"
+  },
+  {
+   "kind": "input.fill",
+   "t": 1795540116451,
+   "name": "goodsDescription",
+   "value": "Paint samples"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540116456,
+   "name": "grandTotal",
+   "actual": "$973.46",
+   "expected": null
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540116486,
+   "name": "booking details"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540116488,
+   "label": "booking details",
+   "local": {
+    "fp.deviceId": "602d52c3-5626-4e1b-ba34-15295f56ffd1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_88e279a45180ad4a\",\"offerId\":\"ofr_8fcd01df2dec67ee\",\"service\":\"STANDARD\",\"holdId\":\"hld_bfd095065b7d1ca0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/new?hold=hld_bfd095065b7d1ca0"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540116488,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540116538,
+   "name": "confirm booking"
+  },
+  {
+   "kind": "gen.random",
+   "hex": "6f013fee1ddfbdba",
+   "b64": "bwE/7h3fvbo=",
+   "t": 1795540116540
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-EH6AA",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:21:3\n    at http://localhost:4711/assets/booking-status.js?v=2026.11.3:22:3",
+   "t": 1795540116540
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540116543,
+   "label": "confirm booking",
+   "local": {
+    "fp.deviceId": "602d52c3-5626-4e1b-ba34-15295f56ffd1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_88e279a45180ad4a\",\"offerId\":\"ofr_8fcd01df2dec67ee\",\"service\":\"STANDARD\",\"holdId\":\"hld_bfd095065b7d1ca0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-EH6AA"
+  },
+  {
+   "kind": "step.start",
+   "t": 1795540116543,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540116558,
+   "name": "bookingRef",
+   "actual": "FBK-261124-EH6AA",
+   "expected": {
+    "regex": "^FBK-\\d{6}-[0-9A-Z]{5}$",
+    "flags": ""
+   }
+  },
+  {
+   "kind": "gen.random",
+   "hex": "f9825294e990be85",
+   "b64": "+YJSlOmQvoU=",
+   "t": 1795540117144
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-EH6AA",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540117144
+  },
+  {
+   "kind": "gen.random",
+   "hex": "aafb8c3607b9da77",
+   "b64": "qvuMNge52nc=",
+   "t": 1795540117751
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-EH6AA",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540117751
+  },
+  {
+   "kind": "gen.random",
+   "hex": "5919d98f6941d52f",
+   "b64": "WRnZj2lB1S8=",
+   "t": 1795540118356
+  },
+  {
+   "kind": "net.initiator",
+   "api": "fetch",
+   "url": "/bff/v2/bookings/FBK-261124-EH6AA",
+   "method": "GET",
+   "stack": "    at w.fetch (<anonymous>:181:18)\n    at Object.api (http://localhost:4711/assets/common.js?v=2026.11.3:24:19)\n    at poll (http://localhost:4711/assets/booking-status.js?v=2026.11.3:10:24)",
+   "t": 1795540118356
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540118869,
+   "name": "bookingStatus",
+   "actual": "On hold",
+   "expected": "On hold"
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540118871,
+   "name": "bookingTotal",
+   "actual": "$973.46",
+   "expected": null
+  },
+  {
+   "kind": "outcome",
+   "t": 1795540118875,
+   "name": "bookingPo",
+   "actual": "GX-2026-0060",
+   "expected": "GX-2026-0060"
+  },
+  {
+   "kind": "step.end",
+   "t": 1795540118875,
+   "name": "booking confirmation"
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540118876,
+   "label": "booking confirmation",
+   "local": {
+    "fp.deviceId": "602d52c3-5626-4e1b-ba34-15295f56ffd1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_88e279a45180ad4a\",\"offerId\":\"ofr_8fcd01df2dec67ee\",\"service\":\"STANDARD\",\"holdId\":\"hld_bfd095065b7d1ca0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-EH6AA"
+  },
+  {
+   "kind": "run.end",
+   "t": 1795540118876
+  },
+  {
+   "kind": "storage.snapshot",
+   "t": 1795540118879,
+   "label": "end",
+   "local": {
+    "fp.deviceId": "602d52c3-5626-4e1b-ba34-15295f56ffd1"
+   },
+   "session": {
+    "fp.lastQuote": "{\"quoteRequestId\":\"qr_88e279a45180ad4a\",\"offerId\":\"ofr_8fcd01df2dec67ee\",\"service\":\"STANDARD\",\"holdId\":\"hld_bfd095065b7d1ca0\"}"
+   },
+   "url": "http://localhost:4711/portal/bookings/FBK-261124-EH6AA"
+  },
+  {
+   "kind": "cookies.snapshot",
+   "t": 1795540118880,
+   "cookies": [
+    {
+     "name": "fp_sess",
+     "domain": "localhost",
+     "path": "/",
+     "httpOnly": true,
+     "valueSha256": "9647d61b01cddde06bc1433a9ed88aa77a8d3dc58d361ab8ea76bc9d4f8cb7c2"
+    }
+   ]
+  }
+ ]
+}

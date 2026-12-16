@@ -1,0 +1,39 @@
+quote and book shipment {row} r01: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r02: FAIL — POST /bff/v2/quote-requests#0: copied recorded UI values for unsettled fields: body$.cargo.revenueTons (flagged)
+quote and book shipment {row} r03: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r04: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r05: FAIL — POST /bff/v2/quote-requests#0: copied recorded UI values for unsettled fields: body$.cargo.chargeableWeightKg (flagged)
+quote and book shipment {row} r06: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r07: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r08: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r09: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r10: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r11: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r12: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r13: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r14: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r15: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r16: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+quote and book shipment {row} r17: FAIL — POST /bff/v2/quote-requests#0: copied recorded UI values for unsettled fields: body$.cargo.revenueTons (flagged)
+quote and book shipment {row} r18: FAIL — POST /bff/v2/quote-requests#0: copied recorded UI values for unsettled fields: body$.cargo.chargeableWeightKg (flagged)
+quote and book shipment {row} r19: FAIL — POST /bff/v2/quote-requests#0: body shape not decidable from the model — used the shape of the UI run of this row
+track shipment and upload document {row} r01: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r02: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r03: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r04: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r05: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r06: PASS
+track shipment and upload document {row} r07: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r08: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r09: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r10: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r11: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r12: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r13: PASS
+track shipment and upload document {row} r14: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r15: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r16: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r17: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r18: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+track shipment and upload document {row} r19: FAIL — POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)
+wrote out/final/replay.md

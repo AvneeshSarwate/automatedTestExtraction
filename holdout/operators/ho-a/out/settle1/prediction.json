@@ -1,0 +1,58 @@
+[
+ {
+  "flowId": "existing patient: book then reschedule or cancel > {changeAction} — {row}",
+  "rows": 12,
+  "heldOutRuns": 24,
+  "fields": {
+   "correct": 2932,
+   "wrong": 2,
+   "unpredicted": 134,
+   "missing": 0
+  },
+  "steps": {
+   "correct": 286,
+   "wrong": 0,
+   "unknown": 198,
+   "unmodeled": 0
+  },
+  "novelRuns": 2,
+  "outcomes": {
+   "correct": 10,
+   "wrong": 0,
+   "unpredicted": 56
+  },
+  "wrong": [
+   "[change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email] POST /api/v1/appointments/{}/{}#0 header.if-match: \"W/\\\"\" + resp:GET /api/v1/appointments/{}#0:body$.id + \".2\\\"\" → \"W/\\\"apt_C9zBsR9RgXRZ.2\\\"\" but UI sent \"W/\\\"apt_C9zBsR9RgXRZ.1\\\"\"",
+   "[change-appointment-existin-213cb-l-—-r07-selfpay-pt-no-email-repeat1] POST /api/v1/appointments/{}/{}#0 header.if-match: \"W/\\\"\" + resp:GET /api/v1/appointments/{}#0:body$.id + \".2\\\"\" → \"W/\\\"apt_udRNiS9Kfd6D.2\\\"\" but UI sent \"W/\\\"apt_udRNiS9Kfd6D.1\\\"\""
+  ]
+ },
+ {
+  "flowId": "new patient registration and booking > register and book — {row}",
+  "rows": 12,
+  "heldOutRuns": 24,
+  "fields": {
+   "correct": 2692,
+   "wrong": 4,
+   "unpredicted": 174,
+   "missing": 12
+  },
+  "steps": {
+   "correct": 264,
+   "wrong": 0,
+   "unknown": 192,
+   "unmodeled": 0
+  },
+  "novelRuns": 2,
+  "outcomes": {
+   "correct": 88,
+   "wrong": 0,
+   "unpredicted": 0
+  },
+  "wrong": [
+   "[new-patient-booking-new-pa-51c65-preventive-lowercase-member] POST /api/v1/patients#0 body$.coverage.memberId: input.memberId → \"bcx-3014472659836\" but UI sent \"BCX-3014472659836\"",
+   "[new-patient-booking-new-pa-51c65-preventive-lowercase-member] POST /api/v1/patients#0 body$.sex: lower(input.sex) → \"prefer not to say\" but UI sent \"unknown\"",
+   "[new-patient-booking-new-pa-51c65-preventive-lowercase-member-repeat1] POST /api/v1/patients#0 body$.coverage.memberId: input.memberId → \"bcx-3014472659836\" but UI sent \"BCX-3014472659836\"",
+   "[new-patient-booking-new-pa-51c65-preventive-lowercase-member-repeat1] POST /api/v1/patients#0 body$.sex: lower(input.sex) → \"prefer not to say\" but UI sent \"unknown\""
+  ]
+ }
+]

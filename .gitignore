@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# Playwright run output (raw traces can contain plaintext test secrets)
+test-results/
+test-results-*/
+playwright-report/
+blob-report/
+*.zip
+
+# per-run tool outputs
+.claude/skills/trace-to-api/heuristics/gate-reports/
+t2a-out/
+
+# operator evidence dumps written before explain masked secrets
+holdout/operators*/*/out/explain/
+
+# local settings / OS / env
+.claude/settings.local.json
+.env
+.env.*
+.DS_Store

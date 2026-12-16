@@ -1,0 +1,20 @@
+Tue Nov 24 10:56:46 EST 2026 npm install (skill)
+Tue Nov 24 10:56:46 EST 2026 t2a settle
+Tue Nov 24 10:57:07 EST 2026 start server: (cd holdout/apps/ho-b && node server.mjs) in background
+Tue Nov 24 10:57:12 EST 2026 t2a predict (baseline settle1)
+Tue Nov 24 10:58:20 EST 2026 t2a explain (several items) -> out/ev/
+GRID CHANGE: added rows r16-r19 to holdout/apps/ho-b/grid.json (original saved as out/grid.original.json). Reasons in OPERATOR_REPORT.md section 1.
+Tue Nov 24 11:03:58 EST 2026 (stopped bg server) cd holdout/apps/ho-b && T2A_APP_VERSION=2026.11.3 npx playwright test --repeat-each=2
+GRID CHANGE: r18 expectBooking CONFIRMED -> ON_HOLD (first run showed 'On hold' in UI; AIR + dangerous goods, same as r05)
+Tue Nov 24 11:05:12 EST 2026 T2A_APP_VERSION=2026.11.3 npx playwright test --repeat-each=2  (rerun after r18 fix)
+Tue Nov 24 11:06:25 EST 2026 restart bg server; t2a settle (settle2, grid 19 rows)
+Tue Nov 24 11:09:58 EST 2026 t2a settle --grid --decisions out/decisions.json --allow-origin http://127.0.0.1:4712/store -> out/settle3
+Tue Nov 24 11:13:06 EST 2026 t2a settle --grid --decisions (no allow-origin; store allow-origin reverted, see report) -> out/settle4
+Tue Nov 24 11:13:17 EST 2026 t2a corpus add <results> --case ho-b-20261124 --grid --decisions out/decisions.json
+Tue Nov 24 11:15:11 EST 2026 t2a gate --candidate heuristics/learned/choice-button.ts --export heuristic --before core.explain.generated
+Tue Nov 24 11:20:13 EST 2026 t2a accept choice-button (gate: GAIN 2, CONFLICT 0, mispred 0->0)
+Tue Nov 24 11:27:11 EST 2026 t2a gate --candidate heuristics/learned/ensure-prefix.ts --export heuristic --before core.explain.generated
+Tue Nov 24 11:28:10 EST 2026 (server restarted in background: node server.mjs) t2a replay baseline again
+Tue Nov 24 11:32:12 EST 2026 t2a accept ensure-prefix --before core.explain.generated (gate: GAIN 1, CONFLICT 0, SHADOW 0, mispred 0->0)
+Tue Nov 24 11:32:12 EST 2026 t2a gate --candidate heuristics/learned/last-digits.ts --export heuristic --before core.explain.generated
+Tue Nov 24 11:42:06 EST 2026 parallel gates: input-category, chargeable-measure, minor-units-display, latest-entry (--before core.explain.generated), poll-leaves-pending (no --before), categorical-pair (--before core.branch.partition)

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PayVault secure card field</title>
+<link rel="stylesheet" href="/elements/card.css">
+<script src="/elements/card.js" defer></script>
+</head>
+<body>
+<form id="pv" autocomplete="on" novalidate>
+  <label for="pv-number">Card number</label>
+  <input id="pv-number" inputmode="numeric" autocomplete="cc-number" placeholder="1234 1234 1234 1234">
+  <div class="pv-row">
+    <div><label for="pv-exp">Expiration (MM/YY)</label><input id="pv-exp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY"></div>
+    <div><label for="pv-cvc">Security code</label><input id="pv-cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="CVC"></div>
+  </div>
+  <div id="pv-error" role="alert"></div>
+  <div class="pv-foot">Secured by PayVault</div>
+</form>
+</body>
+</html>

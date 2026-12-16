@@ -1,0 +1,5204 @@
+[
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r01",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 404, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 400, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 404, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     202
+    ],
+    "status": 202,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 4
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 400,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "expected": "Nordline Container Lines",
+    "actual": "Nordline Container Lines",
+    "ok": true
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "actual": "Your new number is incorrect.",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r02",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "POST /bff/v2/quote-requests#0: status 422, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 404, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 404, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 404, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/insurance/quote#0: copied recorded UI values for unsettled fields: query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+   "GET /bff/v2/insurance/quote#0: status 404, UI got 200",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 400, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 404, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     202
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": true,
+    "fallbacks": [
+     "query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 400,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "actual": "Your new number is incorrect.",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r03",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "POST /bff/v2/quote-requests#0: status 422, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 404, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 404, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 404, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 400, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 404, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     202
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 400,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "actual": "Your new number is incorrect.",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r04",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 404, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/insurance/quote#0: copied recorded UI values for unsettled fields: query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+   "GET /bff/v2/insurance/quote#0: status 404, UI got 200",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 400, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 404, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     202
+    ],
+    "status": 202,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 3
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": true,
+    "fallbacks": [
+     "query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 400,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "expected": "Nordline Container Lines",
+    "actual": "Nordline Container Lines",
+    "ok": true
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "actual": "Your new number is incorrect.",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r05",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "POST /bff/v2/quote-requests#0: status 422, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 404, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 404, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 404, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 400, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 404, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     202
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 400,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "actual": "Your new number is incorrect.",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r06",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "POST /bff/v2/quote-requests#0: status 422, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 404, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 404, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 404, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 400, UI got 402"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     202
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     402
+    ],
+    "status": 400,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "actual": "Your new number is incorrect.",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r07",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "GET /select-account#0: copied recorded UI values for unsettled fields: path[0] (flagged), query.next (flagged)",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), header.content-type (flagged), form.next (flagged), form.accountId (flagged)",
+   "POST /session/account#0: status 403, UI got 303",
+   "GET /portal/quotes/new#1: status 302, UI got 200",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#0: status 401, UI got 200",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: status 401, UI got 200",
+   "POST /bff/v2/quote-requests#0: copied recorded UI values for unsettled fields: header.x-csrf-token (source not available: resp:GET /portal/quotes/new#1:html.input._csrf), body$.originLocationId (source not available: resp:GET /bff/v2/locations#0:body$.items[0].id), body$.destinationLocationId (source not available: resp:GET /bff/v2/locations#1:body$.items[0].id)",
+   "POST /bff/v2/quote-requests#0: status 401, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 401, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 401, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 302, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form._csrf (source not available: resp:GET /portal/bookings/new#0:html.input._csrf), form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 302, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 302, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 401, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query.next (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "header.content-type (flagged)",
+     "form.next (flagged)",
+     "form.accountId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 403,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [
+     "header.x-csrf-token (source not available: resp:GET /portal/quotes/new#1:html.input._csrf)",
+     "body$.originLocationId (source not available: resp:GET /bff/v2/locations#0:body$.items[0].id)",
+     "body$.destinationLocationId (source not available: resp:GET /bff/v2/locations#1:body$.items[0].id)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form._csrf (source not available: resp:GET /portal/bookings/new#0:html.input._csrf)",
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "ok": false,
+    "note": "could not evaluate \"Your \" + resp:GET /portal/bookings/new#0:html.link.path[2]#1 + \" number is incorrect.\""
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r08",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "GET /select-account#0: copied recorded UI values for unsettled fields: path[0] (flagged), query.next (flagged)",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), header.content-type (flagged), form.next (flagged), form.accountId (flagged)",
+   "POST /session/account#0: status 403, UI got 303",
+   "GET /portal/quotes/new#1: status 302, UI got 200",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#0: status 401, UI got 200",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: status 401, UI got 200",
+   "POST /bff/v2/quote-requests#0: copied recorded UI values for unsettled fields: header.x-csrf-token (source not available: resp:GET /portal/quotes/new#1:html.input._csrf), body$.originLocationId (source not available: resp:GET /bff/v2/locations#0:body$.items[0].id), body$.destinationLocationId (source not available: resp:GET /bff/v2/locations#1:body$.items[0].id)",
+   "POST /bff/v2/quote-requests#0: status 401, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 401, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 401, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 302, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/insurance/quote#0: copied recorded UI values for unsettled fields: query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+   "GET /bff/v2/insurance/quote#0: status 401, UI got 200",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form._csrf (source not available: resp:GET /portal/bookings/new#0:html.input._csrf), form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 302, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 302, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 401, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query.next (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "header.content-type (flagged)",
+     "form.next (flagged)",
+     "form.accountId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 403,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [
+     "header.x-csrf-token (source not available: resp:GET /portal/quotes/new#1:html.input._csrf)",
+     "body$.originLocationId (source not available: resp:GET /bff/v2/locations#0:body$.items[0].id)",
+     "body$.destinationLocationId (source not available: resp:GET /bff/v2/locations#1:body$.items[0].id)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": true,
+    "fallbacks": [
+     "query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form._csrf (source not available: resp:GET /portal/bookings/new#0:html.input._csrf)",
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "ok": false,
+    "note": "could not evaluate \"Your \" + resp:GET /portal/bookings/new#0:html.link.path[2]#1 + \" number is incorrect.\""
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r09",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "GET /select-account#0: copied recorded UI values for unsettled fields: path[0] (flagged), query.next (flagged)",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), header.content-type (flagged), form.next (flagged), form.accountId (flagged)",
+   "POST /session/account#0: status 403, UI got 303",
+   "GET /portal/quotes/new#1: status 302, UI got 200",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#0: status 401, UI got 200",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: status 401, UI got 200",
+   "POST /bff/v2/quote-requests#0: copied recorded UI values for unsettled fields: header.x-csrf-token (source not available: resp:GET /portal/quotes/new#1:html.input._csrf), body$.originLocationId (source not available: resp:GET /bff/v2/locations#0:body$.items[0].id), body$.destinationLocationId (source not available: resp:GET /bff/v2/locations#1:body$.items[0].id)",
+   "POST /bff/v2/quote-requests#0: status 401, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 401, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 401, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 302, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/insurance/quote#0: copied recorded UI values for unsettled fields: query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+   "GET /bff/v2/insurance/quote#0: status 401, UI got 200",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form._csrf (source not available: resp:GET /portal/bookings/new#0:html.input._csrf), form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 302, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 302, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 401, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query.next (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "header.content-type (flagged)",
+     "form.next (flagged)",
+     "form.accountId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 403,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [
+     "header.x-csrf-token (source not available: resp:GET /portal/quotes/new#1:html.input._csrf)",
+     "body$.originLocationId (source not available: resp:GET /bff/v2/locations#0:body$.items[0].id)",
+     "body$.destinationLocationId (source not available: resp:GET /bff/v2/locations#1:body$.items[0].id)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": true,
+    "fallbacks": [
+     "query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form._csrf (source not available: resp:GET /portal/bookings/new#0:html.input._csrf)",
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "ok": false,
+    "note": "could not evaluate \"Your \" + resp:GET /portal/bookings/new#0:html.link.path[2]#1 + \" number is incorrect.\""
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r10",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "GET /select-account#0: copied recorded UI values for unsettled fields: path[0] (flagged), query.next (flagged)",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), header.content-type (flagged), form.next (flagged), form.accountId (flagged)",
+   "POST /session/account#0: status 403, UI got 303",
+   "GET /portal/quotes/new#1: status 302, UI got 200",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#0: status 401, UI got 200",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: status 401, UI got 200",
+   "POST /bff/v2/quote-requests#0: copied recorded UI values for unsettled fields: header.x-csrf-token (source not available: resp:GET /portal/quotes/new#1:html.input._csrf), body$.originLocationId (source not available: resp:GET /bff/v2/locations#0:body$.items[0].id), body$.destinationLocationId (source not available: resp:GET /bff/v2/locations#1:body$.items[0].id)",
+   "POST /bff/v2/quote-requests#0: status 401, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 401, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 401, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 302, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form._csrf (source not available: resp:GET /portal/bookings/new#0:html.input._csrf), form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 302, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 302, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 401, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query.next (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "header.content-type (flagged)",
+     "form.next (flagged)",
+     "form.accountId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 403,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [
+     "header.x-csrf-token (source not available: resp:GET /portal/quotes/new#1:html.input._csrf)",
+     "body$.originLocationId (source not available: resp:GET /bff/v2/locations#0:body$.items[0].id)",
+     "body$.destinationLocationId (source not available: resp:GET /bff/v2/locations#1:body$.items[0].id)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form._csrf (source not available: resp:GET /portal/bookings/new#0:html.input._csrf)",
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "ok": false,
+    "note": "could not evaluate \"Your \" + resp:GET /portal/bookings/new#0:html.link.path[2]#1 + \" number is incorrect.\""
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r11",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 404, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/insurance/quote#0: copied recorded UI values for unsettled fields: query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+   "GET /bff/v2/insurance/quote#0: status 404, UI got 200",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: copied recorded UI values for unsettled fields: form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId), form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId), form.insuranceQuoteId (flagged)",
+   "POST /portal/bookings#0: status 400, UI got 303",
+   "GET /portal/bookings/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])",
+   "GET /portal/bookings/{}#0: status 404, UI got 200",
+   "GET /bff/v2/bookings/{}#0: poll did not reach resp:GET /bff/v2/bookings/{}#0:body$.terminal == \"true\" after 12 attempts",
+   "GET /bff/v2/bookings/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)",
+   "GET /bff/v2/bookings/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     202
+    ],
+    "status": 202,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 4
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": true,
+    "fallbacks": [
+     "query.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": true,
+    "fallbacks": [
+     "form.submissionId (source not available: resp:GET /portal/bookings/new#0:html.input.submissionId)",
+     "form.holdId (source not available: resp:GET /portal/bookings/new#0:html.input.holdId)",
+     "form.insuranceQuoteId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 400,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:POST /portal/bookings#0:location.path[2])"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/bookings/{}#0:html.data.booking-ref)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 12
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "expected": "Nordline Priority",
+    "actual": "Nordline Priority",
+    "ok": true
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "actual": "Your new number is incorrect.",
+    "ok": true,
+    "note": "no UI run of this row; value recorded"
+   }
+  ]
+ },
+ {
+  "flowId": "quote and book shipment {row}",
+  "rowId": "r12",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/locations#0: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "GET /bff/v2/locations#1: copied recorded UI values for unsettled fields: query.kind (flagged)",
+   "POST /bff/v2/quote-requests#0: status 422, UI got 202",
+   "GET /bff/v2/quote-requests/{}#0: poll did not reach resp:GET /bff/v2/quote-requests/{}#0:body$.status == \"PRICED\" after 10 attempts",
+   "GET /bff/v2/quote-requests/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)",
+   "GET /bff/v2/quote-requests/{}#0: status 404, UI got 200",
+   "POST /bff/v2/offers/{}/hold#0: copied recorded UI values for unsettled fields: path[3] (pickJson not applicable), body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)",
+   "POST /bff/v2/offers/{}/hold#0: status 404, UI got 201",
+   "GET /portal/bookings/new#0: copied recorded UI values for unsettled fields: query.hold (flagged)",
+   "GET /portal/bookings/new#0: status 404, UI got 200",
+   "GET /bff/v2/insurance/quote#0: unsettled branch — followed the UI run of this row",
+   "POST /portal/bookings#0: unsettled branch — followed the UI run of this row",
+   "outcome paymentError: API gives \"Your new number is incorrect.\", UI showed \"Your card number is incorrect.\""
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/quotes/new#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/quotes/new#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#0",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/locations#1",
+    "sent": true,
+    "fallbacks": [
+     "query.kind (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/quote-requests#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     202
+    ],
+    "status": 422,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/quote-requests/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/quote-requests#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 10
+   },
+   {
+    "step": "POST /bff/v2/offers/{}/hold#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (pickJson not applicable)",
+     "body$.quoteRequestId (source not available: resp:GET /bff/v2/quote-requests/{}#0:body$.quoteRequestId)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/bookings/new#0",
+    "sent": true,
+    "fallbacks": [
+     "query.hold (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/insurance/quote#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /portal/bookings#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/bookings/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /bff/v2/bookings/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "bookingError",
+    "ok": false,
+    "note": "could not evaluate \"Payment failed: Your \" + resp:POST /portal/bookings#0:html.link.path[2]#1 + \" was declined.\""
+   },
+   {
+    "name": "bookingPo",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"booking-po\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "bookingRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.bookingRef"
+   },
+   {
+    "name": "bookingStatus",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.statusLabel"
+   },
+   {
+    "name": "bookingTotal",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/bookings/{}#0:raw; {\"before\":\"king-total\\\">\",\"after\":\"<\"})"
+   },
+   {
+    "name": "carrierRef",
+    "ok": false,
+    "note": "could not evaluate resp:GET /bff/v2/bookings/{}#0:body$.carrierBookingNo"
+   },
+   {
+    "name": "grandTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "insurancePremium",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "offerCarrier",
+    "ok": false,
+    "note": "could not evaluate pickJson(resp:GET /bff/v2/quote-requests/{}#0:json, input.service; {\"arr\":\"$.offers\",\"key\":\"$.service\",\"field\":\"$.carrier\"})"
+   },
+   {
+    "name": "offerTotal",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "paymentError",
+    "expected": "Your card number is incorrect.",
+    "actual": "Your new number is incorrect.",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r01",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 409, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 409,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "expected": "In transit",
+    "actual": "In transit",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r02",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 409, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 409,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "expected": "Delivered",
+    "actual": "Delivered",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r03",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 409, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 409,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "expected": "Booked",
+    "actual": "Booked",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r04",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 409, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 409,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "expected": "In transit",
+    "actual": "In transit",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r05",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 409, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 409,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "expected": "At customs",
+    "actual": "At customs",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r06",
+  "verdict": "INCOMPLETE",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "expected": "In transit",
+    "actual": "In transit",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r07",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "GET /select-account#0: copied recorded UI values for unsettled fields: path[0] (flagged), query.next (flagged)",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), header.content-type (flagged), form.next (flagged), form.accountId (flagged)",
+   "POST /session/account#0: status 403, UI got 303",
+   "GET /portal/shipments#1: status 302, UI got 200",
+   "GET /portal/shipments#2: status 302, UI got 200",
+   "GET /portal/shipments/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:GET /portal/shipments#2:html.link.path[2]#1)",
+   "GET /portal/shipments/{}#0: status 302, UI got 200",
+   "GET /bff/v2/shipments/{}/milestones#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/shipments/{}#0:html.data.shipment-id)",
+   "GET /bff/v2/shipments/{}/milestones#0: status 401, UI got 200",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /bff/v2/shipments/{}/milestones#0:body$.shipmentId), header.x-csrf-token (source not available: resp:GET /portal/shipments/{}#0:html.input._csrf), body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents#0: status 401, UI got 201",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: path[5] (source not available: resp:POST /bff/v2/shipments/{}/documents#0:body$.documentId), body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 401, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 401, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query.next (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "header.content-type (flagged)",
+     "form.next (flagged)",
+     "form.accountId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 403,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:GET /portal/shipments#2:html.link.path[2]#1)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/shipments/{}#0:html.data.shipment-id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /bff/v2/shipments/{}/milestones#0:body$.shipmentId)",
+     "header.x-csrf-token (source not available: resp:GET /portal/shipments/{}#0:html.input._csrf)",
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "path[5] (source not available: resp:POST /bff/v2/shipments/{}/documents#0:body$.documentId)",
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/shipments/{}#0:raw; {\"before\":\"ent-status\\\">\",\"after\":\"<\"})"
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r08",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "GET /select-account#0: copied recorded UI values for unsettled fields: path[0] (flagged), query.next (flagged)",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), header.content-type (flagged), form.next (flagged), form.accountId (flagged)",
+   "POST /session/account#0: status 403, UI got 303",
+   "GET /portal/shipments#1: status 302, UI got 200",
+   "GET /portal/shipments#2: status 302, UI got 200",
+   "GET /portal/shipments/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:GET /portal/shipments#2:html.link.path[2]#1)",
+   "GET /portal/shipments/{}#0: status 302, UI got 200",
+   "GET /bff/v2/shipments/{}/milestones#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/shipments/{}#0:html.data.shipment-id)",
+   "GET /bff/v2/shipments/{}/milestones#0: status 401, UI got 200",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /bff/v2/shipments/{}/milestones#0:body$.shipmentId), header.x-csrf-token (source not available: resp:GET /portal/shipments/{}#0:html.input._csrf), body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents#0: status 401, UI got 201",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: path[5] (source not available: resp:POST /bff/v2/shipments/{}/documents#0:body$.documentId), body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 401, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 401, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query.next (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "header.content-type (flagged)",
+     "form.next (flagged)",
+     "form.accountId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 403,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:GET /portal/shipments#2:html.link.path[2]#1)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/shipments/{}#0:html.data.shipment-id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /bff/v2/shipments/{}/milestones#0:body$.shipmentId)",
+     "header.x-csrf-token (source not available: resp:GET /portal/shipments/{}#0:html.input._csrf)",
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "path[5] (source not available: resp:POST /bff/v2/shipments/{}/documents#0:body$.documentId)",
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/shipments/{}#0:raw; {\"before\":\"ent-status\\\">\",\"after\":\"<\"})"
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r09",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "GET /select-account#0: copied recorded UI values for unsettled fields: path[0] (flagged), query.next (flagged)",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), header.content-type (flagged), form.next (flagged), form.accountId (flagged)",
+   "POST /session/account#0: status 403, UI got 303",
+   "GET /portal/shipments#1: status 302, UI got 200",
+   "GET /portal/shipments#2: status 302, UI got 200",
+   "GET /portal/shipments/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:GET /portal/shipments#2:html.link.path[2]#1)",
+   "GET /portal/shipments/{}#0: status 302, UI got 200",
+   "GET /bff/v2/shipments/{}/milestones#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/shipments/{}#0:html.data.shipment-id)",
+   "GET /bff/v2/shipments/{}/milestones#0: status 401, UI got 200",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /bff/v2/shipments/{}/milestones#0:body$.shipmentId), header.x-csrf-token (source not available: resp:GET /portal/shipments/{}#0:html.input._csrf), body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents#0: status 401, UI got 201",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: path[5] (source not available: resp:POST /bff/v2/shipments/{}/documents#0:body$.documentId), body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 401, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 401, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query.next (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "header.content-type (flagged)",
+     "form.next (flagged)",
+     "form.accountId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 403,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:GET /portal/shipments#2:html.link.path[2]#1)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/shipments/{}#0:html.data.shipment-id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /bff/v2/shipments/{}/milestones#0:body$.shipmentId)",
+     "header.x-csrf-token (source not available: resp:GET /portal/shipments/{}#0:html.input._csrf)",
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "path[5] (source not available: resp:POST /bff/v2/shipments/{}/documents#0:body$.documentId)",
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/shipments/{}#0:raw; {\"before\":\"ent-status\\\">\",\"after\":\"<\"})"
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r10",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "GET /select-account#0: copied recorded UI values for unsettled fields: path[0] (flagged), query.next (flagged)",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: copied recorded UI values for unsettled fields: path[0] (flagged), path[1] (flagged), header.content-type (flagged), form.next (flagged), form.accountId (flagged)",
+   "POST /session/account#0: status 403, UI got 303",
+   "GET /portal/shipments#1: status 302, UI got 200",
+   "GET /portal/shipments#2: status 302, UI got 200",
+   "GET /portal/shipments/{}#0: copied recorded UI values for unsettled fields: path[2] (source not available: resp:GET /portal/shipments#2:html.link.path[2]#1)",
+   "GET /portal/shipments/{}#0: status 302, UI got 200",
+   "GET /bff/v2/shipments/{}/milestones#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /portal/shipments/{}#0:html.data.shipment-id)",
+   "GET /bff/v2/shipments/{}/milestones#0: status 401, UI got 200",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:GET /bff/v2/shipments/{}/milestones#0:body$.shipmentId), header.x-csrf-token (source not available: resp:GET /portal/shipments/{}#0:html.input._csrf), body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents#0: status 401, UI got 201",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: path[5] (source not available: resp:POST /bff/v2/shipments/{}/documents#0:body$.documentId), body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 401, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 401, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "query.next (flagged)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": true,
+    "fallbacks": [
+     "path[0] (flagged)",
+     "path[1] (flagged)",
+     "header.content-type (flagged)",
+     "form.next (flagged)",
+     "form.accountId (flagged)"
+    ],
+    "uiStatus": [
+     303
+    ],
+    "status": 403,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[2] (source not available: resp:GET /portal/shipments#2:html.link.path[2]#1)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /portal/shipments/{}#0:html.data.shipment-id)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:GET /bff/v2/shipments/{}/milestones#0:body$.shipmentId)",
+     "header.x-csrf-token (source not available: resp:GET /portal/shipments/{}#0:html.input._csrf)",
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "path[5] (source not available: resp:POST /bff/v2/shipments/{}/documents#0:body$.documentId)",
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 401,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 401,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "ok": false,
+    "note": "could not evaluate between(resp:GET /portal/shipments/{}#0:raw; {\"before\":\"ent-status\\\">\",\"after\":\"<\"})"
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r11",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 409, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 409,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "expected": "In transit",
+    "actual": "In transit",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "flowId": "track shipment and upload document {row}",
+  "rowId": "r12",
+  "verdict": "FAIL",
+  "reasons": [
+   "GET /select-account#0: unsettled branch — followed the UI run of this row",
+   "POST /session/account#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents#0: copied recorded UI values for unsettled fields: body$.sizeBytes (flagged), body$.sha256 (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: unsettled branch — followed the UI run of this row",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: copied recorded UI values for unsettled fields: body$.etag (flagged)",
+   "POST /bff/v2/shipments/{}/documents/{}/finalize#0: status 409, UI got 202",
+   "GET /bff/v2/documents/{}#0: unsettled branch — followed the UI run of this row",
+   "GET /bff/v2/documents/{}#0: copied recorded UI values for unsettled fields: path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)",
+   "GET /bff/v2/documents/{}#0: status 404, UI got 200"
+  ],
+  "steps": [
+   {
+    "step": "GET /portal/shipments#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /login#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     302
+    ],
+    "status": 302,
+    "attempts": 1
+   },
+   {
+    "step": "GET /select-account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "POST /session/account#0",
+    "sent": false,
+    "fallbacks": [],
+    "uiStatus": [],
+    "skippedReason": "condition false"
+   },
+   {
+    "step": "GET /portal/shipments#1",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments#2",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /portal/shipments/{}#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/shipments/{}/milestones#0",
+    "sent": true,
+    "fallbacks": [],
+    "uiStatus": [
+     200
+    ],
+    "status": 200,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.sizeBytes (flagged)",
+     "body$.sha256 (flagged)"
+    ],
+    "uiStatus": [
+     201
+    ],
+    "status": 201,
+    "attempts": 1
+   },
+   {
+    "step": "POST /bff/v2/shipments/{}/documents/{}/finalize#0",
+    "sent": true,
+    "fallbacks": [
+     "body$.etag (flagged)"
+    ],
+    "uiStatus": [
+     202
+    ],
+    "status": 409,
+    "attempts": 1
+   },
+   {
+    "step": "GET /bff/v2/documents/{}#0",
+    "sent": true,
+    "fallbacks": [
+     "path[3] (source not available: resp:POST /bff/v2/shipments/{}/documents/{}/finalize#0:body$.documentId)"
+    ],
+    "uiStatus": [
+     200
+    ],
+    "status": 404,
+    "attempts": 3
+   }
+  ],
+  "outcomes": [
+   {
+    "name": "documentError",
+    "note": "unsettled: seen in only one grid row — cannot tell a constant from a row-specific value (best guess \"Only PDF files are accepted.\")"
+   },
+   {
+    "name": "documentMessage",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "documentStatus",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "lastMilestone",
+    "note": "unsettled: no heuristic explains it (unexplained)"
+   },
+   {
+    "name": "shipmentStatus",
+    "expected": "At customs",
+    "actual": "At customs",
+    "ok": true
+   }
+  ]
+ }
+]

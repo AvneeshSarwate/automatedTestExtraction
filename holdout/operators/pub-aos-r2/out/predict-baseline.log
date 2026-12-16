@@ -1,0 +1,5 @@
+secrets unsealed from grid (in memory only): 152
+node trace-to-api/bin/t2a.mjs predict $A/test-results $A/test-results-purchas  0.03s user 0.01s system 0% cpu 5:10.69 total
+account {row}: novel 0/11 · fields ✓3123 ✗0 ?224 · steps ✓297 ✗0 ?11 new0 · outcomes ✓60 ✗0 ?44
+purchase {row}: novel 16/16 · fields ✓0 ✗0 ?0 · steps ✓0 ✗0 ?0 new0 · outcomes ✓0 ✗0 ?0
+wrote out/predict-baseline/prediction.md

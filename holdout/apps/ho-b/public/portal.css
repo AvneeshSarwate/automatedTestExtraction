@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;background:#f3f5f8;color:#1d2433}
+.topbar{display:flex;align-items:center;gap:24px;padding:10px 24px;background:#0f2a47;color:#fff}.topbar a{color:#cfe0f5;text-decoration:none;margin-right:14px}
+.brand{font-weight:700;color:#fff!important}.brand span{font-weight:400;margin-left:4px;opacity:.7}.who{margin-left:auto;font-size:13px}
+main{max-width:980px;margin:24px auto;padding:0 16px}.card{background:#fff;border-radius:8px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 2px #0002}
+.narrow{max-width:420px;margin:40px auto}label{display:block;font-size:13px;color:#4a5468;margin:10px 0 4px}label.check{display:flex;gap:6px;align-items:center}
+input,select{width:100%;padding:8px;border:1px solid #c6ccd8;border-radius:5px;font-size:14px}input[type=checkbox]{width:auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}fieldset{border:1px solid #e1e5ec;border-radius:6px;margin:14px 0;padding:8px 14px}
+button{padding:8px 14px;border-radius:5px;border:1px solid #9aa6bb;background:#fff;cursor:pointer}button.primary{background:#1565c0;color:#fff;border-color:#1565c0;margin-top:14px}
+button.link{border:0;background:none;color:#cfe0f5;padding:0}.inline{display:inline}.alert.error{background:#fdecea;color:#8a1c12;padding:8px 12px;border-radius:5px;margin:10px 0}
+.muted{color:#6b7488;font-size:13px}.combo{position:relative}[role=listbox]{position:absolute;z-index:5;background:#fff;border:1px solid #c6ccd8;list-style:none;margin:2px 0;padding:0;width:100%}
+[role=option]{padding:6px 10px;cursor:pointer}[role=option]:hover{background:#e8f0fb}.offers{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.offer{border:1px solid #dfe4ec;border-radius:8px;padding:12px}.breakdown{font-size:12px;color:#5b6477;padding-left:16px}.summary{display:grid;grid-template-columns:180px 1fr;gap:6px}
+.summary dt{color:#6b7488}.summary dd{margin:0}.badge{background:#e8f0fb;padding:2px 8px;border-radius:10px;font-size:13px}.list{width:100%;border-collapse:collapse}
+.list td,.list th{text-align:left;padding:6px;border-bottom:1px solid #eef0f4}.search{display:flex;gap:8px;align-items:end}.search label{margin:0}
+.accounts{list-style:none;padding:0}.accounts li{margin:8px 0}.account-btn{width:100%;text-align:left}footer{text-align:center;color:#8a93a6;font-size:12px;padding:20px}
+iframe{border:1px solid #e1e5ec;border-radius:6px}.total{font-size:17px}
